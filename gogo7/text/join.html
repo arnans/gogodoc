@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>join · GoGo Board 7</title>
+<meta name="claude:search" content="The join block of GoGo Code for the GoGo Board 7: joining a label and a sensor reading into one text, showing it on the display, and why a number joins with two decimals unless we use convert to text. English and Thai.">
+<meta name="description" content="The join block of GoGo Code for the GoGo Board 7: joining a label and a sensor reading into one text, showing it on the display, and why a number joins with two decimals unless we use convert to text. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3a93a5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a><ul><li><a href="../text/show-text.html"><span lang="en">text</span><span lang="th">ข้อความ</span></a></li><li><a href="../text/join.html" aria-current="page"><span lang="en">join</span><span lang="th">ต่อข้อความ</span></a></li><li><a href="../text/parts.html"><span lang="en">Parts of a text</span><span lang="th">ส่วนต่าง ๆ ของข้อความ</span></a></li></ul></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../text.html">Text</a><span aria-hidden="true">›</span><span><span lang="en">join</span><span lang="th">ต่อข้อความ</span></span></nav><h1><span lang="en">join</span><span lang="th">ต่อข้อความ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-text_join-en.png" width="296" height="48" alt="join Hello World block" loading="lazy"><img lang="th" src="../img/blocks/b-text_join-th.png" width="345" height="48" alt="บล็อก ต่อข้อความ Hello World" loading="lazy"></div>
+<p class="lead" lang="en">Joins its parts, one after another, into one text. A part can be text, a number, a sensor or a variable.</p>
+<p class="lead" lang="th">บล็อกนี้นำส่วนต่าง ๆ มาต่อกันตามลำดับจนเป็นข้อความเดียว แต่ละส่วนจะเป็นข้อความ ตัวเลข ค่าจากเซ็นเซอร์ หรือตัวแปรก็ได้</p>
+
+<h2><span lang="en">More or fewer parts</span><span lang="th">เพิ่มหรือลดจำนวนส่วน</span></h2>
+<p lang="en">Click <b>+</b> on the block to add a part and <b>−</b> to remove the last one. Spaces count as characters: the first part in the picture is "Hello " with a space, so the result is "Hello World".</p>
+<p lang="th">ถ้าจะเพิ่มส่วน ให้คลิก <b>+</b> บนบล็อก ถ้าจะลบส่วนสุดท้ายออก ให้คลิก <b>−</b> อย่าลืมว่าช่องว่างก็นับเป็นตัวอักษรด้วย ในภาพ ส่วนแรกคือ "Hello " ซึ่งมีช่องว่างต่อท้าย ผลที่ได้จึงเป็น "Hello World"</p>
+
+<h2 id="convert"><span lang="en">Numbers in a join</span><span lang="th">การต่อตัวเลขเข้ากับข้อความ</span></h2>
+<p lang="en">A number joins with two decimal places, so a temperature of 25 becomes "25.00". To join it plainly, put the number in <b>convert to text</b> first.</p>
+<p lang="th">ตัวเลขที่นำมาต่อจะมีทศนิยมสองตำแหน่งเสมอ เช่น อุณหภูมิ 25 จะออกมาเป็น "25.00" ถ้าอยากให้ตัวเลขออกมาแบบธรรมดา ให้ใส่ตัวเลขนั้นไว้ในบล็อก<b>แปลงเป็นข้อความ</b>ก่อน</p>
+<div class="pic"><img lang="en" src="../img/blocks/b-text_to_text-en.png" width="194" height="48" alt="convert 123 to text block" loading="lazy"><img lang="th" src="../img/blocks/b-text_to_text-th.png" width="215" height="48" alt="บล็อก แปลง 123 เป็นข้อความ" loading="lazy"></div>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-text-join-en.png" width="666" height="297" alt="to start, forever: show number (join &amp;quot;T &amp;quot; and convert temperature to text), wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-text-join-th.png" width="722" height="297" alt="กำหนด start วนซ้ำตลอด: แสดงตัวเลข (ต่อข้อความ &amp;quot;T &amp;quot; กับ แปลง temperature เป็นข้อความ) รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Show the temperature with a label</span><span lang="th">แสดงอุณหภูมิพร้อมป้ายชื่อ</span></h3>
+    <p lang="en">Once a second, the display shows the board's temperature after a T, for example "T 25". The joined text goes in <b>show number</b>, because "show text" has no slot for a block.</p>
+    <p lang="th">ทุก ๆ 1 วินาที หน้าจอจะแสดงอุณหภูมิของบอร์ดต่อท้ายตัว T เช่น "T 25" ข้อความที่ต่อแล้วต้องใส่ไว้ในบล็อก<b>แสดงตัวเลข</b> เพราะบล็อก "แสดงตัวหนังสือ" ไม่มีช่องให้ใส่บล็อกอื่น</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-text-join-decimals-en.png" width="495" height="161" alt="to start: show number (join &amp;quot;T &amp;quot; and temperature)" loading="lazy"><img lang="th" src="../img/blocks/ex-text-join-decimals-th.png" width="528" height="161" alt="กำหนด start: แสดงตัวเลข (ต่อข้อความ &amp;quot;T &amp;quot; กับ temperature)" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">The same without convert to text</span><span lang="th">แบบที่ไม่ได้แปลงเป็นข้อความ</span></h3>
+    <p lang="en">Here the number joins as it is, with two decimals: "T 25.00". Compare the two on the board.</p>
+    <p lang="th">โปรแกรมนี้ต่อตัวเลขเข้าไปตรง ๆ ผลจึงมีทศนิยมสองตำแหน่ง ออกมาเป็น "T 25.00" ลองดาวน์โหลดทั้งสองโปรแกรมแล้วเทียบผลบนบอร์ดดู</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  forever
+  [
+    show (&quot;&quot; + &quot;T &quot; + (totext ((readboardsensor 2))))
+    wait 1000
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The join won't fit into show text</span><span lang="th">ใส่บล็อกต่อข้อความลงในบล็อกแสดงตัวหนังสือไม่ได้</span></h3>
+<p lang="en">"show text" only takes words typed into it. Use <b>show number</b>: its slot takes a text too.</p>
+<p lang="th">บล็อก "แสดงตัวหนังสือ" รับได้เฉพาะข้อความที่พิมพ์ลงไป ให้ใช้บล็อก<b>แสดงตัวเลข</b>แทน เพราะช่องของบล็อกนี้รับข้อความได้ด้วย</p>
+<h3><span lang="en">The words run into each other</span><span lang="th">คำติดกันเป็นพืด</span></h3>
+<p lang="en">Join adds nothing between the parts. Put a space at the end of a part ("T ") or add a part that holds only a space.</p>
+<p lang="th">บล็อกต่อข้อความไม่ได้เว้นวรรคระหว่างส่วนให้ เราจึงต้องเว้นวรรคไว้ท้ายส่วนนั้นเอง เช่น "T " หรือจะเพิ่มอีกส่วนที่มีแค่ช่องว่างช่องเดียวก็ได้</p>
+<h3><span lang="en">Three beeps and the program stops</span><span lang="th">บอร์ดส่งเสียงบี๊บ 3 ครั้งแล้วโปรแกรมหยุด</span></h3>
+<p lang="en">One of the parts has Thai letters. Thai text stops the program on the board, so write every part in English.</p>
+<p lang="th">สาเหตุคือมีส่วนใดส่วนหนึ่งเป็นตัวอักษรภาษาไทย ซึ่งทำให้โปรแกรมบนบอร์ดหยุดทำงาน เราจึงต้องเขียนทุกส่วนเป็นภาษาอังกฤษ</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../text/show-text.html"><span lang="en">text</span><span lang="th">ข้อความ</span></a></li>
+  <li><a href="../text/parts.html"><span lang="en">Parts of a text</span><span lang="th">ส่วนต่าง ๆ ของข้อความ</span></a></li>
+  <li><a href="../text.html"><span lang="en">All Text blocks</span><span lang="th">บล็อก Text ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

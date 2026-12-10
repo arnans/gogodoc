@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisions and firmware · GoGo Board 7</title>
+<meta name="claude:search" content="GoGo Board 7 revisions 7C, 7D, 7E and 7F and how they differ, which features need firmware 4.0, and how to use examples written for older GoGo boards.">
+<meta name="description" content="GoGo Board 7 revisions 7C, 7D, 7E and 7F and how they differ, which features need firmware 4.0, and how to use examples written for older GoGo boards.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><ul><li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li><li><a href="../hardware/power-usb.html"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li><li><a href="../hardware/screen.html"><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></a></li><li><a href="../hardware/revisions.html" aria-current="page"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li></ul></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><span aria-hidden="true">›</span><span><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></span></nav><h1><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></h1>
+<p class="lead" lang="en">All GoGo Board 7 revisions run the same programs. The differences are small, but they explain why a picture or a part may not quite match the board in our hands.</p>
+<p class="lead" lang="th">บอร์ด GoGo Board 7 ทุกรุ่นย่อยรันโปรแกรมเดียวกันได้ ความต่างระหว่างรุ่นมีไม่มาก แต่ก็พอจะอธิบายได้ว่าทำไมรูปหรือชิ้นส่วนบางอย่างถึงไม่เหมือนกับบอร์ดที่เราถืออยู่เสียทีเดียว</p>
+
+<h2 id="revisions"><span lang="en">Board revisions</span><span lang="th">รุ่นย่อยของบอร์ด</span></h2>
+<p lang="en">The revision is printed on the board, for example "7C".</p>
+<p lang="th">เราดูรุ่นย่อยได้จากตัวอักษรที่พิมพ์ไว้บนบอร์ด เช่น "7C"</p>
+<table>
+  <thead><tr><th><span lang="en">Revision</span><span lang="th">รุ่น</span></th><th><span lang="en">What is different</span><span lang="th">จุดที่ต่างออกไป</span></th></tr></thead>
+  <tbody>
+    <tr><td>7C</td><td><span lang="en">The most common one. Its Boot button is on the back. The pictures on this site show a 7C.</span><span lang="th">รุ่นที่ใช้กันมากที่สุด ปุ่ม Boot อยู่ด้านหลังบอร์ด รูปบอร์ดในเว็บนี้ก็เป็นรุ่น 7C</span></td></tr>
+    <tr><td>7D <small>(2024)</small></td><td><span lang="en">The screen plugs into a connector. Configurable port 1 gives 5 V (changed back in 7E).</span><span lang="th">หน้าจอเปลี่ยนมาเสียบเข้ากับขั้วต่อ และพอร์ต Configurable 1 จ่ายไฟ 5 V (แต่รุ่น 7E เปลี่ยนกลับเป็นแบบเดิม)</span></td></tr>
+    <tr><td>7E <small>(2025)</small></td><td><span lang="en">Configurable port 1 is back to 3.3 V. Some parts were replaced, such as the temperature and humidity sensor and the IR receiver.</span><span lang="th">พอร์ต Configurable 1 กลับมาเป็น 3.3 V และเปลี่ยนชิ้นส่วนบางตัว เช่น เซ็นเซอร์อุณหภูมิและความชื้น และตัวรับอินฟราเรด</span></td></tr>
+    <tr><td>7F <small>(2026)</small></td><td><span lang="en">Stronger protection on the servo ports, a better 5 V capacitor, and a new light sensor (LTR-568) that needs recent firmware.</span><span lang="th">พอร์ตเซอร์โวมีวงจรป้องกันที่แข็งแรงขึ้น ใช้ตัวเก็บประจุของไฟ 5 V ที่ดีขึ้น และเปลี่ยนเซ็นเซอร์แสงเป็นตัวใหม่ (LTR-568) ซึ่งต้องใช้คู่กับเฟิร์มแวร์รุ่นใหม่ ๆ</span></td></tr>
+  </tbody>
+</table>
+<div class="note"><p lang="en">Some older diagrams of the 7C show the Add-on colours swapped. On the board itself, Add-on 1 is black and Add-on 2 is blue.</p><p lang="th">แผนผังบอร์ด 7C รุ่นเก่าบางรูปวาดสีของพอร์ต Add-on สลับกัน บนบอร์ดจริง Add-on 1 เป็นสีดำ ส่วน Add-on 2 เป็นสีน้ำเงิน</p></div>
+
+<h2 id="firmware"><span lang="en">Firmware</span><span lang="th">เฟิร์มแวร์</span></h2>
+<p lang="en">To check which firmware our board has, open the Status &amp; Settings screen on the board. To update it, see <a href="../hardware/power-usb.html#firmware">Updating the firmware</a>.</p>
+<p lang="th">ถ้าอยากรู้ว่าบอร์ดของเราใช้เฟิร์มแวร์รุ่นไหน ให้เปิดดูที่หน้าจอ Status &amp; Settings บนบอร์ด ส่วนวิธีอัปเดต ดูได้ที่<a href="../hardware/power-usb.html#firmware">การอัปเดตเฟิร์มแวร์</a></p>
+<p lang="en">Some features need firmware 4.0 or newer:</p>
+<p lang="th">ความสามารถบางอย่างต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป ได้แก่</p>
+<ul>
+  <li><span lang="en">the Multi port and the Configurable ports, which also need Tasmota on the board's second chip (the ESP32-C3 co-processor)</span><span lang="th">พอร์ตมัลติและพอร์ตที่ตั้งค่าได้ ซึ่งต้องมี Tasmota อยู่บนชิปตัวที่สองของบอร์ด (ตัวประมวลผลร่วม ESP32-C3) ด้วย</span></li>
+  <li><span lang="en">Vernier sensors, which need the Vernier firmware on that second chip</span><span lang="th">เซ็นเซอร์ Vernier ซึ่งต้องมีเฟิร์มแวร์ Vernier อยู่บนชิปตัวที่สองนั้น</span></li>
+  <li><span lang="en">the IR Data blocks</span><span lang="th">บล็อกกลุ่ม IR Data</span></li>
+</ul>
+<p lang="en">The second chip holds one of these at a time, so a board uses either the Multi and Configurable ports or Vernier sensors.</p>
+<p lang="th">ชิปตัวที่สองมีเฟิร์มแวร์ได้ทีละแบบ บอร์ดหนึ่งตัวจึงใช้ได้อย่างใดอย่างหนึ่ง คือพอร์ตมัลติกับพอร์ตที่ตั้งค่าได้ หรือเซ็นเซอร์ Vernier</p>
+
+<h2 id="old-examples"><span lang="en">Examples for older GoGo boards</span><span lang="th">ตัวอย่างที่เขียนไว้สำหรับบอร์ด GoGo รุ่นเก่า</span></h2>
+<p lang="en">Many books and worksheets were written for GoGo 4 and 5 or the Cricket. Most of their ideas still work, but check these first:</p>
+<p lang="th">หนังสือและใบงานหลายชุดเขียนไว้สำหรับบอร์ด GoGo 4, GoGo 5 หรือ Cricket แนวคิดส่วนใหญ่ยังใช้ได้อยู่ แต่มีบางเรื่องที่ควรตรวจก่อน</p>
+<table>
+  <thead><tr><th><span lang="en">In the old example</span><span lang="th">ในตัวอย่างเก่า</span></th><th><span lang="en">On a GoGo Board 7</span><span lang="th">บน GoGo Board 7</span></th></tr></thead>
+  <tbody>
+    <tr><td><span lang="en">Wait 10 means one second (tenths of a second)</span><span lang="th">รอ 10 หมายถึง 1 วินาที (นับเป็นหนึ่งในสิบวินาที)</span></td><td><span lang="en">Times are in milliseconds, so one second is 1000</span><span lang="th">เวลาใช้หน่วยมิลลิวินาที 1 วินาทีจึงต้องใส่ 1000</span></td></tr>
+    <tr><td><span lang="en">Motor power 0 to 7 or 0 to 8</span><span lang="th">กำลังมอเตอร์ 0 ถึง 7 หรือ 0 ถึง 8</span></td><td><span lang="en">Power is 0 to 100, so the old 4 would be very weak</span><span lang="th">กำลังมอเตอร์ใช้ค่า 0 ถึง 100 ถ้าใส่ 4 แบบเดิม มอเตอร์จะแทบไม่มีแรง</span></td></tr>
+    <tr><td><span lang="en">Sensors 5 to 8</span><span lang="th">เซ็นเซอร์ 5 ถึง 8</span></td><td><span lang="en">There are only 4 sensor ports</span><span lang="th">มีพอร์ตเซ็นเซอร์แค่ 4 พอร์ต</span></td></tr>
+    <tr><td><span lang="en">An empty port reads 1023</span><span lang="th">พอร์ตที่ไม่ได้เสียบอะไรอ่านได้ 1023</span></td><td><span lang="en">An empty port reads 0</span><span lang="th">พอร์ตที่ไม่ได้เสียบอะไรอ่านได้ 0</span></td></tr>
+    <tr><td><span lang="en">Sony TV remotes</span><span lang="th">รีโมตทีวียี่ห้อ Sony</span></td><td><span lang="en">Only NEC-type remotes work</span><span lang="th">ใช้ได้เฉพาะรีโมตแบบ NEC</span></td></tr>
+  </tbody>
+</table>
+<div class="note"><p lang="en">Check the times first. A wait of 10 was one second on the old boards, but on a GoGo Board 7 it is only one hundredth of a second, too short to see.</p><p lang="th">เรื่องแรกที่ควรตรวจคือเวลา เพราะรอ 10 บนบอร์ดรุ่นเก่าเท่ากับ 1 วินาที แต่บน GoGo Board 7 เป็นแค่หนึ่งในร้อยวินาที สั้นจนมองไม่ทัน</p></div>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul>
+  <li><a href="../hardware/power-usb.html"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li>
+  <li><a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensing · GoGo Board 7</title>
+<meta name="claude:search" content="The Sensing blocks of the GoGo Board 7 in GoGo Code, with a labelled picture of the board's built-in sensors and a card for every block. English and Thai, with real block pictures from the editor.">
+<meta name="description" content="The Sensing blocks of the GoGo Board 7 in GoGo Code, with a labelled picture of the board's built-in sensors and a card for every block. English and Thai, with real block pictures from the editor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#db3f8d"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d" aria-current="page"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><ul><li><a href="sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="sensing/switch-pressed.html"><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></a></li><li><a href="sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li><li><a href="sensing/illuminance.html">illuminance</a></li></ul></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></span></nav><p><span class="chip"><i class="fa fa-thermometer-three-quarters" aria-hidden="true"></i> <span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></span></p>
+<h1><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></h1>
+<p class="lead" lang="en">Sensing blocks read the world around the board: a sensor plugged into a port, a button, or the sensors built into the board. Each block gives a number, or a true-or-false answer, that our program can act on.</p>
+<p class="lead" lang="th">บล็อกในหมวดเซ็นเซอร์ใช้อ่านค่าจากสิ่งรอบ ๆ บอร์ด ไม่ว่าจะเป็นเซ็นเซอร์ที่เสียบไว้ที่พอร์ต ปุ่มกด หรือเซ็นเซอร์ที่ติดมากับบอร์ด แต่ละบล็อกให้ค่าออกมาเป็นตัวเลข หรือเป็นคำตอบว่าจริงหรือเท็จ แล้วโปรแกรมของเราก็นำค่านั้นไปตัดสินใจว่าจะทำอะไร</p>
+<p lang="en">Some blocks have a menu (▾) with more choices than the one the block shows at first, such as the colour zone of a sensor port or the board's motion. Click the menu on the block to choose another. Every choice is listed below. The Multi Port menu is the exception: it lists only the readings of the sensor plugged in, and they are all on the <a href="advanced/multi-configurable.html#values">Multi &amp; Configurable</a> page.</p>
+<p lang="th">บล็อกบางตัวมีเมนู (▾) ซึ่งมีตัวเลือกมากกว่าที่เห็นบนบล็อกตอนแรก เช่น ช่วงสีของค่าจากพอร์ตเซ็นเซอร์ หรือการเคลื่อนไหวของบอร์ด คลิกที่เมนูบนบล็อกเพื่อเปลี่ยนเป็นแบบอื่นได้ ด้านล่างนี้มีรายการครบทุกตัวเลือก ยกเว้นเมนูของพอร์ตมัลติ ซึ่งจะมีเฉพาะค่าที่เซ็นเซอร์ที่เสียบอยู่วัดได้ ค่าทั้งหมดของเมนูนี้ดูได้ที่หน้า<a href="advanced/multi-configurable.html#values">มัลติและพอร์ตที่ตั้งค่าได้</a></p>
+
+<nav class="opindex" aria-label="Sensing index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#ports"><span lang="en">Sensor ports</span><span lang="th">พอร์ตเซ็นเซอร์</span></a></dt>
+  <dd><a href="#op-sensor"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a><a href="#op-sensor-no"><span lang="en">sensor ( )</span><span lang="th">เซ็นเซอร์ ( )</span></a><a href="#op-green"><span lang="en">Green</span><span lang="th">สีเขียว</span></a><a href="#op-yellow"><span lang="en">Yellow</span><span lang="th">สีเหลือง</span></a><a href="#op-red"><span lang="en">Red</span><span lang="th">สีแดง</span></a></dd>
+  <dt><a href="#switches"><span lang="en">Buttons, switches</span><span lang="th">ปุ่มกด สวิทช์</span></a></dt>
+  <dd><a href="#op-switch-pressed"><span lang="en">is pressed?</span><span lang="th">ถูกกด?</span></a><a href="#op-just-pressed"><span lang="en">just pressed</span><span lang="th">พึ่งจะถูกกด</span></a><a href="#op-just-released"><span lang="en">just released</span><span lang="th">พึ่งจะถูกปล่อย</span></a></dd>
+  <dt><a href="#built-in"><span lang="en">Built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></a></dt>
+  <dd><a href="#op-illuminance">illuminance</a><a href="#op-proximity">proximity</a><a href="#op-temperature">temperature</a><a href="#op-humidity">humidity</a><a href="#op-acceleration">acceleration</a><a href="#op-acceleration-axis">on axis</a><a href="#loudness">loudness level</a><a href="#op-multi-port"><span lang="en">on Multi Port</span><span lang="th">ที่พอร์ตมัลติ</span></a><a href="#op-motion">motion/orientation is</a><a href="#op-motion-none">None</a><a href="#op-tilt-up">Tilt Up</a><a href="#op-tilt-down">Tilt Down</a><a href="#op-tilt-left">Tilt Left</a><a href="#op-tilt-right">Tilt Right</a><a href="#op-face-up">Face Up</a><a href="#op-face-down">Face Down</a><a href="#op-free-fall">Free Fall</a><a href="#op-shake">Shake</a><a href="#op-hit-3g">Hit 3G</a><a href="#op-hit-6g">Hit 6G</a><a href="#op-hit-8g">Hit 8G</a></dd>
+  <dt><a href="#filters"><span lang="en">Filters</span><span lang="th">ตัวกรอง</span></a></dt>
+  <dd><a href="#op-filter-set">set filter</a><a href="#op-rate-threshold">set rate threshold</a><a href="#op-average-weight">set average weight</a><a href="#op-minmax-reset">reset min/max</a></dd>
+</dl>
+</nav>
+
+<h2 id="board"><span lang="en">Where the sensors are</span><span lang="th">เซ็นเซอร์อยู่ตรงไหนบนบอร์ด</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with its sensors numbered">
+    <a class="mk" href="#built-in" style="left:68%;top:75.2%" aria-label="1">1</a>
+    <a class="mk" href="#built-in" style="left:52%;top:75.7%" aria-label="2">2</a>
+    <a class="mk" href="#built-in" style="left:77.9%;top:91.4%" aria-label="3">3</a>
+    <a class="mk" href="#loudness" style="left:52.2%;top:29.7%" aria-label="4">4</a>
+    <a class="mk" href="ir.html" style="left:38%;top:75.2%" aria-label="5">5</a>
+    <a class="mk" href="#ports" style="left:54%;top:93.5%" aria-label="6">6</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Light and proximity sensor</span><span lang="th">เซ็นเซอร์แสงและระยะใกล้</span></b>
+      <span lang="en">Blocks: illuminance, proximity</span><span lang="th">ใช้กับบล็อก illuminance และ proximity</span></div></li>
+    <li><div><b><span lang="en">Motion sensor</span><span lang="th">เซ็นเซอร์การเคลื่อนไหว</span></b>
+      <span lang="en">Accelerometer and gyroscope. Blocks: acceleration, board motion/orientation</span><span lang="th">วัดความเร่งและการหมุน ใช้กับบล็อก acceleration และ board motion/orientation</span></div></li>
+    <li><div><b><span lang="en">Temperature and humidity sensor</span><span lang="th">เซ็นเซอร์อุณหภูมิและความชื้น</span></b>
+      <span lang="en">Blocks: temperature (°C), humidity (%)</span><span lang="th">ใช้กับบล็อก temperature (°C) และ humidity (%)</span></div></li>
+    <li><div><b><span lang="en">Microphone</span><span lang="th">ไมโครโฟน</span></b>
+      <span lang="en">Block: loudness level</span><span lang="th">ใช้กับบล็อก loudness level</span></div></li>
+    <li><div><b><span lang="en">Infrared receiver</span><span lang="th">ตัวรับอินฟราเรด</span></b>
+      <span lang="en">For an IR remote. Its blocks are in IR Control.</span><span lang="th">ใช้กับรีโมต IR บล็อกของตัวรับนี้อยู่ในหมวดรีโมตคอนโทรล</span></div></li>
+    <li><div><b><span lang="en">Sensor ports 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></b>
+      <span lang="en">Marked Inputs. Blocks: sensor, switch</span><span lang="th">มีป้ายเขียนว่า Inputs ใช้กับบล็อกเซ็นเซอร์และบล็อกสวิทช์</span></div></li>
+  </ol>
+</div>
+
+<h2 id="ports"><span lang="en">Sensor ports 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></h2>
+<div class="cards">
+  <a class="card" id="op-sensor" href="sensing/sensor.html"><div class="pic"><img lang="en" src="img/blocks/sensor-en.png" width="152" height="48" alt="sensor 1" loading="lazy"><img lang="th" src="img/blocks/sensor-th.png" width="162" height="48" alt="เซ็นเซอร์ 1" loading="lazy"></div>
+    <div class="txt"><b>sensor</b><span lang="en">The reading of a sensor port, from 0 to 1023.</span><span lang="th">ค่าที่อ่านได้จากพอร์ตเซ็นเซอร์ ตั้งแต่ 0 ถึง 1023</span></div></a>
+  <a class="card" id="op-sensor-no" href="sensing/sensor.html#port"><div class="pic"><img lang="en" src="img/blocks/sensor-number-en.png" width="139" height="48" alt="sensor (1)" loading="lazy"><img lang="th" src="img/blocks/sensor-number-th.png" width="149" height="48" alt="เซ็นเซอร์ (1)" loading="lazy"></div>
+    <div class="txt"><b>sensor ( )</b><span lang="en">The same, with the port number in a slot, so a variable can choose the port.</span><span lang="th">ใช้เหมือนบล็อกก่อนหน้า แต่มีช่องให้ใส่หมายเลขพอร์ต เราจึงใช้ตัวแปรเลือกพอร์ตได้</span></div></a>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/sensor-colour-en.png" width="294" height="48" alt="sensor 1 is Green ?" loading="lazy"><img lang="th" src="img/blocks/sensor-colour-th.png" width="315" height="48" alt="เซ็นเซอร์ 1 เป็น สีเขียว ?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">sensor is Green ?</span><span lang="th">เซ็นเซอร์ เป็น สีเขียว ?</span></b><span lang="en">True in the chosen zone: green below 300, yellow 300 to 700, red above 700.</span><span lang="th">เป็นจริงเมื่อค่าอยู่ในช่วงสีที่เลือก โดยช่วงสีเขียวคือต่ำกว่า 300 สีเหลืองคือ 300 ถึง 700 และสีแดงคือมากกว่า 700</span></div></div>
+</div>
+<h3><span lang="en">The menu of the "sensor is Green ?" block</span><span lang="th">เมนูของบล็อก “เซ็นเซอร์ เป็น สีเขียว ?”</span></h3>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">What it gives</span><span lang="th">ผลที่ได้</span></th><th><span lang="en">Readings</span><span lang="th">ช่วงค่า</span></th></tr></thead>
+  <tbody>
+    <tr id="op-green"><td><code><span lang="en">Green</span><span lang="th">สีเขียว</span></code></td><td><span lang="en">True when the reading is low.</span><span lang="th">เป็นจริงเมื่อค่าที่อ่านได้อยู่ในช่วงต่ำ</span></td><td><span lang="en">below 300</span><span lang="th">ต่ำกว่า 300</span></td></tr>
+    <tr id="op-yellow"><td><code><span lang="en">Yellow</span><span lang="th">สีเหลือง</span></code></td><td><span lang="en">True when the reading is in the middle. 300 and 700 count as yellow.</span><span lang="th">เป็นจริงเมื่อค่าที่อ่านได้อยู่ในช่วงกลาง โดยนับ 300 และ 700 เป็นสีเหลืองด้วย</span></td><td><span lang="en">300 to 700</span><span lang="th">300 ถึง 700</span></td></tr>
+    <tr id="op-red"><td><code><span lang="en">Red</span><span lang="th">สีแดง</span></code></td><td><span lang="en">True when the reading is high.</span><span lang="th">เป็นจริงเมื่อค่าที่อ่านได้อยู่ในช่วงสูง</span></td><td><span lang="en">above 700</span><span lang="th">มากกว่า 700</span></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="switches"><span lang="en">Buttons and switches</span><span lang="th">ปุ่มกดและสวิทช์</span></h2>
+<div class="cards">
+  <a class="card" id="op-switch-pressed" href="sensing/switch-pressed.html"><div class="pic"><img lang="en" src="img/blocks/switch-pressed-en.png" width="254" height="48" alt="switch 1 is pressed?" loading="lazy"><img lang="th" src="img/blocks/switch-pressed-th.png" width="214" height="48" alt="สวิทช์ 1 ถูกกด?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></b><span lang="en">True while the button on a sensor port is held down.</span><span lang="th">ถ้ากดปุ่มที่ต่อกับพอร์ตเซ็นเซอร์ค้างไว้ บล็อกนี้จะเป็นจริงตลอดเวลาที่กด</span></div></a>
+  <a class="card" id="op-just-pressed" href="sensing/switch-just-pressed.html"><div class="pic"><img lang="en" src="img/blocks/switch-just-pressed-en.png" width="246" height="120" alt="if switch 1 just pressed do one time" loading="lazy"><img lang="th" src="img/blocks/switch-just-pressed-th.png" width="234" height="120" alt="ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ ครั้งเดียว" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></b><span lang="en">Runs its blocks once, at the moment the button goes down.</span><span lang="th">ทำงานตามบล็อกข้างในหนึ่งครั้ง ตรงจังหวะที่เรากดปุ่มลงไป</span></div></a>
+  <a class="card" id="op-just-released" href="sensing/switch-just-pressed.html#released"><div class="pic"><img lang="en" src="img/blocks/switch-just-released-en.png" width="251" height="120" alt="if switch 1 just released do one time" loading="lazy"><img lang="th" src="img/blocks/switch-just-released-th.png" width="253" height="120" alt="ถ้าสวิทช์ 1 พึ่งจะถูกปล่อย ทำ ครั้งเดียว" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">if switch just released</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกปล่อย</span></b><span lang="en">Runs its blocks once, at the moment the button is let go.</span><span lang="th">ทำงานตามบล็อกข้างในหนึ่งครั้ง ตรงจังหวะที่เราปล่อยปุ่ม</span></div></a>
+</div>
+
+<h2 id="built-in"><span lang="en">Built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></h2>
+<p lang="en">These blocks read the sensors on the board itself, so nothing needs plugging in.</p>
+<p lang="th">บล็อกกลุ่มนี้อ่านค่าจากเซ็นเซอร์ที่อยู่บนบอร์ดเอง เราจึงไม่ต้องเสียบอะไรเพิ่ม</p>
+<div class="cards">
+  <a class="card" id="op-illuminance" href="sensing/illuminance.html"><div class="pic"><img lang="en" src="img/blocks/illuminance-en.png" width="113" height="48" alt="illuminance" loading="lazy"><img lang="th" src="img/blocks/illuminance-th.png" width="113" height="48" alt="illuminance" loading="lazy"></div>
+    <div class="txt"><b>illuminance</b><span lang="en">How bright the light is, in lux.</span><span lang="th">แสงสว่างมากแค่ไหน มีหน่วยเป็นลักซ์</span></div></a>
+  <div class="card" id="op-proximity"><div class="pic"><img lang="en" src="img/blocks/proximity-en.png" width="97" height="48" alt="proximity" loading="lazy"><img lang="th" src="img/blocks/proximity-th.png" width="97" height="48" alt="proximity" loading="lazy"></div>
+    <div class="txt"><b>proximity</b><span lang="en">The light sensor's proximity reading, from 0 to 255.</span><span lang="th">ค่าระยะใกล้ที่อ่านจากเซ็นเซอร์แสง มีค่าตั้งแต่ 0 ถึง 255</span></div></div>
+  <div class="card" id="op-temperature"><div class="pic"><img lang="en" src="img/blocks/temperature-en.png" width="151" height="48" alt="temperature (°C)" loading="lazy"><img lang="th" src="img/blocks/temperature-th.png" width="151" height="48" alt="temperature (°C)" loading="lazy"></div>
+    <div class="txt"><b>temperature (°C)</b><span lang="en">Whole degrees Celsius. The fraction is cut off, not rounded.</span><span lang="th">อุณหภูมิเป็นองศาเซลเซียสแบบจำนวนเต็ม โดยตัดทศนิยมทิ้งไปเลย ไม่ได้ปัดเศษ</span></div></div>
+  <div class="card" id="op-humidity"><div class="pic"><img lang="en" src="img/blocks/humidity-en.png" width="121" height="48" alt="humidity (%)" loading="lazy"><img lang="th" src="img/blocks/humidity-th.png" width="121" height="48" alt="humidity (%)" loading="lazy"></div>
+    <div class="txt"><b>humidity (%)</b><span lang="en">Relative humidity, in whole percent.</span><span lang="th">ความชื้นสัมพัทธ์ เป็นเปอร์เซ็นต์แบบจำนวนเต็ม</span></div></div>
+  <div class="card" id="op-acceleration"><div class="pic"><img lang="en" src="img/blocks/acceleration-en.png" width="119" height="48" alt="acceleration" loading="lazy"><img lang="th" src="img/blocks/acceleration-th.png" width="119" height="48" alt="acceleration" loading="lazy"></div>
+    <div class="txt"><b>acceleration</b><span lang="en">The board's combined acceleration.</span><span lang="th">ความเร่งรวมของบอร์ด</span></div></div>
+  <div class="card" id="op-acceleration-axis"><div class="pic"><img lang="en" src="img/blocks/acceleration-axis-en.png" width="228" height="48" alt="acceleration on axis X" loading="lazy"><img lang="th" src="img/blocks/acceleration-axis-th.png" width="228" height="48" alt="acceleration on axis X" loading="lazy"></div>
+    <div class="txt"><b>acceleration on axis</b><span lang="en">Acceleration along the X, Y or Z axis, in m/s².</span><span lang="th">ความเร่งตามแกน X, Y หรือ Z หน่วยเป็น m/s²</span></div></div>
+  <div class="card" id="op-motion"><div class="pic"><img lang="en" src="img/blocks/motion-is-en.png" width="336" height="48" alt="board motion/orientation is None ?" loading="lazy"><img lang="th" src="img/blocks/motion-is-th.png" width="336" height="48" alt="board motion/orientation is None ?" loading="lazy"></div>
+    <div class="txt"><b>board motion/orientation is</b><span lang="en">True when the board's last motion matches the choice: tilt, face up, face down, shake, free fall or a hit.</span><span lang="th">เป็นจริงเมื่อบอร์ดเคลื่อนไหวครั้งล่าสุดตรงกับแบบที่เลือก ซึ่งมีให้เลือกทั้งเอียง หงายหน้า คว่ำหน้า เขย่า ตกอิสระ และกระแทก</span></div></div>
+  <div class="card" id="loudness"><div class="pic"><img lang="en" src="img/blocks/b-sensor_loudness_level-en.png" width="133" height="48" alt="loudness level" loading="lazy"><img lang="th" src="img/blocks/b-sensor_loudness_level-th.png" width="133" height="48" alt="loudness level" loading="lazy"></div>
+    <div class="txt"><b>loudness level</b><span lang="en">How loud the sound around the board is, from the microphone.</span><span lang="th">เสียงรอบ ๆ บอร์ดดังแค่ไหน วัดจากไมโครโฟน</span></div></div>
+  <a class="card" id="op-multi-port" href="advanced/multi-configurable.html#values"><div class="pic"><img lang="en" src="img/blocks/b-gogo_multi_port_reading-en.png" width="255" height="48" alt="Temperature on Multi Port" loading="lazy"><img lang="th" src="img/blocks/b-gogo_multi_port_reading-th.png" width="209" height="48" alt="อุณหภูมิ ที่พอร์ตมัลติ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">… on Multi Port</span><span lang="th">… ที่พอร์ตมัลติ</span></b><span lang="en">A reading from a digital sensor plugged into the purple Multi port, such as temperature or humidity. Needs firmware 4.0.</span><span lang="th">ค่าจากเซ็นเซอร์ดิจิทัลที่เสียบไว้ที่พอร์ต Multi สีม่วง เช่น ค่าอุณหภูมิหรือความชื้น ต้องใช้เฟิร์มแวร์ 4.0</span></div></a>
+</div>
+<h3><span lang="en">The menu of the "board motion/orientation is" block</span><span lang="th">เมนูของบล็อก “board motion/orientation is”</span></h3>
+<p lang="en">The block is true when the board's latest motion or position matches the choice.</p>
+<p lang="th">บล็อกนี้จะเป็นจริงเมื่อการเคลื่อนไหวหรือท่าวางล่าสุดของบอร์ดตรงกับตัวเลือกที่เลือกไว้</p>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">True when</span><span lang="th">เป็นจริงเมื่อ</span></th><th><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></th></tr></thead>
+  <tbody>
+    <tr id="op-motion-none"><td><code>None</code></td><td><span lang="en">None of the other choices.</span><span lang="th">ไม่ตรงกับตัวเลือกอื่นเลย</span></td><td><code>boardgesture = 0</code></td></tr>
+    <tr id="op-tilt-up"><td><code>Tilt Up</code></td><td><span lang="en">The board is tilted up.</span><span lang="th">บอร์ดเอียงขึ้น</span></td><td><code>boardgesture = 1</code></td></tr>
+    <tr id="op-tilt-down"><td><code>Tilt Down</code></td><td><span lang="en">The board is tilted down.</span><span lang="th">บอร์ดเอียงลง</span></td><td><code>boardgesture = 2</code></td></tr>
+    <tr id="op-tilt-left"><td><code>Tilt Left</code></td><td><span lang="en">The board is tilted to the left.</span><span lang="th">บอร์ดเอียงไปทางซ้าย</span></td><td><code>boardgesture = 3</code></td></tr>
+    <tr id="op-tilt-right"><td><code>Tilt Right</code></td><td><span lang="en">The board is tilted to the right.</span><span lang="th">บอร์ดเอียงไปทางขวา</span></td><td><code>boardgesture = 4</code></td></tr>
+    <tr id="op-face-up"><td><code>Face Up</code></td><td><span lang="en">The board lies flat with its screen facing up.</span><span lang="th">บอร์ดวางราบ โดยหันหน้าจอขึ้นด้านบน</span></td><td><code>boardgesture = 5</code></td></tr>
+    <tr id="op-face-down"><td><code>Face Down</code></td><td><span lang="en">The board lies flat with its screen facing down.</span><span lang="th">บอร์ดวางคว่ำ โดยหันหน้าจอลงด้านล่าง</span></td><td><code>boardgesture = 6</code></td></tr>
+    <tr id="op-free-fall"><td><code>Free Fall</code></td><td><span lang="en">The board is falling, for example when it is dropped.</span><span lang="th">บอร์ดกำลังตกลงมา เช่น ตอนที่ทำบอร์ดหล่น</span></td><td><code>boardgesture = 7</code></td></tr>
+    <tr id="op-shake"><td><code>Shake</code></td><td><span lang="en">The board is shaken back and forth.</span><span lang="th">บอร์ดโดนเขย่าไปมา</span></td><td><code>boardgesture = 8</code></td></tr>
+    <tr id="op-hit-3g"><td><code>Hit 3G</code></td><td><span lang="en">The board is hit with a force of 3 to 6 g. One g is the pull of the Earth's gravity.</span><span lang="th">บอร์ดโดนกระแทกด้วยแรง 3 ถึง 6 g โดย 1 g เท่ากับแรงโน้มถ่วงของโลก</span></td><td><code>boardgesture = 9</code></td></tr>
+    <tr id="op-hit-6g"><td><code>Hit 6G</code></td><td><span lang="en">The board is hit with a force of 6 to 8 g.</span><span lang="th">บอร์ดโดนกระแทกด้วยแรง 6 ถึง 8 g</span></td><td><code>boardgesture = 10</code></td></tr>
+    <tr id="op-hit-8g"><td><code>Hit 8G</code></td><td><span lang="en">The board is hit with a force of more than 8 g.</span><span lang="th">บอร์ดโดนกระแทกด้วยแรงมากกว่า 8 g</span></td><td><code>boardgesture = 11</code></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="filters"><span lang="en">Smoothing a sensor port</span><span lang="th">ทำให้ค่าจากพอร์ตเซ็นเซอร์เรียบขึ้น</span></h2>
+<p lang="en">Under <b>more</b> at the end of Sensing are filters for sensor ports 1 to 4. A filter can smooth a jumpy reading, or keep the highest or lowest value seen so far. They work the same way as the variable filters in <a href="advanced/filter.html">Advanced › Filter</a>, which explains each kind.</p>
+<p lang="th">ตรง <b>เพิ่มเติม</b> ท้ายหมวดเซ็นเซอร์ มีบล็อกตัวกรองสำหรับพอร์ตเซ็นเซอร์ 1 ถึง 4 ตัวกรองช่วยให้ค่าที่กระโดดไปมาเรียบขึ้น หรือช่วยจำค่าสูงสุดหรือต่ำสุดที่อ่านได้จนถึงตอนนี้ ตัวกรองเหล่านี้ใช้แบบเดียวกับตัวกรองของตัวแปรใน <a href="advanced/filter.html">Advanced › Filter</a> ซึ่งมีคำอธิบายตัวกรองแต่ละแบบไว้แล้ว</p>
+<div class="cards">
+  <a class="card" id="op-filter-set" href="advanced/filter.html#types"><div class="pic"><img lang="en" src="img/blocks/b-sensor_filter_set-en.png" width="296" height="64" alt="set filter average to input 1" loading="lazy"><img lang="th" src="img/blocks/b-sensor_filter_set-th.png" width="296" height="64" alt="set filter average to input 1" loading="lazy"></div>
+    <div class="txt"><b>set filter … to input</b><span lang="en">Gives a sensor port a filter: average, rate, max, min or amplify.</span><span lang="th">ใส่ตัวกรองให้พอร์ตเซ็นเซอร์ มีให้เลือก average, rate, max, min หรือ amplify</span></div></a>
+  <a class="card" id="op-rate-threshold" href="advanced/filter.html#types"><div class="pic"><img lang="en" src="img/blocks/b-sensor_filter_ratethreshold_set-en.png" width="309" height="64" alt="set rate threshold 10 to input 1" loading="lazy"><img lang="th" src="img/blocks/b-sensor_filter_ratethreshold_set-th.png" width="309" height="64" alt="set rate threshold 10 to input 1" loading="lazy"></div>
+    <div class="txt"><b>set rate threshold</b><span lang="en">For the rate filter: the reading that counts as one beat.</span><span lang="th">ใช้กับตัวกรอง rate เพื่อบอกว่าค่าถึงเท่าไรจึงจะนับเป็นหนึ่งจังหวะ</span></div></a>
+  <a class="card" id="op-average-weight" href="advanced/filter.html#types"><div class="pic"><img lang="en" src="img/blocks/b-sensor_filter_averageweight_set-en.png" width="320" height="64" alt="set average weight 10 to input 1" loading="lazy"><img lang="th" src="img/blocks/b-sensor_filter_averageweight_set-th.png" width="320" height="64" alt="set average weight 10 to input 1" loading="lazy"></div>
+    <div class="txt"><b>set average weight</b><span lang="en">For the average filter: a bigger weight smooths more.</span><span lang="th">ใช้กับตัวกรอง average ยิ่งใส่น้ำหนักมาก ค่าที่ได้ก็ยิ่งเรียบ</span></div></a>
+  <a class="card" id="op-minmax-reset" href="advanced/filter.html#reset"><div class="pic"><img lang="en" src="img/blocks/b-sensor_filter_minmax_reset-en.png" width="332" height="64" alt="reset min/max value of filtered input 1" loading="lazy"><img lang="th" src="img/blocks/b-sensor_filter_minmax_reset-th.png" width="332" height="64" alt="reset min/max value of filtered input 1" loading="lazy"></div>
+    <div class="txt"><b>reset min/max value of filtered input</b><span lang="en">Starts max or min again from the present reading.</span><span lang="th">ให้ตัวกรอง max หรือ min เริ่มนับใหม่จากค่าที่อ่านได้ตอนนี้</span></div></a>
+</div>
+
+<h2 id="sensor-set"><span lang="en">Sensors to plug in</span><span lang="th">เซ็นเซอร์ที่ต่อเพิ่มได้</span></h2>
+<p lang="en">The GoGo Sensor Set 7C is one panel of modules that break apart by hand: light and IR proximity sensors, limit switches, a knob, a 5-way joystick, a rain sensor, a temperature and humidity sensor, LEDs, and cable adapters.</p>
+<p lang="th">ชุดเซ็นเซอร์ GoGo Sensor Set 7C เป็นแผงโมดูลแผ่นเดียวที่ใช้มือหักแยกเป็นชิ้น ๆ ได้ ในแผงมีเซ็นเซอร์แสง เซ็นเซอร์ IR ระยะใกล้ ลิมิตสวิทช์ ปุ่มหมุน จอยสติก 5 ทิศทาง เซ็นเซอร์น้ำฝน เซ็นเซอร์อุณหภูมิและความชื้น หลอด LED และตัวแปลงสาย</p>
+<figure style="margin:16px 0"><img src="img/board/sensor-set-7c-diagram.webp" width="1999" height="1051" alt="GoGo Sensor Set 7C panel with each module labelled"></figure>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">An empty sensor port reads <b>0</b>.</span><span lang="th">พอร์ตเซ็นเซอร์ที่ไม่ได้เสียบอะไรจะอ่านได้ <b>0</b></span></li>
+  <li><span lang="en">Sensor port readings are relative numbers from 0 to 1023, not units like °C.</span><span lang="th">ค่าจากพอร์ตเซ็นเซอร์เป็นตัวเลขเปรียบเทียบตั้งแต่ 0 ถึง 1023 ไม่ได้มีหน่วยวัดอย่าง °C</span></li>
+  <li><span lang="en">To see a value live, watch the sensor card in GoGo Code, or the Inputs screen on the board.</span><span lang="th">ถ้าอยากเห็นค่าที่เปลี่ยนไปทันที ให้ดูที่การ์ดเซ็นเซอร์ใน GoGo Code หรือหน้าจอ Inputs บนบอร์ด</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>turn Clockwise / reverse direction · GoGo Board 7</title>
+<meta name="claude:search" content="The direction blocks of GoGo Code for the GoGo Board 7: turn Clockwise, turn Counter-Clockwise and reverse direction, the port light colours, two example programs drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The direction blocks of GoGo Code for the GoGo Board 7: turn Clockwise, turn Counter-Clockwise and reverse direction, the port light colours, two example programs drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#f3a73c"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a><ul><li><a href="../output/talk-to-output.html"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a></li><li><a href="../output/turn-on-off.html"><span lang="en">turn on / turn off</span><span lang="th">ให้ เปิด / ให้ ปิด</span></a></li><li><a href="../output/turn-on-for.html"><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></a></li><li><a href="../output/power.html"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a></li><li><a href="../output/direction.html" aria-current="page"><span lang="en">direction</span><span lang="th">ทิศทาง</span></a></li></ul></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../output.html"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a><span aria-hidden="true">›</span><span><span lang="en">turn Clockwise / reverse direction</span><span lang="th">หมุนตามเข็ม / กลับทิศ</span></span></nav><h1><span lang="en">turn Clockwise / reverse direction</span><span lang="th">หมุนตามเข็ม / กลับทิศ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-motor_action_thisway-en.png" width="191" height="64" alt="turn Clockwise block" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_thisway-th.png" width="182" height="64" alt="บล็อก หมุนตามเข็ม" loading="lazy"></div>
+<p class="lead" lang="en">These blocks choose which way the motors on the chosen output ports turn. "turn Clockwise" and "turn Counter-Clockwise" set a direction, and "reverse direction" switches to the other one.</p>
+<p class="lead" lang="th">บล็อกกลุ่มนี้ใช้กำหนดว่ามอเตอร์บนพอร์ตเอาต์พุตที่เลือกไว้จะหมุนไปทางไหน "หมุนตามเข็ม" กับ "หมุนทวนเข็ม" ใช้ตั้งทิศ ส่วน "กลับทิศ" ใช้สลับไปหมุนอีกทางหนึ่ง</p>
+
+<h2><span lang="en">The blocks</span><span lang="th">บล็อกในกลุ่มนี้</span></h2>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_thisway-en.png" width="191" height="64" alt="turn Clockwise" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_thisway-th.png" width="182" height="64" alt="หมุนตามเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Clockwise</span><span lang="th">หมุนตามเข็ม</span></b><span lang="en">The port light shows green.</span><span lang="th">ไฟที่พอร์ตจะเป็นสีเขียว</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_thisway-2-en.png" width="253" height="64" alt="turn Counter-Clockwise" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_thisway-2-th.png" width="184" height="64" alt="หมุนทวนเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Counter-Clockwise</span><span lang="th">หมุนทวนเข็ม</span></b><span lang="en">The port light shows red.</span><span lang="th">ไฟที่พอร์ตจะเป็นสีแดง</span></div></div>
+  <div class="card" id="reverse"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_rd-en.png" width="164" height="64" alt="reverse direction" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_rd-th.png" width="97" height="64" alt="กลับทิศ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">reverse direction</span><span lang="th">กลับทิศ</span></b><span lang="en">Whichever way the motor turns now, it turns the other way.</span><span lang="th">ไม่ว่าตอนนี้มอเตอร์หมุนทางไหน ก็จะเปลี่ยนไปหมุนอีกทาง</span></div></div>
+</div>
+<p lang="en">"turn Clockwise" and "turn Counter-Clockwise" are one block: click the word in the block to switch.</p>
+<p lang="th">"หมุนตามเข็ม" กับ "หมุนทวนเข็ม" เป็นบล็อกเดียวกัน คลิกที่คำในบล็อกก็สลับได้</p>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<dl class="vals">
+  <dt><span lang="en">At power-on</span><span lang="th">ตอนเปิดบอร์ด</span></dt>
+  <dd><span lang="en">Counter-clockwise (red).</span><span lang="th">หมุนทวนเข็ม (ไฟสีแดง)</span></dd>
+  <dt><span lang="en">Between runs</span><span lang="th">เมื่อรันโปรแกรมใหม่</span></dt>
+  <dd><span lang="en">Not reset. The board keeps the last direction.</span><span lang="th">ค่าไม่รีเซ็ต บอร์ดยังใช้ทิศที่ตั้งไว้ครั้งล่าสุด</span></dd>
+  <dt><span lang="en">The real direction</span><span lang="th">ทิศที่หมุนจริง</span></dt>
+  <dd><span lang="en">Depends on which way the motor's plug is in. Flip the plug and the motor turns the other way.</span><span lang="th">ขึ้นอยู่กับว่าเราเสียบปลั๊กมอเตอร์ด้านไหน ถ้ากลับด้านปลั๊ก มอเตอร์ก็จะหมุนกลับทาง</span></dd>
+  <dt><span lang="en">Changing while running</span><span lang="th">เปลี่ยนทิศขณะหมุน</span></dt>
+  <dd><span lang="en">The motor starts again from 0 and speeds up over about 100 ms.</span><span lang="th">มอเตอร์จะเริ่มจาก 0 ใหม่ แล้วค่อย ๆ เร่งขึ้นในช่วงเวลาประมาณ 100 มิลลิวินาที</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-output-cw-ccw-en.png" width="345" height="425" alt="to start: talk to output 1, forever: turn Clockwise, turn on for 1000 ms, turn Counter-Clockwise, turn on for 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-output-cw-ccw-th.png" width="351" height="425" alt="กำหนด start: สั่งงานเอาต์พุต 1 วนซ้ำตลอด: หมุนตามเข็ม เปิดเป็นเวลา 1000 มิลลิวินาที หมุนทวนเข็ม เปิดเป็นเวลา 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">One way, then the other</span><span lang="th">หมุนไปแล้วหมุนกลับ</span></h3>
+    <p lang="en">The motor turns clockwise for one second, then counter-clockwise for one second, over and over. Watch the light at port 1 change between green and red.</p>
+    <p lang="th">มอเตอร์หมุนตามเข็ม 1 วินาที แล้วหมุนทวนเข็มอีก 1 วินาที สลับกันไปเรื่อย ๆ ลองสังเกตไฟที่พอร์ต 1 ดู จะเห็นว่าเปลี่ยนเป็นสีเขียวกับสีแดงสลับกัน</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-output-reverse-en.png" width="345" height="425" alt="to start: talk to output 1, turn Clockwise, turn on, forever: wait 2000 ms, reverse direction" loading="lazy"><img lang="th" src="../img/blocks/ex-output-reverse-th.png" width="351" height="425" alt="กำหนด start: สั่งงานเอาต์พุต 1 หมุนตามเข็ม ให้เปิด วนซ้ำตลอด: รอ 2000 มิลลิวินาที กลับทิศ" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Back and forth</span><span lang="th">เดินหน้าถอยหลัง</span></h3>
+    <p lang="en">The motor stays on, and every two seconds "reverse direction" turns it the other way. A car on this program drives forward and back.</p>
+    <p lang="th">มอเตอร์เปิดค้างไว้ตลอด แล้วทุก ๆ 2 วินาที "กลับทิศ" ก็สั่งให้หมุนกลับอีกทาง รถที่ใช้โปรแกรมนี้จึงวิ่งไปข้างหน้าแล้วถอยหลังสลับกันไป</p>
+    <p lang="en">"turn Clockwise" at the start makes the first direction the same on every run.</p>
+    <p lang="th">ที่ใส่ "หมุนตามเข็ม" ไว้ตอนต้นโปรแกรม ก็เพื่อให้มอเตอร์เริ่มหมุนทางเดิมทุกครั้งที่รัน</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  output1,
+  cw
+  on
+  forever
+  [
+    wait 2000
+    rd
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The motor turns the wrong way</span><span lang="th">มอเตอร์หมุนผิดทาง</span></h3>
+<p lang="en">The direction depends on how the motor is plugged in. Swap "turn Clockwise" for "turn Counter-Clockwise", add "reverse direction", or flip the plug.</p>
+<p lang="th">ทิศที่มอเตอร์หมุนขึ้นอยู่กับว่าเสียบปลั๊กไว้ด้านไหน แก้ได้โดยเปลี่ยน "หมุนตามเข็ม" เป็น "หมุนทวนเข็ม" หรือเพิ่ม "กลับทิศ" หรือจะกลับด้านปลั๊กก็ได้</p>
+<h3><span lang="en">The motor goes the other way from last time</span><span lang="th">มอเตอร์หมุนคนละทางกับครั้งก่อน</span></h3>
+<p lang="en">The direction is not reset when a program starts. A "reverse direction" in the last run, or a change on the Outputs screen, carries over. Set the direction near the start of the program.</p>
+<p lang="th">เมื่อเริ่มโปรแกรมใหม่ ทิศการหมุนจะไม่รีเซ็ต ถ้ารอบก่อนมี "กลับทิศ" หรือมีคนเปลี่ยนทิศที่หน้าจอ Outputs ไว้ ทิศนั้นก็จะค้างมาด้วย เราจึงควรตั้งทิศไว้ตอนต้นโปรแกรม</p>
+<h3><span lang="en">"motor A turning CW?" checks the wrong port</span><span lang="th">"มอเตอร์ A กำลังหมุนตามเข็ม?" ตรวจผิดพอร์ต</span></h3>
+<p lang="en">This check block names the ports A to D: A is port 1, B is port 2, C is port 3 and D is port 4.</p>
+<p lang="th">บล็อกตรวจนี้เรียกพอร์ตเป็น A ถึง D โดย A คือพอร์ต 1, B คือพอร์ต 2, C คือพอร์ต 3 และ D คือพอร์ต 4</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../output/power.html"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a></li>
+  <li><a href="../output/turn-on-for.html"><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></a></li>
+  <li><a href="../output.html"><span lang="en">All Output blocks</span><span lang="th">บล็อกเอาต์พุตทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

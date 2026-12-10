@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>get timer and reset timer · GoGo Board 7</title>
+<meta name="claude:search" content="The timer blocks of GoGo Code for the GoGo Board 7: what get timer counts, why to reset it first, a stopwatch and a reaction-time game drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The timer blocks of GoGo Code for the GoGo Board 7: what get timer counts, why to reset it first, a stopwatch and a reaction-time game drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#a55d3a"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a><ul><li><a href="../time/wait.html"><span lang="en">wait</span><span lang="th">รอ</span></a></li><li><a href="../time/timer.html" aria-current="page"><span lang="en">timer</span><span lang="th">ไทม์เมอร์</span></a></li><li><a href="../time/clock.html"><span lang="en">clock</span><span lang="th">นาฬิกา</span></a></li><li><a href="../time/ticks.html"><span lang="en">Ticks</span><span lang="th">Tick</span></a></li></ul></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../time.html"><span lang="en">Time</span><span lang="th">เวลา</span></a><span aria-hidden="true">›</span><span><span lang="en">get timer and reset timer</span><span lang="th">ค่าไทม์เมอร์ และ รีเซ็ตไทม์เมอร์</span></span></nav><h1><span lang="en">get timer and reset timer</span><span lang="th">ค่าไทม์เมอร์ และ รีเซ็ตไทม์เมอร์</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-action_gettimer-en.png" width="116" height="48" alt="get timer block" loading="lazy"><img lang="th" src="../img/blocks/b-action_gettimer-th.png" width="133" height="48" alt="บล็อก ค่าไทม์เมอร์" loading="lazy"></div>
+<p class="lead" lang="en">The board has a timer that counts milliseconds all the time. "get timer" tells us how far it has counted, and "reset timer" sets it back to 0. Together they measure how long something takes.</p>
+<p class="lead" lang="th">บอร์ดมีไทม์เมอร์ (ตัวจับเวลา) ที่นับเวลาเป็นมิลลิวินาทีไปเรื่อย ๆ อยู่ตลอด บล็อก "ค่าไทม์เมอร์" บอกว่าตอนนี้นับไปได้เท่าไรแล้ว ส่วน "รีเซ็ตไทม์เมอร์" ตั้งไทม์เมอร์กลับเป็น 0 ถ้าใช้สองบล็อกนี้คู่กัน เราก็จับเวลาได้ว่างานหนึ่ง ๆ ใช้เวลานานเท่าไร</p>
+<div class="pic"><img lang="en" src="../img/blocks/b-action_reset_timer-en.png" width="122" height="64" alt="reset timer block" loading="lazy"><img lang="th" src="../img/blocks/b-action_reset_timer-th.png" width="140" height="64" alt="บล็อก รีเซ็ตไทม์เมอร์" loading="lazy"></div>
+
+<h2><span lang="en">The value</span><span lang="th">ค่าที่ได้</span></h2>
+<dl class="vals">
+  <dt><span lang="en">Unit</span><span lang="th">หน่วย</span></dt>
+  <dd><span lang="en">Milliseconds. 1000 is one second. Divide by 1000 to get seconds.</span><span lang="th">มิลลิวินาที ค่า 1000 ก็คือ 1 วินาที ถ้าอยากได้ค่าเป็นวินาที ให้นำไปหารด้วย 1000</span></dd>
+  <dt><span lang="en">When a program starts</span><span lang="th">ตอนโปรแกรมเริ่มทำงาน</span></dt>
+  <dd><span lang="en">The timer is <b>not</b> set to 0. It goes on counting from before, until "reset timer" runs.</span><span lang="th">ไทม์เมอร์<b>ไม่ได้</b>กลับเป็น 0 แต่จะนับต่อจากค่าเดิมไปเรื่อย ๆ จนกว่าโปรแกรมจะทำบล็อก "รีเซ็ตไทม์เมอร์"</span></dd>
+  <dt><span lang="en">Accuracy</span><span lang="th">ความละเอียด</span></dt>
+  <dd><span lang="en">Exact to the millisecond for about the first 4.6 hours. After that it counts in steps of 2 ms or more.</span><span lang="th">นับได้ละเอียดทุกมิลลิวินาทีในช่วงประมาณ 4.6 ชั่วโมงแรก หลังจากนั้นจะนับทีละ 2 มิลลิวินาทีหรือมากกว่า</span></dd>
+  <dt><span lang="en">Background blocks</span><span lang="th">บล็อกที่ทำงานเบื้องหลัง</span></dt>
+  <dd><span lang="en">Each background task has its own timer, starting at 0. "reset timer" resets only the timer of the part of the program that runs it.</span><span lang="th">งานเบื้องหลังแต่ละงานมีไทม์เมอร์ของตัวเองที่เริ่มนับจาก 0 และบล็อก "รีเซ็ตไทม์เมอร์" ก็รีเซ็ตเฉพาะไทม์เมอร์ของโปรแกรมส่วนที่ทำบล็อกนั้นเท่านั้น</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-time-stopwatch-en.png" width="436" height="337" alt="to start: reset timer; forever: show number (get timer / 1000), wait 100 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-time-stopwatch-th.png" width="439" height="337" alt="กำหนด start: รีเซ็ตไทม์เมอร์ วนซ้ำตลอด: แสดงตัวเลข (ค่าไทม์เมอร์ / 1000) รอ 100 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A stopwatch</span><span lang="th">นาฬิกาจับเวลา</span></h3>
+    <p lang="en">The screen counts up in seconds from 0.0: 0.1, 0.2, 0.3 and so on. Dividing by 1000 turns milliseconds into seconds, and the screen shows one decimal place.</p>
+    <p lang="th">หน้าจอจะนับเวลาขึ้นไปทีละหนึ่งในสิบวินาที เริ่มจาก 0.0 แล้วเป็น 0.1, 0.2, 0.3 ไปเรื่อย ๆ เราหารค่าไทม์เมอร์ด้วย 1000 เพื่อเปลี่ยนมิลลิวินาทีเป็นวินาที ส่วนหน้าจอก็แสดงทศนิยมหนึ่งตำแหน่งให้อยู่แล้ว</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-time-reaction-en.png" width="356" height="393" alt="to start: show text READY, wait 2 second(s), show text GO, reset timer, wait until switch 1 is pressed?, show number get timer" loading="lazy"><img lang="th" src="../img/blocks/ex-time-reaction-th.png" width="315" height="393" alt="กำหนด start: แสดงตัวหนังสือ READY รอ 2 วินาที แสดงตัวหนังสือ GO รีเซ็ตไทม์เมอร์ รอจนกว่า สวิทช์ 1 ถูกกด? แสดงตัวเลข ค่าไทม์เมอร์" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">How fast are we?</span><span lang="th">เรากดปุ่มได้เร็วแค่ไหน</span></h3>
+    <p lang="en">Plug a button into sensor port 1. When the screen says GO, press it as fast as we can. The screen then shows our reaction time in milliseconds. Press Run again for another try, and see who in the class is fastest.</p>
+    <p lang="th">เสียบปุ่มกดไว้ที่พอร์ตเซ็นเซอร์ 1 พอหน้าจอขึ้นคำว่า GO ก็รีบกดปุ่มให้เร็วที่สุด แล้วหน้าจอจะบอกว่าเราใช้เวลากี่มิลลิวินาทีกว่าจะกดปุ่มได้ อยากลองอีกรอบก็กดรัน ใหม่ แล้วมาดูกันว่าใครในห้องกดได้เร็วที่สุด</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The timer starts at a big number</span><span lang="th">ไทม์เมอร์เริ่มที่ตัวเลขสูงมาก</span></h3>
+<p lang="en">The timer keeps counting from earlier runs. Put "reset timer" before we time anything, as both examples do.</p>
+<p lang="th">ไทม์เมอร์นับต่อจากการรันครั้งก่อน ๆ เราจึงต้องวาง "รีเซ็ตไทม์เมอร์" ไว้ก่อนเริ่มจับเวลาทุกครั้ง เหมือนในตัวอย่างทั้งสอง</p>
+<h3><span lang="en">The timer in a background block reads differently</span><span lang="th">ไทม์เมอร์ในบล็อกเบื้องหลังได้ค่าไม่ตรงกับส่วนอื่น</span></h3>
+<p lang="en">Each background task has its own timer. Reset and read the timer in the same part of the program.</p>
+<p lang="th">งานเบื้องหลังแต่ละงานมีไทม์เมอร์แยกกัน เราจึงควรรีเซ็ตและอ่านค่าไทม์เมอร์ในส่วนเดียวกันของโปรแกรม</p>
+
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  resett
+  forever
+  [
+    show ( timer / 1000 )
+    wait 100
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../time/wait.html"><span lang="en">wait</span><span lang="th">รอ</span></a></li>
+  <li><a href="../display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li>
+  <li><a href="../time.html"><span lang="en">All Time blocks</span><span lang="th">บล็อกเวลาทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud Services: IFTTT and LINE · GoGo Board 7</title>
+<meta name="claude:search" content="The Cloud Services blocks of GoGo Code for the GoGo Board 7: what we need before the board can send to IFTTT or LINE, two example programs, and why a message may not arrive. English and Thai.">
+<meta name="description" content="The Cloud Services blocks of GoGo Code for the GoGo Board 7: what we need before the board can send to IFTTT or LINE, two example programs, and why a message may not arrive. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#813aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a><ul><li><a href="../advanced/cloud-services.html" aria-current="page"><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></a></li><li><a href="../advanced/background.html"><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></a></li><li><a href="../advanced/multi-configurable.html"><span lang="en">Multi & Configurable</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้</span></a></li><li><a href="../advanced/remote-sensor.html"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></a></li><li><a href="../advanced/vernier.html">Vernier</a></li><li><a href="../advanced/filter.html">Filter</a></li></ul></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../advanced.html">Advanced</a><span aria-hidden="true">›</span><span><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></span></nav><h1><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-line_send_message-en.png" width="251" height="64" alt="Send LINE with message block" loading="lazy"><img lang="th" src="../img/blocks/b-line_send_message-th.png" width="251" height="64" alt="บล็อก Send LINE with message" loading="lazy"></div>
+<p class="lead" lang="en">The Cloud Services blocks send a message from the board to a service on the internet: a LINE chat on our phone, or an IFTTT applet that can do many other things. The board does the sending itself, over Wi-Fi.</p>
+<p class="lead" lang="th">บล็อกกลุ่ม Cloud Services ใช้ส่งข้อความจากบอร์ดไปยังบริการบนอินเทอร์เน็ต เช่น ห้องแชต LINE บนโทรศัพท์ของเรา หรือ applet ของ IFTTT ที่สั่งงานอื่นต่อได้อีกหลายอย่าง โดยบอร์ดส่งข้อความออกไปเองผ่าน Wi-Fi</p>
+
+<h2 id="first"><span lang="en">What we need first</span><span lang="th">สิ่งที่ต้องเตรียมก่อน</span></h2>
+<ol>
+  <li><span lang="en"><b>The board on Wi-Fi.</b> Set the network on the board's Status &amp; Settings screen, or put "connect to wifi SSID … with password …" (in Communication) at the top of "to start". The board beeps once when it connects and three times when it fails.</span><span lang="th"><b>บอร์ดต้องต่อ Wi-Fi</b> เราตั้งค่าเครือข่ายได้ที่หน้าจอ Status &amp; Settings ของบอร์ด หรือวางบล็อก "connect to wifi SSID … with password …" จากหมวด Communication ไว้บนสุดของ "กำหนด start" ถ้าเชื่อมต่อสำเร็จ บอร์ดจะส่งเสียงบี๊บหนึ่งครั้ง และถ้าไม่สำเร็จจะบี๊บสามครั้ง</span></li>
+  <li id="ifttt"><span lang="en"><b>For IFTTT:</b> an IFTTT applet that starts from a Webhooks event, the event name we gave it, and our Webhooks key.</span><span lang="th"><b>ถ้าใช้ IFTTT</b> เราต้องมี applet ของ IFTTT ที่เริ่มทำงานจากเหตุการณ์ Webhooks พร้อมชื่อเหตุการณ์ที่ตั้งไว้ และคีย์ Webhooks ของเรา</span></li>
+  <li id="line"><span lang="en"><b>For LINE:</b> a LINE Messaging API token (the channel access token) and the Chat ID of the chat to send to.</span><span lang="th"><b>ถ้าใช้ LINE</b> เราต้องมี token ของ LINE Messaging API (channel access token) และ Chat ID ของห้องแชตที่จะส่งข้อความไป</span></li>
+</ol>
+<p lang="en">We set up the IFTTT or LINE account on its own website first. Then we type the key or token straight into the block as text. A variable does not work in these boxes.</p>
+<p lang="th">เราต้องตั้งค่าบัญชี IFTTT หรือ LINE ที่เว็บไซต์ของบริการนั้นให้เรียบร้อยก่อน แล้วจึงพิมพ์คีย์หรือ token ลงในบล็อกโดยตรง เพราะช่องเหล่านี้ใส่ตัวแปรไม่ได้</p>
+
+<h2><span lang="en">The blocks</span><span lang="th">บล็อกในกลุ่มนี้</span></h2>
+<dl class="vals">
+  <dt>Send IFTTT event … with value</dt>
+  <dd><span lang="en">The event name must match the one in our applet. The value, a number or text, reaches IFTTT as Value1.</span><span lang="th">ชื่อเหตุการณ์ต้องตรงกับที่ตั้งไว้ใน applet ส่วนค่าที่ส่งจะเป็นตัวเลขหรือข้อความก็ได้ ค่านี้จะไปถึง IFTTT ในชื่อ Value1</span></dd>
+  <dt>Send LINE with message</dt>
+  <dd><span lang="en">Sends text, a number or a variable to the chat.</span><span lang="th">ส่งข้อความ ตัวเลข หรือค่าของตัวแปรเข้าห้องแชต</span></dd>
+  <dt>Send LINE with image from url</dt>
+  <dd><span lang="en">The web address must lead to the image file itself, not to a page that shows it.</span><span lang="th">ลิงก์ต้องชี้ไปที่ไฟล์รูปภาพโดยตรง ไม่ใช่หน้าเว็บที่แสดงรูปนั้น</span></dd>
+  <dt>Send LINE with sticker</dt>
+  <dd><span lang="en">Chooses a sticker by its package ID and sticker ID.</span><span lang="th">เลือกสติกเกอร์จากหมายเลขชุดสติกเกอร์ (package id) และหมายเลขสติกเกอร์ (sticker id)</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-line-en.png" width="538" height="449" alt="to start: connect to wifi SSID MyWiFi with password password, Set LINE token to token with Chat ID chat id, forever: if switch 1 just pressed do one time: Send LINE with message Someone pressed the button" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-line-th.png" width="542" height="449" alt="กำหนด start: connect to wifi SSID MyWiFi with password password, Set LINE token to token with Chat ID chat id, วนซ้ำตลอด: ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ ครั้งเดียว: Send LINE with message Someone pressed the button" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A doorbell that sends a LINE message</span><span lang="th">กริ่งประตูที่ส่งข้อความเข้า LINE</span></h3>
+    <p lang="en">Each press of the button on sensor port 1 sends one message to our LINE chat. Put our own network, token and Chat ID in place of the words in the boxes.</p>
+    <p lang="th">ทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 1 บอร์ดจะส่งข้อความหนึ่งข้อความเข้าห้องแชต LINE ของเรา อย่าลืมเปลี่ยนคำในช่องต่าง ๆ เป็นชื่อเครือข่าย token และ Chat ID ของเราเองนะ</p>
+    <p lang="en">"if switch 1 just pressed" sends once for each press. With "switch 1 is pressed?" the loop would send many messages while the button is held.</p>
+    <p lang="th">บล็อก "ถ้าสวิทช์ 1 พึ่งจะถูกกด" ทำให้กดปุ่มหนึ่งครั้ง ส่งข้อความแค่หนึ่งข้อความ ถ้าใช้ "สวิทช์ 1 ถูกกด?" แทน ลูปจะส่งข้อความซ้ำไปเรื่อย ๆ ตลอดเวลาที่กดปุ่มค้างไว้</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  connectwifi &quot;MyWiFi&quot; &quot;password&quot;
+  setlinetoken &quot;token&quot; &quot;chat id&quot;
+  forever
+  [
+    ifstatechange sensor1 &gt; 500 [
+       sendlinemessage &quot;Someone pressed the button&quot;
+     ]
+   ]
+end</code></pre></details>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-ifttt-en.png" width="588" height="377" alt="to start: connect to wifi SSID MyWiFi with password password, Set IFTTT webhooks key to webhooks key, forever: Send IFTTT event temperature with value temperature (°C), wait 60000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-ifttt-th.png" width="590" height="377" alt="กำหนด start: connect to wifi SSID MyWiFi with password password, Set IFTTT webhooks key to webhooks key, วนซ้ำตลอด: Send IFTTT event temperature with value temperature (°C) รอ 60000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Send the temperature once a minute</span><span lang="th">ส่งอุณหภูมิทุกหนึ่งนาที</span></h3>
+    <p lang="en">Once a minute, the board sends the event "temperature" to IFTTT with the reading of its own temperature sensor as Value1. The applet decides what happens next, for example adding a row to a spreadsheet.</p>
+    <p lang="th">บอร์ดส่งเหตุการณ์ชื่อ "temperature" ไปที่ IFTTT นาทีละครั้ง โดยแนบค่าจากเซ็นเซอร์อุณหภูมิบนบอร์ดไปเป็น Value1 ส่วนจะทำอะไรต่อกับค่านั้น เช่น เพิ่มแถวใหม่ลงในตาราง ก็แล้วแต่ว่าเราตั้ง applet ไว้อย่างไร</p>
+    <p lang="en">The "wait" keeps the board from sending as fast as it can.</p>
+    <p lang="th">บล็อก "รอ" ช่วยไม่ให้บอร์ดส่งข้อมูลถี่เกินไป</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">Nothing arrives</span><span lang="th">ไม่มีข้อความเข้ามาเลย</span></h3>
+<p lang="en">Check the Wi-Fi first: listen for one beep when the board connects. Then check that the key or token is typed exactly, and that the IFTTT event name matches the applet.</p>
+<p lang="th">ให้ตรวจ Wi-Fi ก่อน โดยฟังว่าตอนเชื่อมต่อบอร์ดบี๊บหนึ่งครั้งหรือไม่ จากนั้นดูว่าพิมพ์คีย์หรือ token ถูกทุกตัวอักษร และชื่อเหตุการณ์ของ IFTTT ตรงกับที่ตั้งไว้ใน applet</p>
+<h3><span lang="en">We put the token in a variable</span><span lang="th">เก็บ token ไว้ในตัวแปรแล้วใช้ไม่ได้</span></h3>
+<p lang="en">The key and token boxes take text typed into the block. A variable does not work there.</p>
+<p lang="th">ช่องคีย์และช่อง token รับเฉพาะข้อความที่พิมพ์ลงในบล็อกเท่านั้น ใส่ตัวแปรลงไปไม่ได้</p>
+<h3><span lang="en">The chat fills up with the same message</span><span lang="th">ข้อความเดิมเด้งเข้าแชตไม่หยุด</span></h3>
+<p lang="en">A send block inside "forever" with no wait, or under "switch is pressed?", sends again on every round of the loop, many times a second. Use "if switch just pressed", or a "wait" between sends.</p>
+<p lang="th">ถ้าบล็อกส่งข้อความอยู่ในลูปวนซ้ำตลอดโดยไม่มีบล็อก "รอ" หรืออยู่ใต้เงื่อนไข "สวิทช์ถูกกด?" บอร์ดจะส่งซ้ำทุกรอบที่ลูปวน ซึ่งวนได้หลายรอบในวินาทีเดียว เราจึงควรใช้ "ถ้าสวิทช์พึ่งจะถูกกด" แทน หรือใส่บล็อก "รอ" คั่นระหว่างการส่งแต่ละครั้ง</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li>
+  <li><a href="../advanced/remote-sensor.html"><span lang="en">Remote Sensor: Tasmota devices on Wi-Fi</span><span lang="th">เซ็นเซอร์ระยะไกล: อุปกรณ์ Tasmota ที่ต่อ Wi-Fi</span></a></li>
+  <li><a href="../advanced.html#cloud-services"><span lang="en">All Advanced blocks</span><span lang="th">บล็อก Advanced ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

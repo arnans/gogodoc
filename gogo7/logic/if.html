@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>if do · GoGo Board 7</title>
+<meta name="claude:search" content="The if block of GoGo Code for the GoGo Board 7: adding else and else if with the + and − buttons, how the branches are checked, examples drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The if block of GoGo Code for the GoGo Board 7: adding else and else if with the + and − buttons, how the branches are checked, examples drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#418bd2"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a><ul><li><a href="../logic/if.html" aria-current="page"><span lang="en">if do</span><span lang="th">ถ้า ทำ</span></a></li><li><a href="../logic/compare.html"><span lang="en">Comparisons</span><span lang="th">การเปรียบเทียบ</span></a></li><li><a href="../logic/and-or-not.html"><span lang="en">and, or, not</span><span lang="th">และ หรือ ไม่</span></a></li><li><a href="../logic/becomes-true.html"><span lang="en">if becomes true do one time</span><span lang="th">ถ้า กลายเป็นจริง ทำ ครั้งเดียว</span></a></li></ul></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../logic.html"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a><span aria-hidden="true">›</span><span><span lang="en">if do</span><span lang="th">ถ้า ทำ</span></span></nav><h1><span lang="en">if do</span><span lang="th">ถ้า ทำ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-controls_if-2-en.png" width="169" height="120" alt="if ( ) do block" loading="lazy"><img lang="th" src="../img/blocks/b-controls_if-2-th.png" width="169" height="120" alt="บล็อก ถ้า ( ) ทำ" loading="lazy"></div>
+<p class="lead" lang="en">Runs the blocks inside it only when the condition in its slot is true. With the + button it can also do something else when the condition is false.</p>
+<p class="lead" lang="th">ทำงานตามบล็อกข้างในเฉพาะตอนที่เงื่อนไขในช่องเป็นจริง และถ้ากดปุ่ม + เพิ่มส่วนเข้าไป บล็อกนี้ก็สั่งให้ทำอย่างอื่นตอนที่เงื่อนไขเป็นเท็จได้ด้วย</p>
+
+<h2><span lang="en">The parts</span><span lang="th">ส่วนต่าง ๆ ของบล็อก</span></h2>
+<dl class="vals">
+  <dt><span lang="en">Condition</span><span lang="th">เงื่อนไข</span></dt>
+  <dd><span lang="en">A six-sided block in the slot after "if", such as a comparison or "switch 1 is pressed?".</span><span lang="th">บล็อกรูปหกเหลี่ยมที่ใส่ในช่องหลังคำว่า “ถ้า” เช่น บล็อกเปรียบเทียบ หรือบล็อก “สวิทช์ 1 ถูกกด?”</span></dd>
+  <dt><span lang="en">do</span><span lang="th">ทำ</span></dt>
+  <dd><span lang="en">The blocks that run when the condition is true.</span><span lang="th">บล็อกที่จะทำงานเมื่อเงื่อนไขเป็นจริง</span></dd>
+  <dt><span lang="en">else</span><span lang="th">นอกเหนือจากนี้</span></dt>
+  <dd><span lang="en">The blocks that run when no condition above it was true.</span><span lang="th">บล็อกที่จะทำงานเมื่อเงื่อนไขข้างบนไม่เป็นจริงเลยสักข้อ</span></dd>
+  <dt><span lang="en">else if</span><span lang="th">นอกเหนือจากนี้ ถ้า</span></dt>
+  <dd><span lang="en">A second condition, checked only when the ones above it were false.</span><span lang="th">เงื่อนไขข้อถัดไป บอร์ดจะตรวจข้อนี้เฉพาะตอนที่เงื่อนไขข้างบนเป็นเท็จทั้งหมด</span></dd>
+</dl>
+
+<h2 id="else"><span lang="en">Adding else and else if</span><span lang="th">การเพิ่ม “นอกเหนือจากนี้” และ “นอกเหนือจากนี้ ถ้า”</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-controls_if-3-en.png" width="169" height="192" alt="if ( ) do, else block, with a − button next to else and a + button at the bottom" loading="lazy"><img lang="th" src="../img/blocks/b-controls_if-3-th.png" width="169" height="192" alt="บล็อก ถ้า ( ) ทำ นอกเหนือจากนี้ ที่มีปุ่ม − ข้างคำว่า นอกเหนือจากนี้ และปุ่ม + ที่ด้านล่าง" loading="lazy"></div>
+<ol>
+  <li><span lang="en">Click the <b>+</b> button at the bottom of the block. The first click adds an <b>else</b> part.</span><span lang="th">คลิกปุ่ม <b>+</b> ที่ด้านล่างของบล็อก คลิกครั้งแรกจะได้ส่วน <b>นอกเหนือจากนี้</b> เพิ่มเข้ามา</span></li>
+  <li><span lang="en">Click <b>+</b> again to add an <b>else if</b> with its own condition. Each click adds one more, above the else part.</span><span lang="th">คลิก <b>+</b> อีกครั้งเพื่อเพิ่มส่วน <b>นอกเหนือจากนี้ ถ้า</b> ซึ่งมีช่องเงื่อนไขเป็นของตัวเอง คลิกแต่ละครั้งจะได้เพิ่มมาอีกหนึ่งส่วน วางอยู่เหนือส่วน “นอกเหนือจากนี้”</span></li>
+  <li><span lang="en">The <b>−</b> buttons remove parts again. Blocks that were inside a removed part are not deleted: they move out beside the "if" block, where they no longer run until we put them back.</span><span lang="th">ถ้าอยากลบส่วนที่เพิ่มออก ให้กดปุ่ม <b>−</b> บล็อกที่อยู่ในส่วนนั้นจะไม่หายไปไหน แต่จะย้ายออกมาวางข้าง ๆ บล็อก “ถ้า” และจะไม่ทำงานจนกว่าเราจะนำกลับเข้าไปใส่</span></li>
+</ol>
+<p lang="en">The Logic category also has a ready-made "if … else" block. To add an else to an "if" that is already in our program, use its + button instead of dragging in a new block.</p>
+<p lang="th">ในหมวดตรรกะมีบล็อก “ถ้า … นอกเหนือจากนี้” แบบสำเร็จรูปให้ด้วย แต่ถ้าในโปรแกรมของเรามีบล็อก “ถ้า” อยู่แล้ว ให้กดปุ่ม + ที่บล็อกนั้นได้เลย ไม่ต้องลากบล็อกใหม่มาวาง</p>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-logic-if-else-en.png" width="413" height="513" alt="to start, forever: if illuminance &amp;lt; 10, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-logic-if-else-th.png" width="423" height="513" alt="กำหนด start วนซ้ำตลอด: ถ้า illuminance &amp;lt; 10 สั่งงานเอาต์พุต 1 ให้เปิด นอกเหนือจากนี้ สั่งงานเอาต์พุต 1 ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A night light</span><span lang="th">ไฟกลางคืน</span></h3>
+    <p lang="en">When the light on the board's light sensor drops below 10 lux, output 1 turns on. The rest of the time the else part turns it off. Cover the sensor with a hand to try it.</p>
+    <p lang="th">ถ้าเซ็นเซอร์แสงบนบอร์ดวัดแสงได้ต่ำกว่า 10 ลักซ์ เอาต์พุต 1 จะเปิด นอกนั้นส่วน “นอกเหนือจากนี้” จะสั่งปิด ลองใช้มือบังเซ็นเซอร์ดูนะ</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-logic-else-if-en.png" width="480" height="569" alt="to start, forever: if sensor 1 &amp;gt; 700, show text HIGH; else if sensor 1 &amp;gt; 300, show text MIDDLE; else show text LOW; wait 200 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-logic-else-if-th.png" width="548" height="569" alt="กำหนด start วนซ้ำตลอด: ถ้า เซ็นเซอร์ 1 &amp;gt; 700 แสดงตัวหนังสือ HIGH นอกเหนือจากนี้ ถ้า เซ็นเซอร์ 1 &amp;gt; 300 แสดงตัวหนังสือ MIDDLE นอกเหนือจากนี้ แสดงตัวหนังสือ LOW รอ 200 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Three levels</span><span lang="th">แบ่งเป็นสามระดับ</span></h3>
+    <p lang="en">The board checks from the top. Above 700 it shows HIGH and skips the rest. Only when that is false does it check "&gt; 300" for MIDDLE. Anything else shows LOW.</p>
+    <p lang="th">บอร์ดตรวจเงื่อนไขจากบนลงล่าง ถ้าค่ามากกว่า 700 ก็แสดง HIGH แล้วข้ามส่วนที่เหลือไปเลย ถ้าไม่ถึง จึงค่อยตรวจว่ามากกว่า 300 หรือไม่ ถ้าใช่ก็แสดง MIDDLE ส่วนค่าอื่น ๆ ทั้งหมดจะแสดง LOW</p>
+    <p lang="en">Try swapping the two conditions. "&gt; 300" is then checked first and is also true for 800, so HIGH never shows.</p>
+    <p lang="th">ลองสลับเงื่อนไขทั้งสองดู พอ “&gt; 300” ขึ้นไปอยู่ข้างบน บอร์ดก็จะตรวจข้อนี้ก่อน ซึ่งค่า 800 ก็ทำให้ข้อนี้เป็นจริงได้เหมือนกัน คำว่า HIGH จึงไม่ขึ้นเลย</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  forever
+  [
+    _if ( sensor1 &gt; 700 )
+    [
+      show &quot;HIGH&quot;
+    ]
+    _then ( sensor1 &gt; 300 )
+    [
+      show &quot;MIDDLE&quot;
+    ]
+    _else
+    [
+      show &quot;LOW&quot;
+    ]
+    wait 200
+   ]
+end</code></pre></details>
+<p lang="en">In the Code view, "else if" is written <code>_then</code>. It means "else if", not "then".</p>
+<p lang="th">ในมุมมองโค้ด ส่วน “นอกเหนือจากนี้ ถ้า” จะเขียนว่า <code>_then</code> คำนี้หมายถึง “นอกเหนือจากนี้ ถ้า” ไม่ได้แปลว่า “แล้ว”</p>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The motor doesn't stop</span><span lang="th">มอเตอร์ไม่ยอมหยุด</span></h3>
+<div class="pic"><img lang="en" src="../img/blocks/ex-logic-if-no-else-en.png" width="417" height="369" alt="to start, forever: if sensor 1 &amp;gt; 500, talk to output 1, turn on" loading="lazy"><img lang="th" src="../img/blocks/ex-logic-if-no-else-th.png" width="429" height="369" alt="กำหนด start วนซ้ำตลอด: ถ้า เซ็นเซอร์ 1 &amp;gt; 500 สั่งงานเอาต์พุต 1 ให้เปิด" loading="lazy"></div>
+<p lang="en">This program turns output 1 on, but nothing ever turns it off again. When the reading falls, the "if" simply does nothing. Click + to add an else part with "turn off".</p>
+<p lang="th">โปรแกรมนี้สั่งเปิดเอาต์พุต 1 แต่ไม่มีตรงไหนสั่งปิดเลย พอค่าที่อ่านได้ลดลง บล็อก “ถ้า” ก็แค่ไม่ทำอะไร ให้คลิก + เพื่อเพิ่มส่วน “นอกเหนือจากนี้” แล้วใส่บล็อก “ให้ ปิด” ไว้ข้างใน</p>
+<h3><span lang="en">It works once, then never again</span><span lang="th">ทำงานครั้งเดียวแล้วไม่ทำอีกเลย</span></h3>
+<p lang="en">An "if" checks its condition once, when the program reaches it. Without a loop, the program checks right after Run and then ends. Put the "if" inside <a href="../loops/forever.html">forever</a>.</p>
+<p lang="th">บล็อก “ถ้า” ตรวจเงื่อนไขแค่ครั้งเดียวตอนที่โปรแกรมทำงานมาถึง ถ้าไม่มีลูป โปรแกรมจะตรวจแค่ครั้งเดียวหลังกดรัน แล้วก็จบไป เราจึงควรวางบล็อก “ถ้า” ไว้ในลูป<a href="../loops/forever.html">วนซ้ำตลอด</a></p>
+<h3><span lang="en">The blocks inside never run</span><span lang="th">บล็อกข้างในไม่ทำงานเลย</span></h3>
+<p lang="en">Check the condition slot. An "if" with an empty slot counts as false every time, so its blocks never run.</p>
+<p lang="th">ให้ตรวจช่องเงื่อนไขดูก่อน ถ้าช่องนี้ว่างอยู่ บอร์ดจะถือว่าเงื่อนไขเป็นเท็จทุกครั้ง บล็อกข้างในจึงไม่ทำงานเลย</p>
+<h3><span lang="en">The download fails with "the expression seems incomplete"</span><span lang="th">ดาวน์โหลดไม่ผ่าน และขึ้นข้อความ “the expression seems incomplete”</span></h3>
+<p lang="en">Every part of an "if" needs at least one block inside it. Fill the empty part, or remove it with its − button.</p>
+<p lang="th">ทุกส่วนของบล็อก “ถ้า” จะต้องมีบล็อกอยู่ข้างในอย่างน้อยหนึ่งบล็อก ให้ใส่บล็อกลงในส่วนที่ยังว่างอยู่ หรือกดปุ่ม − ลบส่วนนั้นออกไป</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>_if ( … ) [ … ]</code> · <code>_then ( … ) [ … ]</code> · <code>_else [ … ]</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../logic/compare.html"><span lang="en">Comparison blocks</span><span lang="th">บล็อกเปรียบเทียบ</span></a></li>
+  <li><a href="../logic/becomes-true.html"><span lang="en">if becomes true do one time</span><span lang="th">ถ้า กลายเป็นจริง ทำ ครั้งเดียว</span></a></li>
+  <li><a href="../logic.html"><span lang="en">All Logic blocks</span><span lang="th">บล็อกตรรกะทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

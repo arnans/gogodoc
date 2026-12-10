@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servo/Relay · GoGo Board 7</title>
+<meta name="claude:search" content="The Servo/Relay blocks of the GoGo Board 7 in GoGo Code, which turn servos to an angle and switch relays on the four yellow servo/relay ports. A labelled picture of the ports and a card for every block, in English and Thai.">
+<meta name="description" content="The Servo/Relay blocks of the GoGo Board 7 in GoGo Code, which turn servos to an angle and switch relays on the four yellow servo/relay ports. A labelled picture of the ports and a card for every block, in English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#c38328"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328" aria-current="page"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a><ul><li><a href="servo/talk-to-servo-relay.html"><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></a></li><li><a href="servo/servo-angle.html"><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></a></li><li><a href="servo/relay.html"><span lang="en">relay</span><span lang="th">รีเลย์</span></a></li></ul></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></span></nav><p><span class="chip"><i class="fa fa-sliders" aria-hidden="true"></i> <span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></span></p>
+<h1><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></h1>
+<p class="lead" lang="en">Servo/Relay blocks control the four yellow servo/relay ports. A servo turns its arm to the angle our program chooses, and a relay switches a lamp or another load on and off.</p>
+<p class="lead" lang="th">บล็อกหมวดเซอร์โว/รีเลย์ใช้สั่งงานพอร์ตเซอร์โว/รีเลย์สีเหลืองทั้ง 4 พอร์ต เซอร์โวจะหมุนแขนไปตามมุมที่โปรแกรมของเรากำหนด ส่วนรีเลย์ใช้เปิดปิดหลอดไฟหรืออุปกรณ์ไฟฟ้าอื่น ๆ</p>
+<p lang="en">Two blocks have a menu (▾): the relay "turn on" can switch to off, and "servo angle" chooses the port to read. Click the menu on the block to choose. The toolbox has a relay block ready for on and for off, and each one has a card below.</p>
+<p lang="th">บล็อกสองตัวมีเมนู (▾) คือ "ให้ เปิด" ของรีเลย์ ซึ่งเปลี่ยนเป็นปิดได้ และ "มุมเซอร์โว" ซึ่งใช้เลือกพอร์ตที่จะอ่านค่า คลิกที่เมนูบนบล็อกเพื่อเลือก ในกล่องบล็อกมีบล็อกรีเลย์เตรียมไว้ให้ทั้งแบบเปิดและแบบปิด และด้านล่างก็มีการ์ดของทั้งสองแบบด้วย</p>
+
+<nav class="opindex" aria-label="Servo/Relay index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#choose"><span lang="en">Choose the ports</span><span lang="th">เลือกพอร์ต</span></a></dt>
+  <dd><a href="#op-talk-to-servo-relay"><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></a><a href="#op-talk-to-servo-relay-number"><span lang="en">talk to servo/relay ( )</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์ ( )</span></a></dd>
+  <dt><a href="#servo"><span lang="en">Servos</span><span lang="th">เซอร์โว</span></a></dt>
+  <dd><a href="#op-servo-set-angle"><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></a><a href="#op-servo-left"><span lang="en">servo left turn</span><span lang="th">หมุนหัวเซอร์โวไปทางซ้าย</span></a><a href="#op-servo-right"><span lang="en">servo right turn</span><span lang="th">หมุนหัวเซอร์โวไปทางขวา</span></a><a href="#op-servo-angle"><span lang="en">servo angle</span><span lang="th">มุมเซอร์โว</span></a><a href="#op-servo-angle-number"><span lang="en">servo angle ( )</span><span lang="th">มุมเซอร์โว ( )</span></a></dd>
+  <dt><a href="#relay"><span lang="en">Relays</span><span lang="th">รีเลย์</span></a></dt>
+  <dd><a href="#op-relay-on"><span lang="en">turn on</span><span lang="th">ให้ เปิด</span></a><a href="#op-relay-off"><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></a><a href="#op-relay-is-on"><span lang="en">switched on?</span><span lang="th">กำลังทำงานอยู่?</span></a></dd>
+  <dt><a href="#more"><span lang="en">More</span><span lang="th">เพิ่มเติม</span></a></dt>
+  <dd><a href="#op-relay-power"><span lang="en">set relay power</span><span lang="th">ตั้งค่าพลังงาน</span></a></dd>
+</dl>
+</nav>
+
+<h2 id="ports"><span lang="en">Where the ports are</span><span lang="th">พอร์ตอยู่ตรงไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the four servo/relay ports numbered">
+    <span class="mk" style="left:24%;top:12%" aria-label="1">1</span>
+    <span class="mk" style="left:19%;top:22.5%" aria-label="2">2</span>
+    <span class="mk" style="left:14%;top:32.5%" aria-label="3">3</span>
+    <span class="mk" style="left:8.5%;top:42.5%" aria-label="4">4</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Servo/relay port 1</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 1</span></b>
+      <span lang="en">The top yellow connector, under the label Servos &amp; Relays.</span><span lang="th">คือช่องเสียบสีเหลืองช่องบนสุด ที่อยู่ใต้ป้าย Servos &amp; Relays</span></div></li>
+    <li><div><b><span lang="en">Servo/relay port 2</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 2</span></b>
+      <span lang="en">Each port gives 5 V, with current limiting and protection against voltage spikes.</span><span lang="th">ทุกพอร์ตจ่ายไฟ 5 V และมีวงจรจำกัดกระแสกับวงจรป้องกันไฟกระชาก</span></div></li>
+    <li><div><b><span lang="en">Servo/relay port 3</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 3</span></b>
+      <span lang="en">Plug in a hobby servo or a relay module.</span><span lang="th">ไว้เสียบเซอร์โวหรือโมดูลรีเลย์</span></div></li>
+    <li><div><b><span lang="en">Servo/relay port 4</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 4</span></b>
+      <span lang="en">The bottom one. These ports are separate from the four output ports for DC motors.</span><span lang="th">คือช่องล่างสุด พอร์ตกลุ่มนี้แยกต่างหากจากพอร์ตเอาต์พุต 4 พอร์ตที่ใช้กับมอเตอร์ DC</span></div></li>
+  </ol>
+</div>
+
+<h2 id="choose"><span lang="en">Choose the ports</span><span lang="th">เลือกพอร์ต</span></h2>
+<div class="cards">
+  <a class="card" id="op-talk-to-servo-relay" href="servo/talk-to-servo-relay.html"><div class="pic"><img lang="en" src="img/blocks/b-action_servorelay-en.png" width="357" height="64" alt="talk to servo/relay, boxes 1 2 3 4" loading="lazy"><img lang="th" src="img/blocks/b-action_servorelay-th.png" width="399" height="64" alt="สั่งงานพอร์ทเซอร์โว/รีเลย์ ช่อง 1 2 3 4" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></b><span lang="en">Chooses the servo/relay ports that the next blocks control.</span><span lang="th">เลือกพอร์ตเซอร์โว/รีเลย์ที่บล็อกถัดไปจะสั่งงาน</span></div></a>
+  <a class="card" id="op-talk-to-servo-relay-number" href="servo/talk-to-servo-relay.html#number"><div class="pic"><img lang="en" src="img/blocks/b-action_servorelay_no-en.png" width="213" height="64" alt="talk to servo/relay (1)" loading="lazy"><img lang="th" src="img/blocks/b-action_servorelay_no-th.png" width="255" height="64" alt="สั่งงานพอร์ทเซอร์โว/รีเลย์ (1)" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">talk to servo/relay ( )</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์ ( )</span></b><span lang="en">Chooses one port by its number, so a variable can choose it.</span><span lang="th">เลือกพอร์ตเดียวด้วยหมายเลข เราจึงใส่ตัวแปรให้เป็นตัวเลือกพอร์ตได้</span></div></a>
+</div>
+
+<h2 id="servo"><span lang="en">Servos</span><span lang="th">เซอร์โว</span></h2>
+<div class="cards">
+  <a class="card" id="op-servo-set-angle" href="servo/servo-angle.html"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_servo_set_angle-en.png" width="268" height="64" alt="set servo angle 90 degrees" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_servo_set_angle-th.png" width="223" height="64" alt="ตั้งมุมเซอร์โว 90 องศา" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></b><span lang="en">Turns the servo to an angle from 0 to 180 degrees.</span><span lang="th">หมุนเซอร์โวไปที่มุมใดก็ได้ตั้งแต่ 0 ถึง 180 องศา</span></div></a>
+  <a class="card" id="op-servo-left" href="servo/servo-angle.html#turn"><div class="pic"><img lang="en" src="img/blocks/b-servo_lt-en.png" width="191" height="64" alt="servo left turn 10 degrees" loading="lazy"><img lang="th" src="img/blocks/b-servo_lt-th.png" width="265" height="64" alt="หมุนหัวเซอร์โวไปทางซ้าย 10 องศา" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo left turn</span><span lang="th">หมุนหัวเซอร์โวไปทางซ้าย</span></b><span lang="en">Adds to the angle, up to 180.</span><span lang="th">เพิ่มมุมจากเดิม สูงสุดได้ถึง 180</span></div></a>
+  <a class="card" id="op-servo-right" href="servo/servo-angle.html#turn"><div class="pic"><img lang="en" src="img/blocks/b-servo_rt-en.png" width="200" height="64" alt="servo right turn 10 degrees" loading="lazy"><img lang="th" src="img/blocks/b-servo_rt-th.png" width="262" height="64" alt="หมุนหัวเซอร์โวไปทางขวา 10 องศา" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo right turn</span><span lang="th">หมุนหัวเซอร์โวไปทางขวา</span></b><span lang="en">Takes away from the angle, down to 0.</span><span lang="th">ลดมุมจากเดิม ต่ำสุดได้ถึง 0</span></div></a>
+  <a class="card" id="op-servo-angle" href="servo/servo-angle.html#read"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_servo_get_angle-en.png" width="190" height="48" alt="servo angle 1" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_servo_get_angle-th.png" width="175" height="48" alt="มุมเซอร์โว 1" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo angle</span><span lang="th">มุมเซอร์โว</span></b><span lang="en">The last angle set on that port.</span><span lang="th">มุมล่าสุดที่ตั้งไว้ให้พอร์ตนั้น</span></div></a>
+  <a class="card" id="op-servo-angle-number" href="servo/servo-angle.html#read"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_servo_var_get_angle-en.png" width="177" height="48" alt="servo angle (1)" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_servo_var_get_angle-th.png" width="162" height="48" alt="มุมเซอร์โว (1)" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo angle ( )</span><span lang="th">มุมเซอร์โว ( )</span></b><span lang="en">The same, with the port number in a slot.</span><span lang="th">เหมือนบล็อกก่อนหน้า แต่ใส่หมายเลขพอร์ตลงในช่องได้</span></div></a>
+</div>
+
+<h2 id="relay"><span lang="en">Relays</span><span lang="th">รีเลย์</span></h2>
+<div class="cards">
+  <a class="card" id="op-relay-on" href="servo/relay.html"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_relay_turn-en.png" width="130" height="64" alt="turn on" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_relay_turn-th.png" width="128" height="64" alt="ให้ เปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn on</span><span lang="th">ให้ เปิด</span></b><span lang="en">Switches the relay on the chosen ports on.</span><span lang="th">เปิดรีเลย์บนพอร์ตที่เลือกไว้</span></div></a>
+  <a class="card" id="op-relay-off" href="servo/relay.html"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_relay_turn-2-en.png" width="130" height="64" alt="turn off" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_relay_turn-2-th.png" width="122" height="64" alt="ให้ ปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></b><span lang="en">Switches it off.</span><span lang="th">ปิดรีเลย์ตัวนั้น</span></div></a>
+  <a class="card" id="op-relay-is-on" href="servo/relay.html#check"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_relay_is_on-en.png" width="392" height="48" alt="relay 1 switched on?" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_relay_is_on-th.png" width="404" height="48" alt="รีเลย์ 1 กำลังทำงานอยู่?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">relay switched on?</span><span lang="th">รีเลย์กำลังทำงานอยู่?</span></b><span lang="en">True when the ticked relay is on. Any power above 0 counts as on.</span><span lang="th">เป็นจริงเมื่อรีเลย์ที่ติ๊กไว้เปิดอยู่ ถ้าค่าพลังงานมากกว่า 0 ก็นับว่าเปิด</span></div></a>
+</div>
+
+<h2 id="more"><span lang="en">More</span><span lang="th">เพิ่มเติม</span></h2>
+<p lang="en">This block is in "more", a smaller category under Servo/Relay in the toolbox.</p>
+<p lang="th">บล็อกนี้อยู่ในหมวดย่อย "เพิ่มเติม" ใต้หมวดเซอร์โว/รีเลย์ในกล่องบล็อก</p>
+<div class="cards">
+  <a class="card" id="op-relay-power" href="servo/relay.html#power"><div class="pic"><img lang="en" src="img/blocks/b-servorelay_relay_set_power-en.png" width="219" height="64" alt="set relay power 50 %" loading="lazy"><img lang="th" src="img/blocks/b-servorelay_relay_set_power-th.png" width="201" height="64" alt="ตั้งค่าพลังงาน 50 %" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set relay power</span><span lang="th">ตั้งค่าพลังงาน … %</span></b><span lang="en">A level between off and on, for example to dim an LED.</span><span lang="th">ตั้งระดับระหว่างปิดกับเปิด เช่น ใช้หรี่ไฟ LED</span></div></a>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">Servos and relays share one choice of ports, made with "talk to servo/relay". It is separate from "talk to output".</span><span lang="th">เซอร์โวกับรีเลย์ใช้พอร์ตที่เลือกไว้ชุดเดียวกัน ซึ่งเลือกด้วย "สั่งงานพอร์ทเซอร์โว/รีเลย์" และแยกต่างหากจากพอร์ตที่เลือกด้วย "สั่งงานเอาต์พุต"</span></li>
+  <li><span lang="en">The relay "turn on" and "turn off" have the same words as the Output ones. Check the colour: Servo/Relay blocks are darker, with a lightning bolt.</span><span lang="th">บล็อก "ให้ เปิด" และ "ให้ ปิด" ของรีเลย์เขียนเหมือนของหมวดเอาต์พุตทุกคำ ให้ดูที่สี บล็อกของหมวดเซอร์โว/รีเลย์จะสีเข้มกว่าและมีไอคอนสายฟ้า</span></li>
+  <li><span lang="en">Each port is a servo or a relay, not both at once. A servo block switches the port back to servo.</span><span lang="th">แต่ละพอร์ตเป็นได้แค่อย่างเดียว คือเป็นเซอร์โวหรือเป็นรีเลย์ ไม่ได้เป็นทั้งสองอย่างพร้อมกัน ถ้าใช้บล็อกเซอร์โวกับพอร์ตไหน พอร์ตนั้นก็จะกลับมาเป็นพอร์ตเซอร์โว</span></li>
+  <li><span lang="en">When the program ends, the servo signal stops and the servo goes limp, and the relays turn off.</span><span lang="th">เมื่อโปรแกรมทำงานจบ บอร์ดจะหยุดส่งสัญญาณให้เซอร์โว เซอร์โวจึงไม่มีแรงยึดแขนไว้อีก และรีเลย์ก็จะปิดด้วย</span></li>
+  <li><span lang="en">To test the wiring without a program, use the Servo Motors and Relay Control screens on the board.</span><span lang="th">ถ้าอยากลองว่าต่อสายถูกหรือยังโดยไม่ต้องเขียนโปรแกรม ให้ใช้หน้าจอ Servo Motors และ Relay Control บนบอร์ด</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

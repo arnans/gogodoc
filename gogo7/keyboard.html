@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyboard · GoGo Board 7</title>
+<meta name="claude:search" content="The Keyboard blocks of the GoGo Board 7 in GoGo Code: the board acts as a USB keyboard to tap, hold and release keys and key combinations, for example to control a Scratch or browser game. A card for every block, in English and Thai.">
+<meta name="description" content="The Keyboard blocks of the GoGo Board 7 in GoGo Code: the board acts as a USB keyboard to tap, hold and release keys and key combinations, for example to control a Scratch or browser game. A card for every block, in English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#813aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5" aria-current="page">Keyboard</a><ul><li><a href="keyboard/tap-key.html">tap key</a></li><li><a href="keyboard/press-and-hold.html">press and hold key</a></li></ul></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span>Keyboard</span></nav><p><span class="chip"><i class="fa fa-keyboard-o" aria-hidden="true"></i> Keyboard</span></p>
+<h1>Keyboard</h1>
+<p class="lead" lang="en">With the Keyboard blocks, the board acts as a computer keyboard over its USB cable. A button on the board can press Space in a Scratch game, or the arrow keys in a browser game, so we can build our own game controller.</p>
+<p class="lead" lang="th">บล็อกหมวด Keyboard (แป้นพิมพ์) ทำให้บอร์ดทำหน้าที่เหมือนแป้นพิมพ์คอมพิวเตอร์ผ่านสาย USB เช่น กดปุ่มบนบอร์ดแทนการกด Space ในเกม Scratch หรือแทนปุ่มลูกศรในเกมบนเว็บ เราจึงสร้างจอยเกมแบบของเราเองได้</p>
+
+<h2 id="pick"><span lang="en">Pick a key</span><span lang="th">เลือกปุ่มจากรายการ</span></h2>
+<p lang="en">Choose the key from a list. The <b>+</b> adds another key to press together, such as Ctrl + C.</p>
+<p lang="th">เราเลือกปุ่มที่ต้องการได้จากรายการ ถ้าจะกดหลายปุ่มพร้อมกัน เช่น Ctrl + C ก็กด <b>+</b> เพื่อเพิ่มปุ่ม</p>
+<div class="cards">
+  <a class="card" href="keyboard/tap-key.html"><div class="pic"><img lang="en" src="img/blocks/b-action_sendkey_dropdown-en.png" width="198" height="64" alt="tap key Space +" loading="lazy"><img lang="th" src="img/blocks/b-action_sendkey_dropdown-th.png" width="198" height="64" alt="tap key Space +" loading="lazy"></div>
+    <div class="txt"><b>tap key</b><span lang="en">Presses the key and lets it go, like one quick tap.</span><span lang="th">กดปุ่มแล้วปล่อย เหมือนแตะปุ่มหนึ่งครั้ง</span></div></a>
+  <a class="card" href="keyboard/press-and-hold.html"><div class="pic"><img lang="en" src="img/blocks/b-action_presskey_dropdown-en.png" width="279" height="64" alt="press and hold key Space +" loading="lazy"><img lang="th" src="img/blocks/b-action_presskey_dropdown-th.png" width="279" height="64" alt="press and hold key Space +" loading="lazy"></div>
+    <div class="txt"><b>press and hold key</b><span lang="en">Holds the key down until a "release key" block lets it go.</span><span lang="th">กดปุ่มค้างไว้ จนกว่าจะเจอบล็อก "release key" ที่สั่งปล่อย</span></div></a>
+  <a class="card" href="keyboard/press-and-hold.html#release"><div class="pic"><img lang="en" src="img/blocks/b-action_releasekey_dropdown-en.png" width="228" height="64" alt="release key Space +" loading="lazy"><img lang="th" src="img/blocks/b-action_releasekey_dropdown-th.png" width="228" height="64" alt="release key Space +" loading="lazy"></div>
+    <div class="txt"><b>release key</b><span lang="en">Lets go of a key that "press and hold key" is holding.</span><span lang="th">ปล่อยปุ่มที่บล็อก "press and hold key" กดค้างไว้</span></div></a>
+</div>
+
+<h2 id="custom"><span lang="en">Custom key</span><span lang="th">พิมพ์ชื่อปุ่มเอง</span></h2>
+<p lang="en">The same three blocks with a box to type the key's name in.</p>
+<p lang="th">เป็นบล็อกสามตัวเดิม แต่มีช่องให้เราพิมพ์ชื่อปุ่มเอง</p>
+<div class="cards">
+  <a class="card" href="keyboard/tap-key.html#custom"><div class="pic"><img lang="en" src="img/blocks/b-action_sendkey-en.png" width="100" height="64" alt="tap key ( )" loading="lazy"><img lang="th" src="img/blocks/b-action_sendkey-th.png" width="100" height="64" alt="tap key ( )" loading="lazy"></div>
+    <div class="txt"><b>tap key ( )</b><span lang="en">Taps the key whose name we type, such as a, space or ctrl.</span><span lang="th">แตะปุ่มตามชื่อที่เราพิมพ์ เช่น a, space หรือ ctrl</span></div></a>
+  <a class="card" href="keyboard/press-and-hold.html#custom"><div class="pic"><img lang="en" src="img/blocks/b-action_presskey-en.png" width="181" height="64" alt="press and hold key ( )" loading="lazy"><img lang="th" src="img/blocks/b-action_presskey-th.png" width="181" height="64" alt="press and hold key ( )" loading="lazy"></div>
+    <div class="txt"><b>press and hold key ( )</b><span lang="en">Holds down the key whose name we type.</span><span lang="th">กดปุ่มตามชื่อที่เราพิมพ์ค้างไว้</span></div></a>
+  <a class="card" href="keyboard/press-and-hold.html#custom"><div class="pic"><img lang="en" src="img/blocks/b-action_releasekey-en.png" width="130" height="64" alt="release key ( )" loading="lazy"><img lang="th" src="img/blocks/b-action_releasekey-th.png" width="130" height="64" alt="release key ( )" loading="lazy"></div>
+    <div class="txt"><b>release key ( )</b><span lang="en">Lets go of the key whose name we type.</span><span lang="th">ปล่อยปุ่มตามชื่อที่เราพิมพ์</span></div></a>
+</div>
+
+<h2 id="timing"><span lang="en">Timing</span><span lang="th">ระยะเวลา</span></h2>
+<div class="cards">
+  <a class="card" href="keyboard/tap-key.html#duration"><div class="pic"><img lang="en" src="img/blocks/b-action_sendkey_duration-en.png" width="252" height="64" alt="set tap key duration to 20 ms" loading="lazy"><img lang="th" src="img/blocks/b-action_sendkey_duration-th.png" width="252" height="64" alt="set tap key duration to 20 ms" loading="lazy"></div>
+    <div class="txt"><b>set tap key duration</b><span lang="en">How long each "tap key" holds the key: 10 to 2500 ms. It starts at 20 ms.</span><span lang="th">กำหนดว่าบล็อก "tap key" จะกดปุ่มค้างไว้นานเท่าไร ตั้งได้ 10 ถึง 2500 มิลลิวินาที ค่าเริ่มต้นคือ 20 มิลลิวินาที</span></div></a>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en"><b>USB only.</b> The keys go to the computer the board is plugged into. Over Wi-Fi or in the remote lab, these blocks do nothing.</span><span lang="th"><b>ใช้ได้ทาง USB เท่านั้น</b> การกดปุ่มจะส่งไปที่คอมพิวเตอร์เครื่องที่เสียบสายบอร์ดไว้ ถ้าต่อทาง Wi-Fi หรือใช้ผ่านห้องแล็บทางไกล (remote lab) บล็อกเหล่านี้จะไม่ทำอะไรเลย</span></li>
+  <li><span lang="en">The keys go to the window in front, the same as with a real keyboard. Click the game first.</span><span lang="th">เหมือนแป้นพิมพ์จริง การกดปุ่มจะไปที่หน้าต่างที่อยู่หน้าสุด เราจึงต้องคลิกที่หน้าเกมก่อน</span></li>
+  <li><span lang="en">In a <b>forever</b> loop, put the key blocks inside "if switch just pressed", so one press of the button gives one key press.</span><span lang="th">ถ้าใช้ในลูป<b>วนซ้ำตลอด</b> ให้วางบล็อกกดปุ่มไว้ข้างใน "ถ้าสวิทช์พึ่งจะถูกกด" เพื่อให้กดปุ่มบนบอร์ดหนึ่งครั้ง คอมพิวเตอร์ก็ได้รับการกดปุ่มแค่ครั้งเดียว</span></li>
+  <li><span lang="en">The boxes in the Custom Key blocks must not be empty: the program won't compile.</span><span lang="th">ช่องพิมพ์ชื่อปุ่มในบล็อกกลุ่ม Custom Key จะเว้นว่างไม่ได้ เพราะโปรแกรมจะคอมไพล์ไม่ผ่าน</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

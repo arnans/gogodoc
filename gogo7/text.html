@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text · GoGo Board 7</title>
+<meta name="claude:search" content="The Text blocks of GoGo Code for the GoGo Board 7, with a card for every block: making, joining, cutting and converting text, with an index at the top. English and Thai, with real block pictures from the editor.">
+<meta name="description" content="The Text blocks of GoGo Code for the GoGo Board 7, with a card for every block: making, joining, cutting and converting text, with an index at the top. English and Thai, with real block pictures from the editor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3a93a5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5" aria-current="page">Text</a><ul><li><a href="text/show-text.html"><span lang="en">text</span><span lang="th">ข้อความ</span></a></li><li><a href="text/join.html"><span lang="en">join</span><span lang="th">ต่อข้อความ</span></a></li><li><a href="text/parts.html"><span lang="en">Parts of a text</span><span lang="th">ส่วนต่าง ๆ ของข้อความ</span></a></li></ul></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span>Text</span></nav><p><span class="chip"><i class="fa fa-font" aria-hidden="true"></i> Text</span></p>
+<h1>Text</h1>
+<p class="lead" lang="en">Text blocks work with words instead of numbers: a piece of text to show on the display, a label joined to a sensor reading, or one part of a longer text. Each block gives back a text, a number or a true-or-false answer.</p>
+<p class="lead" lang="th">บล็อกหมวด Text (ข้อความ) ใช้ทำงานกับตัวอักษรแทนตัวเลข เช่น ข้อความที่จะแสดงบนหน้าจอ คำกำกับที่ต่อไว้หน้าค่าจากเซ็นเซอร์ หรือข้อความบางส่วนที่ตัดออกมาจากข้อความยาว ผลที่ได้จากแต่ละบล็อกอาจเป็นข้อความ ตัวเลข หรือคำตอบว่าจริงหรือเท็จ</p>
+<div class="note">
+  <p lang="en"><b>English letters only.</b> When the board meets Thai text, it stops the program with three error beeps.</p>
+  <p lang="th"><b>ใช้ได้เฉพาะตัวอักษรภาษาอังกฤษ</b> ถ้าบอร์ดเจอข้อความภาษาไทย ก็จะหยุดโปรแกรมแล้วส่งเสียงบี๊บเตือน 3 ครั้ง</p>
+</div>
+
+<nav class="opindex" aria-label="Text index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#create"><span lang="en">Make text</span><span lang="th">สร้างข้อความ</span></a></dt>
+  <dd><a href="#b-text"><span lang="en">text</span><span lang="th">ข้อความ</span></a><a href="#b-join"><span lang="en">join</span><span lang="th">ต่อข้อความ</span></a></dd>
+  <dt><a href="#modify"><span lang="en">Parts of a text</span><span lang="th">ส่วนต่าง ๆ ของข้อความ</span></a></dt>
+  <dd><a href="#b-substring"><span lang="en">substring of</span><span lang="th">ข้อความย่อยของ</span></a><a href="#b-length"><span lang="en">length of</span><span lang="th">ความยาวของ</span></a><a href="#b-char-at"><span lang="en">char from</span><span lang="th">ตัวอักษรจาก</span></a><a href="#b-split"><span lang="en">split</span><span lang="th">แยก</span></a><a href="#b-index-of"><span lang="en">find index of</span><span lang="th">หาตำแหน่งของ</span></a></dd>
+  <dt><a href="#conversion"><span lang="en">Numbers and text</span><span lang="th">ตัวเลขกับข้อความ</span></a></dt>
+  <dd><a href="#b-to-number"><span lang="en">parse to number</span><span lang="th">แปลงเป็นตัวเลข</span></a><a href="#b-to-text"><span lang="en">convert to text</span><span lang="th">แปลงเป็นข้อความ</span></a><a href="#b-char-code-at"><span lang="en">char code from</span><span lang="th">รหัสตัวอักษรจาก</span></a><a href="#b-from-char-code"><span lang="en">text from char code</span><span lang="th">ข้อความจากรหัสตัวอักษร</span></a></dd>
+  <dt><a href="#logic"><span lang="en">Questions about text</span><span lang="th">คำถามเกี่ยวกับข้อความ</span></a></dt>
+  <dd><a href="#b-contains"><span lang="en">contains</span><span lang="th">มี</span></a><a href="#b-is-empty"><span lang="en">is empty?</span><span lang="th">ว่างเปล่า?</span></a></dd>
+</dl>
+</nav>
+
+<h2 id="create"><span lang="en">Make text</span><span lang="th">สร้างข้อความ</span></h2>
+<div class="cards">
+  <a class="card" id="b-text" href="text/show-text.html"><div class="pic"><img lang="en" src="img/blocks/b-text_input-en.png" width="83" height="48" alt="Hello" loading="lazy"><img lang="th" src="img/blocks/b-text_input-th.png" width="83" height="48" alt="Hello" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">text</span><span lang="th">ข้อความ</span></b><span lang="en">A piece of text that we type in.</span><span lang="th">ข้อความที่เราพิมพ์ลงไปเอง</span></div></a>
+  <a class="card" id="b-join" href="text/join.html"><div class="pic"><img lang="en" src="img/blocks/b-text_join-en.png" width="296" height="48" alt="join Hello World" loading="lazy"><img lang="th" src="img/blocks/b-text_join-th.png" width="345" height="48" alt="ต่อข้อความ Hello World" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">join</span><span lang="th">ต่อข้อความ</span></b><span lang="en">Joins its parts into one text. The + and − buttons add or remove a part.</span><span lang="th">ต่อส่วนต่าง ๆ ให้เป็นข้อความเดียว กดปุ่ม + หรือ − เพื่อเพิ่มหรือลดจำนวนส่วน</span></div></a>
+</div>
+
+<h2 id="modify"><span lang="en">Parts of a text</span><span lang="th">ส่วนต่าง ๆ ของข้อความ</span></h2>
+<div class="cards">
+  <a class="card" id="b-substring" href="text/parts.html#substring"><div class="pic"><img lang="en" src="img/blocks/b-text_substring-en.png" width="501" height="48" alt="substring of Tinker from index 0 with length 4" loading="lazy"><img lang="th" src="img/blocks/b-text_substring-th.png" width="518" height="48" alt="ข้อความย่อยของ Tinker จากตำแหน่ง 0 ความยาว 4" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">substring of</span><span lang="th">ข้อความย่อยของ</span></b><span lang="en">Part of a text, from a position (0 is the first letter). Without a length, it runs to the end.</span><span lang="th">ตัดข้อความบางส่วนออกมา โดยเริ่มจากตำแหน่งที่กำหนด (0 คือตัวอักษรแรก) ถ้าไม่ใส่ความยาวก็จะตัดไปจนสุดข้อความ</span></div></a>
+  <a class="card" id="b-length" href="text/parts.html#length"><div class="pic"><img lang="en" src="img/blocks/b-text_length-en.png" width="168" height="48" alt="length of Hello" loading="lazy"><img lang="th" src="img/blocks/b-text_length-th.png" width="194" height="48" alt="ความยาวของ Hello" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">length of</span><span lang="th">ความยาวของ</span></b><span lang="en">How many characters the text has.</span><span lang="th">นับว่าข้อความมีกี่ตัวอักษร</span></div></a>
+  <div class="card" id="b-char-at"><div class="pic"><img lang="en" src="img/blocks/b-text_char_at-en.png" width="245" height="48" alt="char from Hello at 1" loading="lazy"><img lang="th" src="img/blocks/b-text_char_at-th.png" width="257" height="48" alt="ตัวอักษรจาก Hello ที่ 1" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">char from</span><span lang="th">ตัวอักษรจาก</span></b><span lang="en">One character of the text, picked by its position.</span><span lang="th">หยิบตัวอักษรหนึ่งตัวจากข้อความ ตามตำแหน่งที่เลือก</span></div></div>
+  <div class="card" id="b-split"><div class="pic"><img lang="en" src="img/blocks/b-text_split-en.png" width="218" height="48" alt="split a-b-c at -" loading="lazy"><img lang="th" src="img/blocks/b-text_split-th.png" width="216" height="48" alt="แยก a-b-c ที่ -" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">split</span><span lang="th">แยก</span></b><span lang="en">Cuts a text into a <a href="lists.html">list</a>. Every character of the separator is a cut point, and empty parts are skipped.</span><span lang="th">ตัดข้อความออกเป็น<a href="lists.html">ลิสต์</a> ตัวอักษรทุกตัวในตัวแบ่งใช้เป็นจุดตัดได้หมด ส่วนไหนที่ว่างก็จะข้ามไป</span></div></div>
+  <a class="card" id="b-index-of" href="text/parts.html#find"><div class="pic"><img lang="en" src="img/blocks/b-text_index_of-en.png" width="271" height="48" alt="find index of o in hello" loading="lazy"><img lang="th" src="img/blocks/b-text_index_of-th.png" width="291" height="48" alt="หาตำแหน่งของ o ใน hello" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">find index of</span><span lang="th">หาตำแหน่งของ</span></b><span lang="en">Where a text first appears inside another (0 is the first letter), or −1 if it is not there.</span><span lang="th">หาว่าข้อความหนึ่งอยู่ตรงไหนในอีกข้อความหนึ่ง แล้วให้ตำแหน่งแรกที่พบ (0 คือตัวอักษรแรก) หรือให้ −1 ถ้าไม่พบ</span></div></a>
+</div>
+
+<h2 id="conversion"><span lang="en">Numbers and text</span><span lang="th">ตัวเลขกับข้อความ</span></h2>
+<div class="cards">
+  <div class="card" id="b-to-number"><div class="pic"><img lang="en" src="img/blocks/b-text_to_number-en.png" width="226" height="48" alt="parse 123 to number" loading="lazy"><img lang="th" src="img/blocks/b-text_to_number-th.png" width="219" height="48" alt="แปลง 123 เป็นตัวเลข" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">parse to number</span><span lang="th">แปลงเป็นตัวเลข</span></b><span lang="en">Turns a text such as "123" into a number we can calculate with.</span><span lang="th">เปลี่ยนข้อความอย่าง "123" ให้เป็นตัวเลขที่นำไปคำนวณได้</span></div></div>
+  <a class="card" id="b-to-text" href="text/join.html#convert"><div class="pic"><img lang="en" src="img/blocks/b-text_to_text-en.png" width="194" height="48" alt="convert 123 to text" loading="lazy"><img lang="th" src="img/blocks/b-text_to_text-th.png" width="215" height="48" alt="แปลง 123 เป็นข้อความ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">convert to text</span><span lang="th">แปลงเป็นข้อความ</span></b><span lang="en">Turns a number into text, written plainly, to join with other text.</span><span lang="th">เปลี่ยนตัวเลขให้เป็นข้อความที่เขียนแบบธรรมดา เอาไว้ต่อกับข้อความอื่น</span></div></a>
+  <div class="card" id="b-char-code-at"><div class="pic"><img lang="en" src="img/blocks/b-text_char_code_at-en.png" width="302" height="48" alt="char code from A at index 0" loading="lazy"><img lang="th" src="img/blocks/b-text_char_code_at-th.png" width="316" height="48" alt="รหัสตัวอักษรจาก A ที่ตำแหน่ง 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">char code from</span><span lang="th">รหัสตัวอักษรจาก</span></b><span lang="en">The code (0 to 255) of the character at a position (0 is the first), or 0 if there is none.</span><span lang="th">ให้รหัส (0 ถึง 255) ของตัวอักษรในตำแหน่งที่กำหนด (0 คือตัวแรก) หรือให้ 0 ถ้าตำแหน่งนั้นไม่มีตัวอักษร</span></div></div>
+  <div class="card" id="b-from-char-code"><div class="pic"><img lang="en" src="img/blocks/b-text_from_char_code-en.png" width="208" height="48" alt="text from char code 65" loading="lazy"><img lang="th" src="img/blocks/b-text_from_char_code-th.png" width="236" height="48" alt="ข้อความจากรหัสตัวอักษร 65" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">text from char code</span><span lang="th">ข้อความจากรหัสตัวอักษร</span></b><span lang="en">A one-character text made from a code (0 to 255).</span><span lang="th">สร้างข้อความยาวหนึ่งตัวอักษรจากรหัส (0 ถึง 255)</span></div></div>
+</div>
+
+<h2 id="logic"><span lang="en">Questions about text</span><span lang="th">คำถามเกี่ยวกับข้อความ</span></h2>
+<div class="cards">
+  <a class="card" id="b-contains" href="text/parts.html#contains"><div class="pic"><img lang="en" src="img/blocks/b-text_contains-en.png" width="248" height="48" alt="hello contains e" loading="lazy"><img lang="th" src="img/blocks/b-text_contains-th.png" width="198" height="48" alt="hello มี e" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">contains</span><span lang="th">มี</span></b><span lang="en">True when the first text has the second one somewhere inside it.</span><span lang="th">เป็นจริงถ้าข้อความแรกมีข้อความที่สองอยู่ข้างใน ไม่ว่าจะอยู่ตรงไหนก็ตาม</span></div></a>
+  <div class="card" id="b-is-empty"><div class="pic"><img lang="en" src="img/blocks/b-text_is_empty-en.png" width="165" height="48" alt="is empty?" loading="lazy"><img lang="th" src="img/blocks/b-text_is_empty-th.png" width="162" height="48" alt="ว่างเปล่า?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">is empty?</span><span lang="th">ว่างเปล่า?</span></b><span lang="en">True when the text has no characters.</span><span lang="th">เป็นจริงเมื่อข้อความไม่มีตัวอักษรเลย</span></div></div>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">Thai text stops the program with three error beeps. Write text in English.</span><span lang="th">ถ้ามีข้อความภาษาไทย โปรแกรมจะหยุดพร้อมเสียงบี๊บเตือน 3 ครั้ง เราจึงควรเขียนข้อความเป็นภาษาอังกฤษ</span></li>
+  <li><span lang="en">"show text" shows only what we type into it. To show a joined text or a text in a variable, put it in <b>show number</b>.</span><span lang="th">บล็อก "แสดงตัวหนังสือ" แสดงได้เฉพาะข้อความที่พิมพ์ลงไปในบล็อก ถ้าจะแสดงข้อความที่ต่อกันแล้วหรือข้อความในตัวแปร ให้ใส่ไว้ในบล็อก<b>แสดงตัวเลข</b>แทน</span></li>
+  <li><span lang="en">Positions start at 0: in "Hello", the H is at position 0.</span><span lang="th">ตำแหน่งในข้อความเริ่มนับจาก 0 เช่น ในคำว่า "Hello" ตัว H อยู่ที่ตำแหน่ง 0</span></li>
+  <li><span lang="en">The board keeps at most 255 characters of a text, and gives no error for a longer one.</span><span lang="th">บอร์ดเก็บข้อความได้ยาวสุด 255 ตัวอักษร และถ้าข้อความยาวกว่านั้น บอร์ดก็ไม่แจ้งข้อผิดพลาดให้รู้</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

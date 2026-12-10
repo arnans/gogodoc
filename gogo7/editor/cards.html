@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards · GoGo Board 7</title>
+<meta name="claude:search" content="The Cards in GoGo Code: live panels beside the blocks for sensor readings, the built-in sensors, the Multi and Configurable ports, motors, servos and relays, the board screen, Wi-Fi, Cloud Broadcast, Teachable Machine and Remote Sensor.">
+<meta name="description" content="The Cards in GoGo Code: live panels beside the blocks for sensor readings, the built-in sensors, the Multi and Configurable ports, motors, servos and relays, the board screen, Wi-Fi, Cloud Broadcast, Teachable Machine and Remote Sensor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#418bd2"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a><ul><li><a href="../editor/top-bar.html"><span lang="en">Top bar and menus</span><span lang="th">แถบด้านบนและเมนู</span></a></li><li><a href="../editor/blocks-area.html"><span lang="en">Blocks and workspace</span><span lang="th">บล็อกและพื้นที่ทำงาน</span></a></li><li><a href="../editor/connect-run.html"><span lang="en">Connecting and running</span><span lang="th">การเชื่อมต่อและการรันโปรแกรม</span></a></li><li><a href="../editor/cards.html" aria-current="page"><span lang="en">Cards</span><span lang="th">การ์ด</span></a></li></ul></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../editor.html">GoGo Code</a><span aria-hidden="true">›</span><span><span lang="en">Cards</span><span lang="th">การ์ด</span></span></nav><h1><span lang="en">Cards</span><span lang="th">การ์ด</span></h1>
+<p class="lead" lang="en">Cards are the panels on the left of GoGo Code. While the board is connected they show live readings and let us switch motors, servos and the screen straight from the computer, with no program at all.</p>
+<p class="lead" lang="th">การ์ดคือแผงต่าง ๆ ทางซ้ายของ GoGo Code ระหว่างที่บอร์ดเชื่อมต่ออยู่ การ์ดจะแสดงค่าจากบอร์ดแบบสด ๆ และให้เราสั่งมอเตอร์ เซอร์โว และหน้าจอได้จากคอมพิวเตอร์โดยตรง ไม่ต้องเขียนโปรแกรมเลย</p>
+<div class="note"><p lang="en">Cards are the quickest way to check wiring and see what a sensor reads before we write a program around it.</p><p lang="th">การ์ดช่วยให้เราตรวจการต่อสายได้เร็วที่สุด และดูได้ว่าเซ็นเซอร์อ่านค่าได้เท่าไร ก่อนจะลงมือเขียนโปรแกรมจริง</p></div>
+
+<h2 id="strip"><span lang="en">Finding a card</span><span lang="th">การหาการ์ดที่ต้องการ</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/strip-en.png" width="240" alt="The card strip with the name of every card"><img class="ui" lang="th" src="../img/editor/strip-th.png" width="240" alt="แถบการ์ดพร้อมชื่อการ์ดทุกใบ"></figure>
+  <ul>
+    <li><span lang="en">The narrow strip at the far left has an icon for every card. The cards sit one under another in the panel beside it. Click an icon to jump straight to that card. A blue line marks the cards that are in view now.</span><span lang="th">แถบแคบ ๆ ที่ซ้ายสุดมีไอคอนของการ์ดทุกใบ ส่วนตัวการ์ดเรียงต่อกันลงมาในแผงข้าง ๆ คลิกที่ไอคอนไหน แผงจะเลื่อนไปที่การ์ดใบนั้นทันที การ์ดที่กำลังแสดงอยู่บนจอจะมีเส้นสีฟ้ากำกับไว้ที่ไอคอน</span></li>
+    <li><span lang="en">The three lines at the top of the strip show the card names next to the icons, as in the picture.</span><span lang="th">ปุ่มสามขีดบนสุดของแถบใช้แสดงชื่อการ์ดข้างไอคอน เหมือนในรูป</span></li>
+    <li><span lang="en"><b>Hide cards</b> (bottom of the strip) tucks every card away to give the blocks more room.</span><span lang="th"><b>ซ่อนการ์ด</b> (ด้านล่างของแถบ) ใช้เก็บการ์ดทั้งหมดไว้ก่อน เพื่อให้มีที่วางบล็อกมากขึ้น</span></li>
+    <li><span lang="en"><b>Full-screen cards</b> spreads the open cards across the whole window. Good for showing readings on a projector.</span><span lang="th"><b>การ์ดเต็มจอ</b> ขยายการ์ดที่เปิดอยู่ให้เต็มหน้าต่าง เหมาะกับเวลาฉายค่าที่อ่านได้ขึ้นโปรเจกเตอร์ให้ทั้งห้องดู</span></li>
+    <li><span lang="en">The arrow at the top right of each card is <b>Show this card alone</b>: it fills the screen with just that card.</span><span lang="th">ลูกศรที่มุมขวาบนของการ์ดแต่ละใบคือปุ่ม <b>แสดงการ์ดนี้ใบเดียวเต็มจอ</b></span></li>
+  </ul>
+</div>
+
+<h2 id="input"><span lang="en">Input</span><span lang="th">อินพุต</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-input-en.png" width="331" alt="Input card"><img class="ui" lang="th" src="../img/editor/card-input-th.png" width="331" alt="การ์ดอินพุต"></figure>
+  <div>
+    <p lang="en">Live readings of sensor ports 1 to 4, from 0 to 1023, drawn as bars. Plug a sensor in and watch its bar move. An empty port shows 0.</p>
+    <p lang="th">การ์ดนี้แสดงค่าที่อ่านได้จากพอร์ตเซ็นเซอร์ 1 ถึง 4 แบบสด ๆ เป็นกราฟแท่ง โดยค่าจะอยู่ระหว่าง 0 ถึง 1023 ลองเสียบเซ็นเซอร์แล้วดูแท่งกราฟขยับตามกัน ส่วนพอร์ตที่ไม่ได้เสียบอะไรจะแสดงค่า 0</p>
+    <p lang="en">Blocks: <a href="../sensing/sensor.html">sensor</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: <a href="../sensing/sensor.html">เซ็นเซอร์</a></p>
+  </div>
+</div>
+
+<h2 id="builtin-sensor">Built-in Sensor</h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-builtin_sensor-en.png" width="331" alt="Built-in Sensor card"><img class="ui" lang="th" src="../img/editor/card-builtin_sensor-th.png" width="331" alt="การ์ด Built-in Sensor"></figure>
+  <div>
+    <p lang="en">Live readings from the sensors on the board itself: how the board is tilted or moving, temperature, humidity, proximity, light, loudness, acceleration, and the last code received from an IR remote.</p>
+    <p lang="th">การ์ดนี้แสดงค่าแบบสด ๆ จากเซ็นเซอร์ที่ติดมากับบอร์ด ได้แก่ บอร์ดเอียงหรือเคลื่อนไหวอย่างไร อุณหภูมิ ความชื้น ระยะใกล้ แสง ความดังของเสียง ความเร่ง และรหัสล่าสุดที่รับได้จากรีโมตอินฟราเรด</p>
+    <p lang="en">Tilt the board, cover the light sensor or breathe on it, and see the numbers change.</p>
+    <p lang="th">ลองเอียงบอร์ด เอามือบังเซ็นเซอร์แสง หรือเป่าลมหายใจใส่ แล้วดูว่าตัวเลขเปลี่ยนไปอย่างไร</p>
+    <p lang="en">Blocks: <a href="../sensing.html">Sensing</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: หมวด<a href="../sensing.html">เซ็นเซอร์</a></p>
+  </div>
+</div>
+
+<h2 id="multi-port"><span lang="en">Multi Port</span><span lang="th">พอร์ตมัลติ</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-multi_port-en.png" width="331" alt="Multi Port card"><img class="ui" lang="th" src="../img/editor/card-multi_port-th.png" width="331" alt="การ์ดพอร์ตมัลติ"></figure>
+  <div>
+    <p lang="en">Shows the digital sensors plugged into the purple Multi port and their readings. In the picture, a temperature and humidity sensor (SHT3X) gives three readings. After plugging in a new sensor, press <b>Scan</b>. Click a reading to copy its name for use in a block.</p>
+    <p lang="th">การ์ดนี้แสดงเซ็นเซอร์แบบดิจิทัลที่เสียบอยู่ที่พอร์ต Multi สีม่วง พร้อมค่าที่อ่านได้ อย่างในภาพคือเซ็นเซอร์วัดอุณหภูมิและความชื้น (SHT3X) ซึ่งส่งค่ามา 3 ค่า ถ้าเพิ่งเสียบเซ็นเซอร์ตัวใหม่ ให้กดปุ่ม <b>สแกน</b> ส่วนถ้าคลิกที่ค่าไหน ก็จะคัดลอกชื่อของค่านั้นไปใส่ในบล็อกได้</p>
+    <p lang="en"><b>Advanced Options</b> shows details of the board's Tasmota and a box for typing Tasmota commands.</p>
+    <p lang="th">ถ้ากด <b>ตัวเลือกขั้นสูง</b> จะเห็นรายละเอียดของ Tasmota บนบอร์ด และช่องสำหรับพิมพ์คำสั่ง Tasmota</p>
+    <p lang="en">Needs firmware 4.0 or newer. With older firmware, the card shows only a note asking you to update the board's firmware.</p>
+    <p lang="th">ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป ถ้าบอร์ดยังใช้เฟิร์มแวร์รุ่นเก่า การ์ดจะขึ้นแค่ข้อความให้อัปเดตเฟิร์มแวร์ก่อน</p>
+  </div>
+</div>
+
+<h2 id="output"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-output-en.png" width="331" alt="Output card"><img class="ui" lang="th" src="../img/editor/card-output-th.png" width="331" alt="การ์ดเอาต์พุต"></figure>
+  <div>
+    <p lang="en">Turns motors and lights on output ports 1 to 4 on and off from the screen.</p>
+    <p lang="th">การ์ดนี้ใช้เปิดปิดมอเตอร์และไฟที่พอร์ตเอาต์พุต 1 ถึง 4 ได้จากหน้าจอคอมพิวเตอร์</p>
+    <ol>
+      <li><span lang="en">Click the port numbers to choose ports.</span><span lang="th">คลิกหมายเลขพอร์ตเพื่อเลือกพอร์ต</span></li>
+      <li><span lang="en">Press one of the round buttons. From the left they are Turn on, Turn off, Turn counter-clockwise, Reverse direction and Turn clockwise. Hover over a button to see its name.</span><span lang="th">กดปุ่มกลมปุ่มใดปุ่มหนึ่ง ซึ่งเรียงจากซ้ายไปขวาคือ สั่งเปิด สั่งปิด หมุนทวนเข็ม กลับทิศ และหมุนตามเข็ม ถ้าไม่แน่ใจ ให้เลื่อนเมาส์ไปชี้ที่ปุ่มเพื่อดูชื่อ</span></li>
+      <li><span lang="en">To change the power, move the Motor Power slider or type a number, then press the lightning button (Set Power).</span><span lang="th">ถ้าจะปรับกำลัง ให้เลื่อนแถบระดับพลังงานหรือพิมพ์ตัวเลข แล้วกดปุ่มรูปสายฟ้า (ตั้งค่าพลังงาน)</span></li>
+    </ol>
+    <p lang="en">Blocks: <a href="../output.html">Output</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: หมวด<a href="../output.html">เอาต์พุต</a></p>
+  </div>
+</div>
+
+<h2 id="servo-relay"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-servo_relay-en.png" width="331" alt="Servo/Relay card"><img class="ui" lang="th" src="../img/editor/card-servo_relay-th.png" width="331" alt="การ์ดเซอร์โว/รีเลย์"></figure>
+  <div>
+    <p lang="en">Controls servos and relays on the yellow ports 1 to 4. Choose Servo or Relay and the ports, then set the angle with the slider or the number box and press the arrow button (Set Angle), or switch the relay on or off.</p>
+    <p lang="th">การ์ดนี้ใช้สั่งงานเซอร์โวและรีเลย์ที่พอร์ตสีเหลือง 1 ถึง 4 ให้เลือกก่อนว่าจะใช้เซอร์โวหรือรีเลย์ แล้วเลือกพอร์ต จากนั้นถ้าเป็นเซอร์โว ก็ตั้งมุมด้วยแถบเลื่อนหรือช่องตัวเลข แล้วกดปุ่มลูกศร (ตั้งมุมเซอร์โว) ส่วนถ้าเป็นรีเลย์ ก็สั่งเปิดปิดได้เลย</p>
+    <p lang="en">Blocks: <a href="../servo.html">Servo/Relay</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: หมวด<a href="../servo.html">เซอร์โว/รีเลย์</a></p>
+  </div>
+</div>
+
+<h2 id="display"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-image_display-en.png" width="331" alt="Built-in Display card"><img class="ui" lang="th" src="../img/editor/card-image_display-th.png" width="331" alt="การ์ดหน้าจอ"></figure>
+  <div>
+    <p lang="en">The picture in the card shows what is on the board's screen right now. Type text or a number and press <b>Show</b> to put it on the screen. <b>Project images</b> opens the pictures this project can show.</p>
+    <p lang="th">ภาพในการ์ดแสดงสิ่งที่อยู่บนหน้าจอบอร์ดตอนนี้ ถ้าพิมพ์ข้อความหรือตัวเลขแล้วกด <b>แสดง</b> สิ่งที่พิมพ์ก็จะไปขึ้นบนหน้าจอบอร์ด ส่วนปุ่ม <b>รูปภาพในโปรเจค</b> ใช้เปิดดูรูปภาพที่โปรเจกต์นี้นำไปแสดงได้</p>
+    <p lang="en">Blocks: <a href="../display.html">Built-in Display</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: หมวด<a href="../display.html">หน้าจอ</a></p>
+  </div>
+</div>
+
+<h2 id="network"><span lang="en">Network Configuration</span><span lang="th">การเชื่อมต่อเครือข่าย</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-network-en.png" width="331" alt="Network Configuration card"><img class="ui" lang="th" src="../img/editor/card-network-th.png" width="331" alt="การ์ดการเชื่อมต่อเครือข่าย"></figure>
+  <div>
+    <p lang="en">Connects the board to Wi-Fi. Type the network name (SSID) and password, then press Connect. The board needs Wi-Fi for broadcast, cloud recording and other internet blocks.</p>
+    <p lang="th">การ์ดนี้ใช้เชื่อมต่อบอร์ดเข้ากับ Wi-Fi ให้พิมพ์ชื่อเครือข่าย (SSID) และรหัสผ่าน แล้วกดเชื่อมต่อ บอร์ดต้องต่อ Wi-Fi ไว้ก่อนจึงจะใช้บล็อก broadcast การบันทึกข้อมูลขึ้นคลาวด์ และบล็อกอื่น ๆ ที่ใช้อินเทอร์เน็ตได้</p>
+    <p lang="en">Blocks: <a href="../communication/wifi.html">connect to wifi</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: <a href="../communication/wifi.html">connect to wifi</a></p>
+  </div>
+</div>
+
+<h2 id="broadcast">Cloud Broadcast</h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-broadcast-en.png" width="331" alt="Cloud Broadcast card"><img class="ui" lang="th" src="../img/editor/card-broadcast-th.png" width="331" alt="การ์ด Cloud Broadcast"></figure>
+  <div>
+    <p lang="en">Joins a broadcast channel, sends a broadcast to the boards on that channel, and lists the broadcasts it receives. With this card, one board is enough to test a broadcast program: the editor plays the part of the second board.</p>
+    <p lang="th">การ์ดนี้ใช้เข้าร่วมช่อง broadcast ส่งข้อความ broadcast ไปยังบอร์ดที่อยู่ในช่องเดียวกัน และแสดงรายการ broadcast ที่ได้รับ การ์ดนี้ช่วยให้เราทดสอบโปรแกรม broadcast ได้แม้จะมีบอร์ดอยู่ตัวเดียว เพราะ GoGo Code ทำหน้าที่แทนบอร์ดตัวที่สองให้</p>
+    <p lang="en">Blocks: <a href="../communication/broadcast.html">broadcast</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: <a href="../communication/broadcast.html">broadcast</a></p>
+  </div>
+</div>
+
+<h2 id="teachable-machine">Teachable Machine</h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-teachable_machine-en.png" width="331" alt="Teachable Machine card"><img class="ui" lang="th" src="../img/editor/card-teachable_machine-th.png" width="331" alt="การ์ด Teachable Machine"></figure>
+  <div>
+    <p lang="en">Connects a Teachable Machine model with <b>Set up a model</b>. The model sees or hears through the computer's camera or microphone, and our program can react to what it recognizes, such as a hand signal or an object.</p>
+    <p lang="th">การ์ดนี้ใช้เชื่อมต่อโมเดล Teachable Machine ผ่านปุ่ม <b>Set up a model</b> โมเดลจะรับภาพหรือเสียงผ่านกล้องหรือไมโครโฟนของคอมพิวเตอร์ แล้วโปรแกรมของเราก็ทำงานตามสิ่งที่โมเดลจำแนกได้ เช่น ท่ามือหรือสิ่งของ</p>
+    <p lang="en">Before it starts, the card shows a grey picture of what it will do: a camera view (a microphone for a sound model), a play button, and two sample classes under Output. The play button starts the model, or opens the model settings if no model is set up yet. <b>Create a model</b> opens the Teachable Machine website, where we train our own.</p>
+    <p lang="th">ก่อนเริ่มทำงาน การ์ดจะแสดงภาพสีเทาให้เห็นว่าการ์ดนี้ทำอะไร คือภาพจากกล้อง (หรือรูปไมโครโฟน ถ้าเป็นโมเดลเสียง) ปุ่มเล่น และตัวอย่างคลาส 2 คลาสใต้คำว่า Output ปุ่มเล่นใช้เริ่มรันโมเดล แต่ถ้ายังไม่ได้ตั้งค่าโมเดล ปุ่มนี้จะเปิดหน้าตั้งค่าโมเดลแทน ส่วนปุ่ม <b>Create a model</b> จะเปิดเว็บไซต์ Teachable Machine ให้เราไปเทรนโมเดลของเราเอง</p>
+  </div>
+</div>
+
+<h2 id="configurable-ports"><span lang="en">Configurable Ports</span><span lang="th">พอร์ตที่ตั้งค่าได้</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-configurable_ports-en.png" width="331" alt="Configurable Ports card"><img class="ui" lang="th" src="../img/editor/card-configurable_ports-th.png" width="331" alt="การ์ดพอร์ตที่ตั้งค่าได้"></figure>
+  <div>
+    <p lang="en">Shows the green Configurable ports 1 and 2. Press <b>Set up</b> beside a port to choose what is connected there: an input (distance, temperature, analog sensor or button), an on/off output, or nothing. An output gets a switch to turn it on or off, and a sensor shows its reading.</p>
+    <p lang="th">การ์ดนี้แสดงพอร์ต Configurable 1 และ 2 สีเขียว ให้กด <b>กำหนด</b> ข้างพอร์ตเพื่อเลือกว่าต่ออะไรไว้ที่พอร์ตนั้น จะเป็นอินพุต (ระยะห่าง อุณหภูมิ เซ็นเซอร์แอนะล็อก หรือปุ่มกด) เอาต์พุตเปิด/ปิด หรือไม่ใช้งานก็ได้ ถ้าเป็นเอาต์พุต การ์ดจะมีสวิทช์ไว้กดเปิดปิด ถ้าเป็นเซ็นเซอร์ การ์ดจะแสดงค่าที่อ่านได้</p>
+    <p lang="en">In the picture, Port 1 has a distance sensor (SR04) reading 12 cm, and Port 2 is an output that is switched on.</p>
+    <p lang="th">อย่างในภาพ พอร์ต 1 ต่อเซ็นเซอร์วัดระยะ (SR04) ซึ่งอ่านได้ 12 cm ส่วนพอร์ต 2 เป็นเอาต์พุตที่เปิดอยู่</p>
+    <p lang="en">Needs firmware 4.0 or newer. With older firmware, the card shows only a note asking you to update the board's firmware.</p>
+    <p lang="th">ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป ถ้าบอร์ดยังใช้เฟิร์มแวร์รุ่นเก่า การ์ดจะขึ้นแค่ข้อความให้อัปเดตเฟิร์มแวร์ก่อน</p>
+  </div>
+</div>
+
+<h2 id="remote-sensor"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-remote_sensor-en.png" width="331" alt="Remote Sensor card"><img class="ui" lang="th" src="../img/editor/card-remote_sensor-th.png" width="331" alt="การ์ดเซ็นเซอร์ระยะไกล"></figure>
+  <div>
+    <p lang="en">Shows Tasmota sensors and switches that connect over Wi-Fi rather than through a cable to the board. Type their channel number and press Connect to see them.</p>
+    <p lang="th">การ์ดนี้แสดงเซ็นเซอร์และสวิทช์ Tasmota ที่เชื่อมต่อผ่าน Wi-Fi แทนการเสียบสายเข้ากับบอร์ด ใส่หมายเลข Channel ของอุปกรณ์แล้วกด Connect ก็จะเห็นอุปกรณ์เหล่านั้น</p>
+    <p lang="en">Blocks: Advanced › <a href="../advanced.html">Remote Sensor</a>.</p><p lang="th">บล็อกที่เกี่ยวข้อง: Advanced › <a href="../advanced.html">Remote Sensor</a></p>
+  </div>
+</div>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoGo Code · GoGo Board 7</title>
+<meta name="claude:search" content="A tour of GoGo Code, the block editor for the GoGo Board 7: the top bar, the Cards, the block categories, the workspace, and the buttons to connect, run and download.">
+<meta name="description" content="A tour of GoGo Code, the block editor for the GoGo Board 7: the top bar, the Cards, the block categories, the workspace, and the buttons to connect, run and download.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#418bd2"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2" aria-current="page">GoGo Code</a><ul><li><a href="editor/top-bar.html"><span lang="en">Top bar and menus</span><span lang="th">แถบด้านบนและเมนู</span></a></li><li><a href="editor/blocks-area.html"><span lang="en">Blocks and workspace</span><span lang="th">บล็อกและพื้นที่ทำงาน</span></a></li><li><a href="editor/connect-run.html"><span lang="en">Connecting and running</span><span lang="th">การเชื่อมต่อและการรันโปรแกรม</span></a></li><li><a href="editor/cards.html"><span lang="en">Cards</span><span lang="th">การ์ด</span></a></li></ul></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span>GoGo Code</span></nav><h1>GoGo Code</h1>
+<p class="lead" lang="en">GoGo Code is where we build programs for the GoGo Board. It runs in the browser at <a href="https://code.gogoboard.org">code.gogoboard.org</a>, with nothing to install. This page is a quick tour of the screen.</p>
+<p class="lead" lang="th">GoGo Code เป็นเครื่องมือที่เราใช้สร้างโปรแกรมให้ GoGo Board เปิดใช้งานผ่านเบราว์เซอร์ได้ที่ <a href="https://code.gogoboard.org">code.gogoboard.org</a> โดยไม่ต้องติดตั้งอะไรเพิ่ม หน้านี้จะพาไปดูกันว่าบนหน้าจอมีส่วนไหนบ้าง</p>
+
+<div class="board shot">
+  <figure>
+    <img lang="en" src="img/editor/editor-en.png" width="1440" height="900" alt="The GoGo Code screen with its main parts numbered">
+    <img lang="th" src="img/editor/editor-th.png" width="1440" height="900" alt="หน้าจอ GoGo Code พร้อมหมายเลขกำกับส่วนต่าง ๆ">
+    <a class="mk" href="editor/top-bar.html" style="left:72%;top:3.4%">1</a>
+    <a class="mk" href="editor/cards.html" style="left:16.3%;top:21.5%">2</a>
+    <a class="mk" href="editor/blocks-area.html" style="left:47%;top:40%">3</a>
+    <a class="mk" href="editor/blocks-area.html#workspace" style="left:72%;top:60%">4</a>
+    <a class="mk" href="#coach" style="left:92.6%;top:14%">5</a>
+    <a class="mk" href="editor/connect-run.html" style="left:5.4%;top:92%">6</a>
+    <a class="mk" href="editor/blocks-area.html#views" style="left:58%;top:92%">7</a>
+    <a class="mk" href="editor/connect-run.html#run" style="left:88%;top:92%">8</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Top bar</span><span lang="th">แถบด้านบน</span></b><span lang="en">Project name, Share, Labs, Help, Menu</span><span lang="th">ชื่อโปรเจกต์ แชร์ Labs ช่วยเหลือ และเมนู</span></div></li>
+    <li><div><b><span lang="en">Cards</span><span lang="th">การ์ด</span></b><span lang="en">See and control the board live</span><span lang="th">ดูค่าและสั่งงานบอร์ดได้ทันที</span></div></li>
+    <li><div><b><span lang="en">Block categories</span><span lang="th">หมวดบล็อก</span></b><span lang="en">Pick blocks from here</span><span lang="th">หยิบบล็อกจากตรงนี้</span></div></li>
+    <li><div><b><span lang="en">Workspace</span><span lang="th">พื้นที่ทำงาน</span></b><span lang="en">Snap blocks together</span><span lang="th">ต่อบล็อกเป็นโปรแกรม</span></div></li>
+    <li><div><b>Ask GoGo Coach</b><span lang="en">Get help from the AI coach</span><span lang="th">ขอความช่วยเหลือจากโค้ช AI</span></div></li>
+    <li><div><b><span lang="en">Board and connection</span><span lang="th">บอร์ดและการเชื่อมต่อ</span></b><span lang="en">Is the board connected?</span><span lang="th">บอร์ดเชื่อมต่ออยู่หรือเปล่า</span></div></li>
+    <li><div><b><span lang="en">Blocks / Logo Code</span><span lang="th">Blocks / Logo Code</span></b><span lang="en">Two ways to see the program</span><span lang="th">ดูโปรแกรมได้สองแบบ</span></div></li>
+    <li><div><b><span lang="en">Run, Stop, Download</span><span lang="th">รัน หยุด ดาวน์โหลด</span></b><span lang="en">Send the program to the board</span><span lang="th">ส่งโปรแกรมลงบอร์ด</span></div></li>
+  </ol>
+</div>
+
+<h2><span lang="en">How a program gets to the board</span><span lang="th">ส่งโปรแกรมลงบอร์ดได้อย่างไร</span></h2>
+<ol>
+  <li><span lang="en">Plug the board in and switch it on. GoGo Code finds it by itself.</span><span lang="th">เสียบสายบอร์ดแล้วเปิดสวิทช์ จากนั้น GoGo Code จะหาบอร์ดเจอเอง</span></li>
+  <li><span lang="en">Drag blocks from the categories into the <b>to start</b> block on the workspace.</span><span lang="th">ลากบล็อกจากหมวดต่าง ๆ มาต่อไว้ในบล็อก <b>to start</b> บนพื้นที่ทำงาน</span></li>
+  <li><span lang="en">Press <b>Download</b>. The program goes onto the board.</span><span lang="th">กด <b>ดาวน์โหลด</b> แล้ว GoGo Code จะส่งโปรแกรมลงบอร์ดให้</span></li>
+  <li><span lang="en">Press the green Run button, or run it from the board itself.</span><span lang="th">กดปุ่มรันสีเขียว หรือจะสั่งรันจากตัวบอร์ดเองก็ได้</span></li>
+</ol>
+<div class="note"><p lang="en">Only blocks inside <b>to start</b> run when we press Run. Loose blocks on the workspace are ignored.</p><p lang="th">เมื่อกดรัน บอร์ดจะทำงานตามบล็อกที่อยู่ในบล็อก <b>to start</b> เท่านั้น ส่วนบล็อกที่วางลอยไว้ข้างนอกจะไม่ได้ทำงาน</p></div>
+
+<h2><span lang="en">The parts of the screen</span><span lang="th">ส่วนต่าง ๆ ของหน้าจอ</span></h2>
+<div class="cards">
+  <a class="card" href="editor/top-bar.html"><div class="txt"><b><span lang="en">Top bar and menus</span><span lang="th">แถบด้านบนและเมนู</span></b><span lang="en">Name, share, save and open projects, update the firmware.</span><span lang="th">ตั้งชื่อ แชร์ บันทึก และเปิดโปรเจกต์ รวมถึงอัปเดตเฟิร์มแวร์</span></div></a>
+  <a class="card" href="editor/cards.html"><div class="txt"><b><span lang="en">Cards</span><span lang="th">การ์ด</span></b><span lang="en">Live sensor readings, and buttons for motors, servos and the screen.</span><span lang="th">ดูค่าเซ็นเซอร์แบบสด ๆ และมีปุ่มสั่งมอเตอร์ เซอร์โว และหน้าจอ</span></div></a>
+  <a class="card" href="editor/blocks-area.html"><div class="txt"><b><span lang="en">Blocks and workspace</span><span lang="th">บล็อกและพื้นที่ทำงาน</span></b><span lang="en">Find blocks, build the program, tidy up, and see it as Logo code.</span><span lang="th">หาบล็อก ต่อโปรแกรม จัดบล็อกให้เป็นระเบียบ และดูโปรแกรมในรูปโค้ด Logo</span></div></a>
+  <a class="card" href="editor/connect-run.html"><div class="txt"><b><span lang="en">Connecting and running</span><span lang="th">การเชื่อมต่อและการรันโปรแกรม</span></b><span lang="en">The bottom bar: connection, Beep, Run, Stop and Download.</span><span lang="th">แถบด้านล่างที่มีการเชื่อมต่อ ปุ่มบี๊บ รัน หยุด และดาวน์โหลด</span></div></a>
+</div>
+<h2 id="workspace"><span lang="en">Blocks on this site</span><span lang="th">รูปบล็อกในเว็บนี้</span></h2>
+<p lang="en">The block pictures on this site come straight from GoGo Code, so they look the same as in the editor. For what each block does, start from the <a href="index.html#categories">block categories</a>.</p>
+<p lang="th">รูปบล็อกทุกรูปในเว็บนี้ถ่ายมาจาก GoGo Code โดยตรง จึงหน้าตาเหมือนกับที่เห็นในโปรแกรม ถ้าอยากรู้ว่าบล็อกแต่ละตัวทำอะไร เริ่มดูได้จาก<a href="index.html#categories">หมวดบล็อก</a></p>
+
+<h2 id="coach">Ask GoGo Coach</h2>
+<p lang="en">The <b>Ask GoGo Coach</b> button at the top right of the workspace shares our project with the GoGo Coach helper in ChatGPT, so we can ask it about our own program.</p>
+<p lang="th">ปุ่ม <b>Ask GoGo Coach</b> ที่มุมขวาบนของพื้นที่ทำงาน ใช้ส่งโปรเจกต์ของเราไปให้ผู้ช่วย GoGo Coach ใน ChatGPT ดู เราจึงถามเรื่องโปรแกรมของเราเองได้ตรงจุด</p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

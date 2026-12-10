@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Built-in Display · GoGo Board 7</title>
+<meta name="claude:search" content="The Built-in Display blocks of the GoGo Board 7 in GoGo Code: show text, show number and show image on the board's colour screen, with a picture of where the screen is and a card for every block. English and Thai.">
+<meta name="description" content="The Built-in Display blocks of the GoGo Board 7 in GoGo Code: show text, show number and show image on the board's colour screen, with a picture of where the screen is and a card for every block. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#5cb1d6"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6" aria-current="page"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a><ul><li><a href="display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li><li><a href="display/show-text.html"><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></a></li><li><a href="display/show-image.html"><span lang="en">show image</span><span lang="th">แสดงรูปภาพ</span></a></li></ul></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></span></nav><p><span class="chip"><i class="fa fa-desktop" aria-hidden="true"></i> <span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></span></p>
+<h1><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></h1>
+<p class="lead" lang="en">The board has a small colour screen. These blocks put a word, a number or a picture on it, so our program can tell us what it sees and what it is doing.</p>
+<p class="lead" lang="th">บอร์ดมีหน้าจอสีขนาดเล็กติดมาด้วย บล็อกหมวดนี้ใช้แสดงคำ ตัวเลข หรือรูปภาพบนหน้าจอ เพื่อให้โปรแกรมบอกเราได้ว่าตอนนี้อ่านค่าอะไรได้และกำลังทำอะไรอยู่</p>
+
+<h2 id="board"><span lang="en">Where the screen is</span><span lang="th">หน้าจออยู่ตรงไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with its screen and joystick numbered">
+    <a class="mk" href="#blocks" style="left:54.6%;top:50%" aria-label="1">1</a>
+    <span class="mk" style="left:85%;top:50%" aria-label="2">2</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Colour screen</span><span lang="th">หน้าจอสี</span></b>
+      <span lang="en">1.8 inches. What a program shows appears on its Home screen.</span><span lang="th">ขนาด 1.8 นิ้ว สิ่งที่โปรแกรมสั่งแสดงจะขึ้นที่หน้า Home</span></div></li>
+    <li><div><b><span lang="en">Joystick</span><span lang="th">จอยสติก</span></b>
+      <span lang="en">Moves between the board's screens. Go back to Home to see what the program shows.</span><span lang="th">ใช้เลื่อนไปมาระหว่างหน้าต่าง ๆ ของบอร์ด ถ้าอยากเห็นสิ่งที่โปรแกรมแสดง ให้กลับมาที่หน้า Home</span></div></li>
+  </ol>
+</div>
+
+<h2 id="blocks"><span lang="en">Show on the screen</span><span lang="th">แสดงบนหน้าจอ</span></h2>
+<div class="cards">
+  <a class="card" href="display/show-text.html"><div class="pic"><img lang="en" src="img/blocks/b-display_text-en.png" width="192" height="64" alt="show text: text" loading="lazy"><img lang="th" src="img/blocks/b-display_text-th.png" width="227" height="64" alt="แสดงตัวหนังสือ: text" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></b><span lang="en">Shows a word or short message that we type into the block. English letters and numbers only.</span><span lang="th">แสดงคำหรือข้อความสั้น ๆ ที่เราพิมพ์ลงในบล็อก ใช้ได้เฉพาะตัวอักษรภาษาอังกฤษและตัวเลข</span></div></a>
+  <a class="card" href="display/show-number.html"><div class="pic"><img lang="en" src="img/blocks/b-display_number-en.png" width="195" height="64" alt="show number 10" loading="lazy"><img lang="th" src="img/blocks/b-display_number-th.png" width="179" height="64" alt="แสดงตัวเลข 10" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></b><span lang="en">Shows a number, a sensor reading or a variable, with one decimal place.</span><span lang="th">แสดงตัวเลข ค่าจากเซ็นเซอร์ หรือค่าของตัวแปร โดยมีทศนิยมหนึ่งตำแหน่ง</span></div></a>
+  <a class="card" href="display/show-image.html"><div class="pic"><img lang="en" src="img/blocks/ex-display-image-block-en.png" width="327" height="64" alt="show image Select the image" loading="lazy"><img lang="th" src="img/blocks/ex-display-image-block-th.png" width="325" height="64" alt="แสดงรูปภาพ Select the image" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">show image</span><span lang="th">แสดงรูปภาพ</span></b><span lang="en">Shows a picture from the project's images. Needs Wi-Fi and firmware 3.2.4 or newer.</span><span lang="th">แสดงรูปภาพที่เก็บไว้ในโปรเจกต์ บอร์ดต้องต่อ Wi-Fi และใช้เฟิร์มแวร์ 3.2.4 ขึ้นไป</span></div></a>
+</div>
+
+<h2 id="test"><span lang="en">Try the screen without a program</span><span lang="th">ลองใช้หน้าจอโดยไม่ต้องเขียนโปรแกรม</span></h2>
+<p lang="en">In GoGo Code, the <b>Built-in Display</b> card in the left panel has a box, "Text or Number to show", and a <b>Show</b> button: type something and press Show to put it on the board's screen. The card's <b>Project images</b> button opens the project's pictures.</p>
+<p lang="th">ในโปรแกรม GoGo Code การ์ด<b>หน้าจอ</b>ที่แผงด้านซ้ายมีช่อง "ข้อความหรือตัวเลข" กับปุ่ม<b>แสดง</b> เราพิมพ์คำหรือตัวเลขลงไปแล้วกดแสดง ข้อความนั้นก็จะขึ้นบนหน้าจอของบอร์ดทันที ส่วนปุ่ม<b>รูปภาพในโปรเจค</b>บนการ์ดเดียวกันใช้เปิดดูรูปภาพของโปรเจกต์</p>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en"><b>Never type Thai</b> into "show text". When the program reaches that block, it stops with three error beeps.</span><span lang="th"><b>อย่าพิมพ์ภาษาไทย</b>ลงในบล็อก "แสดงตัวหนังสือ" เพราะเมื่อโปรแกรมทำงานมาถึงบล็อกนั้น บอร์ดจะส่งเสียงเตือนสามครั้งแล้วหยุดโปรแกรมทันที</span></li>
+  <li><span lang="en">Numbers always show one decimal place: 5 shows as 5.0.</span><span lang="th">ตัวเลขจะแสดงเป็นทศนิยมหนึ่งตำแหน่งเสมอ เช่น 5 จะขึ้นเป็น 5.0</span></li>
+  <li><span lang="en">One thing at a time: each block shows one word, number or picture. To show a label and a value, show them one after the other, with a wait between.</span><span lang="th">บล็อกหนึ่งแสดงได้ทีละอย่าง จะเป็นคำ ตัวเลข หรือรูปภาพก็ได้ ถ้าอยากแสดงชื่อค่าคู่กับตัวเลข ให้แสดงทีละอย่างต่อกัน โดยคั่นด้วยบล็อกรอ</span></li>
+  <li><span lang="en">"show number" is the quickest way to find a bug: show a sensor or a variable to see what the program sees.</span><span lang="th">ถ้าโปรแกรมทำงานไม่ตรงกับที่คิด วิธีหาสาเหตุที่เร็วที่สุดคือใช้ "แสดงตัวเลข" แสดงค่าเซ็นเซอร์หรือตัวแปรออกมาบนหน้าจอ เราจะได้เห็นค่าเดียวกับที่โปรแกรมเห็น</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

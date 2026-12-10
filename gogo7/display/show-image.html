@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>show image · GoGo Board 7</title>
+<meta name="claude:search" content="The show image block of GoGo Code for the GoGo Board 7: what it needs (Wi-Fi and firmware 3.2.4 or newer), adding pictures to a project, an example that changes the picture with the temperature, and common mistakes. English and Thai.">
+<meta name="description" content="The show image block of GoGo Code for the GoGo Board 7: what it needs (Wi-Fi and firmware 3.2.4 or newer), adding pictures to a project, an example that changes the picture with the temperature, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#5cb1d6"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a><ul><li><a href="../display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li><li><a href="../display/show-text.html"><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></a></li><li><a href="../display/show-image.html" aria-current="page"><span lang="en">show image</span><span lang="th">แสดงรูปภาพ</span></a></li></ul></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../display.html"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a><span aria-hidden="true">›</span><span><span lang="en">show image</span><span lang="th">แสดงรูปภาพ</span></span></nav><h1><span lang="en">show image</span><span lang="th">แสดงรูปภาพ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/ex-display-image-block-en.png" width="327" height="64" alt="show image block with Select the image in its list" loading="lazy"><img lang="th" src="../img/blocks/ex-display-image-block-th.png" width="325" height="64" alt="บล็อก แสดงรูปภาพ ที่มี Select the image ในรายการ" loading="lazy"></div>
+<p class="lead" lang="en">Shows a picture on the board's screen: a photo, a drawing, an icon or anything else we add to our project.</p>
+<p class="lead" lang="th">บล็อกนี้แสดงรูปภาพบนหน้าจอของบอร์ด จะเป็นภาพถ่าย ภาพวาด ไอคอน หรือภาพอะไรก็ได้ที่เราเพิ่มไว้ในโปรเจกต์</p>
+
+<h2><span lang="en">What it needs</span><span lang="th">สิ่งที่ต้องมี</span></h2>
+<dl class="vals">
+  <dt><span lang="en">Firmware</span><span lang="th">เฟิร์มแวร์</span></dt>
+  <dd><span lang="en">3.2.4 or newer. Update it from the editor's menu.</span><span lang="th">เวอร์ชัน 3.2.4 ขึ้นไป อัปเดตได้จากเมนูของโปรแกรม GoGo Code</span></dd>
+  <dt>Wi-Fi</dt>
+  <dd><span lang="en">The board must be on Wi-Fi, because it downloads each picture from the internet.</span><span lang="th">บอร์ดต้องต่อ Wi-Fi ไว้ เพราะต้องดาวน์โหลดรูปแต่ละรูปมาจากอินเทอร์เน็ต</span></dd>
+  <dt><span lang="en">Pictures</span><span lang="th">รูปภาพ</span></dt>
+  <dd><span lang="en">The block's list shows the pictures in our project's images, by name.</span><span lang="th">รายการในบล็อกจะแสดงชื่อของรูปทุกรูปที่เราเพิ่มไว้ใน "รูปภาพในโปรเจค"</span></dd>
+</dl>
+
+<h2 id="add"><span lang="en">Adding pictures to the project</span><span lang="th">เพิ่มรูปภาพลงในโปรเจกต์</span></h2>
+<ol>
+  <li><span lang="en">Click the picture icon at the right end of the block, or the <b>Project images</b> button on the Built-in Display card in the left panel.</span><span lang="th">คลิกไอคอนรูปภาพที่ปลายด้านขวาของบล็อก หรือกดปุ่ม<b>รูปภาพในโปรเจค</b>บนการ์ดหน้าจอที่แผงด้านซ้าย</span></li>
+  <li><span lang="en">Drag a picture into the upload area. Crop or rotate it to fit the screen, give it a name and press <b>Upload</b>.</span><span lang="th">ลากรูปภาพมาวางในช่องอัปโหลด ครอปหรือหมุนรูปให้พอดีกับหน้าจอ ตั้งชื่อรูป แล้วกด <b>Upload</b></span></li>
+  <li><span lang="en">To test a picture on the board, point at it and click the green eye button, "Preview on the board".</span><span lang="th">ถ้าอยากลองดูรูปบนบอร์ดก่อน ให้ชี้ที่รูปแล้วคลิกปุ่มรูปตาสีเขียว "Preview on the board"</span></li>
+  <li><span lang="en">In the block, choose the picture by its name.</span><span lang="th">กลับมาที่บล็อก แล้วเลือกรูปจากชื่อที่ตั้งไว้</span></li>
+</ol>
+<p lang="en">A step-by-step guide with screenshots: <a href="https://arnans.github.io/gogodoc/image-display/image-display.html">Image Display</a> (English).</p>
+<p lang="th">คู่มือทีละขั้นตอนพร้อมภาพหน้าจอ (ภาษาอังกฤษ): <a href="https://arnans.github.io/gogodoc/image-display/image-display.html">Image Display</a></p>
+
+<h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-display-image-temp-en.png" width="411" height="465" alt="to start, forever: if temperature (°C) &gt; 30 do show image (a picture); else show image (another picture); wait 2000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-display-image-temp-th.png" width="413" height="465" alt="กำหนด start วนซ้ำตลอด: ถ้า temperature (°C) &gt; 30 ทำ แสดงรูปภาพ (รูปหนึ่ง) นอกเหนือจากนี้ แสดงรูปภาพ (อีกรูปหนึ่ง) รอ 2000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A face for the weather</span><span lang="th">หน้ายิ้มบอกอากาศ</span></h3>
+    <p lang="en">Add two pictures to the project, say a hot face and a happy face, and choose one in each "show image" block. When the temperature is above 30 °C, the board shows the hot face; otherwise it shows the happy one. It checks again every two seconds.</p>
+    <p lang="th">เพิ่มรูปสองรูปลงในโปรเจกต์ก่อน เช่น รูปหน้าร้อนกับรูปหน้ายิ้ม แล้วเลือกรูปให้บล็อก "แสดงรูปภาพ" บล็อกละรูป เมื่ออุณหภูมิสูงกว่า 30 °C บอร์ดจะแสดงรูปหน้าร้อน ถ้าไม่ถึงก็แสดงรูปหน้ายิ้มแทน และบอร์ดจะตรวจอุณหภูมิใหม่ทุก 2 วินาที</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">No picture appears</span><span lang="th">รูปไม่ขึ้นบนหน้าจอ</span></h3>
+<p lang="en">Check the three needs above: firmware 3.2.4 or newer, the board on Wi-Fi, and a picture chosen in the block. With "Select the image" left in the list, the block has no picture to show.</p>
+<p lang="th">ตรวจสามข้อด้านบนก่อน คือเฟิร์มแวร์ 3.2.4 ขึ้นไป บอร์ดต่อ Wi-Fi อยู่ และเลือกรูปในบล็อกแล้ว ถ้าในรายการยังเป็น "Select the image" อยู่ บล็อกก็จะไม่มีรูปให้แสดง</p>
+<h3><span lang="en">The first picture is slow</span><span lang="th">รูปแรกขึ้นช้า</span></h3>
+<p lang="en">The first time, the board downloads the picture. It then keeps up to 20 pictures (512 KB in all), so showing them again is fast. It forgets them when it restarts, so the first show after switching on is slow again.</p>
+<p lang="th">ครั้งแรกบอร์ดต้องดาวน์โหลดรูปก่อน แล้วจึงเก็บรูปไว้ได้สูงสุด 20 รูป (รวมกันไม่เกิน 512 KB) พอแสดงรูปเดิมซ้ำจึงเร็วขึ้น แต่ถ้าบอร์ดรีสตาร์ต รูปที่เก็บไว้ก็จะหายไป รูปแรกที่แสดงหลังเปิดบอร์ดจึงช้าอีกครั้ง</p>
+<h3><span lang="en">Others can see our pictures</span><span lang="th">คนอื่นเห็นรูปของเราได้</span></h3>
+<p lang="en">When we share a project, anyone with the link can see the pictures in it. Use pictures we are happy to share.</p>
+<p lang="th">เมื่อเราแชร์โปรเจกต์ ใครก็ตามที่มีลิงก์ก็เห็นรูปภาพในโปรเจกต์นั้นได้ เราจึงควรใช้เฉพาะรูปที่เรายินดีให้คนอื่นเห็น</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../display/show-text.html"><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></a></li>
+  <li><a href="../display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li>
+  <li><a href="../display.html"><span lang="en">All Built-in Display blocks</span><span lang="th">บล็อกหน้าจอทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

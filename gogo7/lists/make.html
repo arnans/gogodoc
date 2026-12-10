@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>set to list of · GoGo Board 7</title>
+<meta name="claude:search" content="Making a list in GoGo Code for the GoGo Board 7 and reading it back: set to list of, get value at, length of list and get random value, with positions that start at 0 and two example programs drawn as blocks. English and Thai.">
+<meta name="description" content="Making a list in GoGo Code for the GoGo Board 7 and reading it back: set to list of, get value at, length of list and get random value, with positions that start at 0 and two example programs drawn as blocks. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3a4ba5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a><ul><li><a href="../lists/make.html" aria-current="page"><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></a></li><li><a href="../lists/change.html"><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></a></li></ul></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../lists.html"><span lang="en">List</span><span lang="th">ลิสต์</span></a><span aria-hidden="true">›</span><span><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></span></nav><h1><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-variables_set-3-en.png" width="433" height="64" alt="set my variable to list of 0 0 block" loading="lazy"><img lang="th" src="../img/blocks/b-variables_set-3-th.png" width="498" height="64" alt="บล็อก กำหนดค่า my variable เป็น ลิสต์จาก 0 0" loading="lazy"></div>
+<p class="lead" lang="en">Makes a list and keeps it in a variable. Then the other List blocks can read the values back, one by one or at random.</p>
+<p class="lead" lang="th">บล็อกนี้สร้างลิสต์แล้วเก็บไว้ในตัวแปร จากนั้นบล็อกอื่นในหมวดลิสต์ก็อ่านค่ากลับมาใช้ได้ จะอ่านทีละค่าหรือสุ่มอ่านก็ได้</p>
+
+<h2 id="make"><span lang="en">Making the list</span><span lang="th">การสร้างลิสต์</span></h2>
+<p lang="en">"list of" is the round block inside the set block. Click <b>+</b> to add a value at the end and <b>−</b> to remove the last one. Type a number into each slot, or drop in a block such as a sensor.</p>
+<p lang="th">"ลิสต์จาก" คือบล็อกทรงมนที่อยู่ในบล็อกกำหนดค่า คลิก <b>+</b> เพื่อเพิ่มค่าต่อท้าย หรือคลิก <b>−</b> เพื่อลบค่าสุดท้ายออก แต่ละช่องจะพิมพ์ตัวเลขลงไป หรือใส่บล็อกอื่น เช่น เซ็นเซอร์ ก็ได้</p>
+<div class="pic"><img lang="en" src="../img/blocks/b-variables_set-4-en.png" width="517" height="64" alt="set my variable to list of a b c block" loading="lazy"><img lang="th" src="../img/blocks/b-variables_set-4-th.png" width="582" height="64" alt="บล็อก กำหนดค่า my variable เป็น ลิสต์จาก a b c" loading="lazy"></div>
+<p lang="en">The second block in the category makes a list of words. Use English letters: Thai text stops the program.</p>
+<p lang="th">บล็อกตัวที่สองในหมวดนี้สร้างลิสต์ของคำ คำในลิสต์ต้องเป็นตัวอักษรภาษาอังกฤษ เพราะข้อความภาษาไทยจะทำให้โปรแกรมหยุด</p>
+
+<h2 id="get"><span lang="en">Reading a value: get value at</span><span lang="th">อ่านค่า: ดึงค่าที่</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-list_get_at-en.png" width="280" height="56" alt="my variable get value at 0 block" loading="lazy"><img lang="th" src="../img/blocks/b-list_get_at-th.png" width="245" height="56" alt="บล็อก my variable ดึงค่าที่ 0" loading="lazy"></div>
+<p lang="en">Gives the value at a position. Positions start at 0, so in a list of 200, 200, 600, 1000, position 0 holds the first 200 and position 3 holds 1000.</p>
+<p lang="th">บล็อกนี้ให้ค่าที่อยู่ในตำแหน่งที่กำหนด ตำแหน่งเริ่มนับจาก 0 เช่น ในลิสต์ 200, 200, 600, 1000 ตำแหน่ง 0 คือ 200 ตัวแรก ส่วนตำแหน่ง 3 คือ 1000</p>
+<p lang="en"><b>length of list</b> gives how many values there are: 4 for that list. So the last position is always one less than the length.</p>
+<p lang="th">บล็อก<b>ความยาวของลิสต์</b>บอกว่าในลิสต์มีกี่ค่า ลิสต์ข้างต้นมี 4 ค่า และเพราะตำแหน่งเริ่มนับจาก 0 ตำแหน่งสุดท้ายจึงน้อยกว่าความยาวอยู่หนึ่งเสมอ</p>
+<div class="pic"><img lang="en" src="../img/blocks/b-list_length-en.png" width="243" height="56" alt="length of list my variable block" loading="lazy"><img lang="th" src="../img/blocks/b-list_length-th.png" width="275" height="56" alt="บล็อก ความยาวของลิสต์ my variable" loading="lazy"></div>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-lists-rhythm-en.png" width="560" height="441" alt="to start: set pauses to list of 200 200 600 1000; set i to 0; repeat (length of list pauses) times: beep, wait (pauses get value at i) ms, increase i by 1" loading="lazy"><img lang="th" src="../img/blocks/ex-lists-rhythm-th.png" width="625" height="441" alt="กำหนด start: กำหนดค่า pauses เป็น ลิสต์จาก 200 200 600 1000 กำหนดค่า i เป็น 0 ทำซ้ำ (ความยาวของลิสต์ pauses) ครั้ง: ส่งเสียงบี๊บ รอ (pauses ดึงค่าที่ i) มิลลิวินาที เพิ่มค่า i ทีละ 1" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Beep a rhythm</span><span lang="th">บี๊บเป็นจังหวะ</span></h3>
+    <p lang="en">The list <b>pauses</b> holds how long to wait after each beep. The variable <b>i</b> walks through the positions 0, 1, 2, 3, and the loop runs once for each value in the list.</p>
+    <p lang="th">ลิสต์ <b>pauses</b> เก็บระยะเวลาที่จะรอหลังเสียงบี๊บแต่ละครั้ง ส่วนตัวแปร <b>i</b> ไล่ไปตามตำแหน่ง 0, 1, 2, 3 และลูปก็ทำงานค่าละหนึ่งรอบ จนครบทุกค่าในลิสต์</p>
+    <p lang="en">Click + on the list to add another pause: the loop plays it too, because it repeats "length of list" times.</p>
+    <p lang="th">ลองคลิก + ที่ลิสต์เพื่อเพิ่มช่วงรออีกค่าดู ลูปก็จะเล่นค่าใหม่นั้นด้วย เพราะลูปทำซ้ำตามจำนวน "ความยาวของลิสต์"</p>
+  </div>
+</div>
+<div class="ex" id="random">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-lists-answer-en.png" width="566" height="369" alt="to start: set answers to list of Yes No Maybe; forever: if switch 1 just pressed do one time: show number (get random value from answers)" loading="lazy"><img lang="th" src="../img/blocks/ex-lists-answer-th.png" width="631" height="369" alt="กำหนด start: กำหนดค่า answers เป็น ลิสต์จาก Yes No Maybe วนซ้ำตลอด: ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ แสดงตัวเลข (ดึงค่าสุ่มจาก answers) ครั้งเดียว" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Ask the board</span><span lang="th">ถามบอร์ดดู</span></h3>
+    <p lang="en">Think of a yes-or-no question and press the button on sensor port 1. The display shows Yes, No or Maybe, picked at random from the list. The text goes in "show number", because "show text" has no slot for a block.</p>
+    <p lang="th">ลองนึกคำถามที่ตอบได้ว่าใช่หรือไม่ใช่ไว้ในใจ แล้วกดปุ่มที่พอร์ตเซ็นเซอร์ 1 หน้าจอจะแสดง Yes, No หรือ Maybe ที่สุ่มมาจากลิสต์ ข้อความนี้ต้องใส่ไว้ในบล็อก "แสดงตัวเลข" เพราะบล็อก "แสดงตัวหนังสือ" ไม่มีช่องให้ใส่บล็อกอื่น</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set pauses 0
+set i 0
+  set pauses ((list_create (200) (200) (600) (1000))) 
+  set i (0) 
+  repeat (list_len pauses)
+  [
+    beep
+    wait (list_get pauses i)
+    set i i + 1
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The first value is skipped</span><span lang="th">โปรแกรมข้ามค่าแรกไป</span></h3>
+<p lang="en">Counting started at 1. The first value is at position 0, so start the position variable at 0.</p>
+<p lang="th">สาเหตุคือเราเริ่มนับตำแหน่งจาก 1 แต่ค่าแรกอยู่ที่ตำแหน่ง 0 เราจึงต้องให้ตัวแปรที่ใช้บอกตำแหน่งเริ่มที่ 0</p>
+<h3><span lang="en">The list is made inside the loop</span><span lang="th">สร้างลิสต์ไว้ในลูป</span></h3>
+<p lang="en">A "set … to list of" inside "forever" makes a fresh list on every round, so values added earlier are gone. Make the list once, before the loop.</p>
+<p lang="th">ถ้าวางบล็อก "กำหนดค่า … เป็น ลิสต์จาก" ไว้ในลูปวนซ้ำตลอด โปรแกรมจะสร้างลิสต์ใหม่ทุกรอบ ค่าที่เพิ่มไว้ก่อนหน้าจึงหายไป ให้สร้างลิสต์เพียงครั้งเดียวก่อนเข้าลูป</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../lists/change.html"><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></a></li>
+  <li><a href="../lists.html"><span lang="en">All List blocks</span><span lang="th">บล็อกลิสต์ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

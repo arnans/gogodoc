@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoGo Board 7 docs</title>
+<meta name="claude:search" content="Picture-first reference for the GoGo Board 7 and its GoGo Code blocks, in English and Thai. A home page with the board on a yellow hero and the block categories in their editor colours, in the style of a MakeCode docs site. Also called the GoGo Board 7 docs or GoGo Code block reference.">
+<meta name="description" content="Picture-first reference for the GoGo Board 7 and its GoGo Code blocks, in English and Thai. A home page with the board on a yellow hero and the block categories in their editor colours, in the style of a MakeCode docs site. Also called the GoGo Board 7 docs or GoGo Code block reference.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<section class="hero">
+  <div class="copy">
+    <h1>GoGo Board 7</h1>
+    <p lang="en">Get to know the board, find your way around GoGo Code, and look up every block with pictures: what it does, a program to try, and the mistakes to watch for.</p>
+    <p lang="th">มารู้จักบอร์ด ทำความคุ้นเคยกับ GoGo Code แล้วเปิดดูบล็อกทุกตัวพร้อมภาพประกอบกัน แต่ละบล็อกมีคำอธิบายว่าทำอะไรได้ มีโปรแกรมตัวอย่างให้ลอง และบอกจุดที่มักพลาดไว้ด้วย</p>
+    <a class="btn main" href="hardware.html"><i class="fa fa-microchip" aria-hidden="true"></i> <span lang="en">Meet the board</span><span lang="th">รู้จักบอร์ด</span></a>
+    <a class="btn plain" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span></a>
+  </div>
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7: a hexagonal purple board with a colour display, a joystick, four sensor ports, four output ports and four servo ports">
+  </figure>
+</section>
+
+<section class="band" id="start">
+  <div class="inner">
+    <h2 lang="en">Start here</h2>
+    <h2 lang="th">เริ่มต้นที่นี่</h2>
+    <div class="cards">
+      <a class="card" href="hardware.html" style="--cat:#7f0959"><div class="txt"><b><i class="fa fa-microchip" aria-hidden="true"></i> <span lang="en">The board</span><span lang="th">บอร์ด</span></b><span lang="en">Ports and wiring, the switch and USB, the screen, joystick and lights, and the board revisions.</span><span lang="th">พอร์ตและการต่อสาย สวิทช์และ USB หน้าจอ จอยสติก และไฟ รวมถึงรุ่นต่าง ๆ ของบอร์ด</span></div></a>
+      <a class="card" href="editor.html" style="--cat:#418bd2"><div class="txt"><b><i class="fa fa-window-maximize" aria-hidden="true"></i> GoGo Code</b><span lang="en">A tour of the editor: the menus, the blocks and workspace, connecting and running, and the Cards.</span><span lang="th">พาชมโปรแกรม GoGo Code ทั้งเมนู บล็อกและพื้นที่ทำงาน การเชื่อมต่อและการรันโปรแกรม และการ์ดต่าง ๆ</span></div></a>
+      <a class="card" href="editor/cards.html" style="--cat:#db3f8d"><div class="txt"><b><i class="fa fa-th-large" aria-hidden="true"></i> <span lang="en">Cards</span><span lang="th">การ์ด</span></b><span lang="en">Read sensors and drive motors from the computer, before writing any program.</span><span lang="th">อ่านค่าเซ็นเซอร์และสั่งมอเตอร์จากคอมพิวเตอร์ได้เลย โดยยังไม่ต้องเขียนโปรแกรม</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="categories">
+  <div class="inner">
+    <h2 lang="en">Blocks by category</h2>
+    <h2 lang="th">บล็อกแยกตามหมวด</h2>
+    <p class="lead" lang="en">The same categories and colours as in GoGo Code.</p>
+    <p class="lead" lang="th">แบ่งหมวดและใช้สีเหมือนกับใน GoGo Code</p>
+    <ul class="cats"><li><a class="cat" style="--c:#418bd2" href="logic.html"><i class="fa fa-random" aria-hidden="true"></i><span><b><span lang="en">Logic</span><span lang="th">ตรรกะ</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#3aa56f" href="loops.html"><i class="fa fa-repeat" aria-hidden="true"></i><span><b><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#3aa5a5" href="math.html"><i class="fa fa-calculator" aria-hidden="true"></i><span><b><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#3a93a5" href="text.html"><i class="fa fa-font" aria-hidden="true"></i><span><b>Text</b><span class="st"><span lang="en">3 block pages</span><span lang="th">3 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#db3f8d" href="sensing.html"><i class="fa fa-thermometer-three-quarters" aria-hidden="true"></i><span><b><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#f3a73c" href="output.html"><i class="fa fa-cogs" aria-hidden="true"></i><span><b><span lang="en">Output</span><span lang="th">เอาต์พุต</span></b><span class="st"><span lang="en">5 block pages</span><span lang="th">5 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#c38328" href="servo.html"><i class="fa fa-sliders" aria-hidden="true"></i><span><b><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></b><span class="st"><span lang="en">3 block pages</span><span lang="th">3 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#607d8d" href="sound.html"><i class="fa fa-music" aria-hidden="true"></i><span><b><span lang="en">Sound</span><span lang="th">เสียง</span></b><span class="st"><span lang="en">2 block pages</span><span lang="th">2 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#a55d3a" href="time.html"><i class="fa fa-clock-o" aria-hidden="true"></i><span><b><span lang="en">Time</span><span lang="th">เวลา</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#f4511e" href="ir.html"><i class="fa fa-feed" aria-hidden="true"></i><span><b><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></b><span class="st"><span lang="en">1 block page</span><span lang="th">1 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#5cb1d6" href="display.html"><i class="fa fa-desktop" aria-hidden="true"></i><span><b><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></b><span class="st"><span lang="en">3 block pages</span><span lang="th">3 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#813aa5" href="communication.html"><i class="fa fa-comments" aria-hidden="true"></i><span><b>Communication</b><span class="st"><span lang="en">3 block pages</span><span lang="th">3 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#813aa5" href="keyboard.html"><i class="fa fa-keyboard-o" aria-hidden="true"></i><span><b>Keyboard</b><span class="st"><span lang="en">2 block pages</span><span lang="th">2 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#813aa5" href="datalog.html"><i class="fa fa-line-chart" aria-hidden="true"></i><span><b>Data Logging</b><span class="st"><span lang="en">2 block pages</span><span lang="th">2 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#a53a6f" href="variables.html"><i class="fa fa-tag" aria-hidden="true"></i><span><b><span lang="en">Variables</span><span lang="th">ตัวแปร</span></b><span class="st"><span lang="en">2 block pages</span><span lang="th">2 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#3a4ba5" href="lists.html"><i class="fa fa-list-ol" aria-hidden="true"></i><span><b><span lang="en">List</span><span lang="th">ลิสต์</span></b><span class="st"><span lang="en">2 block pages</span><span lang="th">2 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#933aa5" href="procedures.html"><i class="fa fa-cube" aria-hidden="true"></i><span><b><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></b><span class="st"><span lang="en">4 block pages</span><span lang="th">4 หน้า</span></span></span></a></li><li><a class="cat" style="--c:#813aa5" href="advanced.html"><i class="fa fa-flask" aria-hidden="true"></i><span><b>Advanced</b><span class="st"><span lang="en">6 block pages</span><span lang="th">6 หน้า</span></span></span></a></li></ul>
+  </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+  <div class="inner">
+    <h2 lang="en">The board at a glance</h2>
+    <h2 lang="th">บอร์ดนี้มีอะไรบ้าง</h2>
+    <ul class="facts">
+      <li><b><span lang="en">4 sensor ports</span><span lang="th">พอร์ตเซ็นเซอร์ 4 พอร์ต</span></b>
+        <span lang="en">Inputs 1 to 4, for sensors, buttons and switches.</span><span lang="th">ช่อง Inputs 1 ถึง 4 ใช้ต่อเซ็นเซอร์ ปุ่มกด และสวิทช์</span></li>
+      <li><b><span lang="en">4 output ports</span><span lang="th">พอร์ตเอาต์พุต 4 พอร์ต</span></b>
+        <span lang="en">For motors and lights, up to about 1 A each.</span><span lang="th">ใช้ต่อมอเตอร์และไฟ จ่ายกระแสได้พอร์ตละไม่เกินประมาณ 1 A</span></li>
+      <li><b><span lang="en">4 servo and relay ports</span><span lang="th">พอร์ตเซอร์โวและรีเลย์ 4 พอร์ต</span></b>
+        <span lang="en">The yellow connectors on the left.</span><span lang="th">คือขั้วต่อสีเหลืองทางด้านซ้ายของบอร์ด</span></li>
+      <li><b><span lang="en">Colour display and joystick</span><span lang="th">หน้าจอสีและจอยสติก</span></b>
+        <span lang="en">A 1.8-inch screen and a 5-way joystick to move around it.</span><span lang="th">หน้าจอขนาด 1.8 นิ้ว กับจอยสติก 5 ทิศทางไว้เลื่อนเลือกเมนูบนหน้าจอ</span></li>
+      <li><b><span lang="en">Built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></b>
+        <span lang="en">Light and proximity, motion, temperature and humidity, a microphone and an infrared receiver.</span><span lang="th">วัดแสงและระยะใกล้ การเคลื่อนไหว อุณหภูมิและความชื้นได้ มีไมโครโฟนและตัวรับอินฟราเรดด้วย</span></li>
+      <li><b>USB-C</b>
+        <span lang="en">Power, and the connection to GoGo Code.</span><span lang="th">ใช้จ่ายไฟให้บอร์ด และเชื่อมต่อกับ GoGo Code</span></li>
+    </ul>
+    <p><a href="hardware.html"><span lang="en">See every part of the board</span><span lang="th">ดูทุกส่วนของบอร์ด</span> →</a></p>
+  </div>
+</section>
+
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

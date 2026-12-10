@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cloud record · GoGo Board 7</title>
+<meta name="claude:search" content="The public cloud record and cloud record blocks of GoGo Code for the GoGo Board 7: record a sensor reading to the cloud, open it as a live chart in the editor's Data Lab, download it as CSV, and fix common mistakes. English and Thai.">
+<meta name="description" content="The public cloud record and cloud record blocks of GoGo Code for the GoGo Board 7: record a sensor reading to the cloud, open it as a live chart in the editor's Data Lab, download it as CSV, and fix common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#813aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a><ul><li><a href="../datalog/cloud-record.html" aria-current="page">cloud record</a></li><li><a href="../datalog/offline-record.html">offline record</a></li></ul></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../datalog.html">Data Logging</a><span aria-hidden="true">›</span><span>cloud record</span></nav><h1>cloud record</h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-datalog_public_cloud_record-en.png" width="373" height="64" alt="public cloud record 10 as ( ) into channel ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-datalog_public_cloud_record-th.png" width="373" height="64" alt="บล็อก public cloud record 10 as ( ) into channel ( )" loading="lazy"></div>
+<p class="lead" lang="en">Sends a reading to the GoGo cloud, where Data Lab in GoGo Code draws it as a chart. "public cloud record" puts it in a channel that anyone can open by name. "cloud record" keeps it in our own account.</p>
+<p class="lead" lang="th">ส่งค่าที่อ่านได้ขึ้นไปเก็บบนคลาวด์ของ GoGo แล้ว Data Lab ใน GoGo Code ก็จะวาดค่าเหล่านั้นเป็นกราฟให้ บล็อก "public cloud record" เก็บข้อมูลไว้ในช่องสาธารณะที่ใครรู้ชื่อก็เปิดดูได้ ส่วนบล็อก "cloud record" เก็บไว้ในบัญชีของเราเอง</p>
+
+<h2><span lang="en">The inputs</span><span lang="th">สิ่งที่ใส่ในบล็อก</span></h2>
+<dl class="vals">
+  <dt><span lang="en">The value</span><span lang="th">ค่าที่จะบันทึก</span></dt>
+  <dd><span lang="en">A number or a true-or-false answer, usually a sensor block such as "temperature (°C)".</span><span lang="th">ตัวเลข หรือค่าจริงเท็จ ส่วนใหญ่เรามักใส่บล็อกเซ็นเซอร์ลงไป เช่น "temperature (°C)"</span></dd>
+  <dt>as</dt>
+  <dd><span lang="en">The field name: one line on the chart. English letters, digits and <code>_</code>, not starting with a digit. If it is empty, nothing is recorded.</span><span lang="th">ชื่อฟิลด์ ซึ่งแต่ละชื่อจะเป็นเส้นหนึ่งเส้นบนกราฟ ชื่อต้องใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> เท่านั้น และห้ามขึ้นต้นด้วยตัวเลข ถ้าเว้นว่างไว้ บล็อกจะไม่บันทึกอะไรเลย</span></dd>
+  <dt>into channel</dt>
+  <dd><span lang="en">Only in "public cloud record": the channel's name, with the same rules. Everyone who types this name in Data Lab sees the data, so choose one that other groups won't.</span><span lang="th">ช่องนี้มีเฉพาะในบล็อก "public cloud record" ใช้ใส่ชื่อช่อง โดยตั้งชื่อตามกติกาเดียวกับชื่อฟิลด์ ใครที่พิมพ์ชื่อนี้ใน Data Lab ก็จะเห็นข้อมูลของเรา เราจึงควรตั้งชื่อที่กลุ่มอื่นไม่น่าจะใช้ซ้ำ</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-datalog-public-en.png" width="637" height="281" alt="to start, forever: public cloud record temperature as temp into channel gogo_lab7, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-datalog-public-th.png" width="639" height="281" alt="กำหนด start วนซ้ำตลอด: public cloud record temperature as temp into channel gogo_lab7 รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Record the temperature</span><span lang="th">บันทึกอุณหภูมิ</span></h3>
+    <p lang="en">Once a second, the board records its temperature as <code>temp</code> in the channel <code>gogo_lab7</code>. Change the channel to a name of our own, download, and then open the chart as shown below.</p>
+    <p lang="th">บอร์ดจะบันทึกอุณหภูมิในชื่อ <code>temp</code> ลงช่อง <code>gogo_lab7</code> วินาทีละครั้ง ให้เปลี่ยนชื่อช่องเป็นชื่อของกลุ่มเราเอง แล้วดาวน์โหลดโปรแกรม จากนั้นเปิดดูกราฟตามขั้นตอนด้านล่าง</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-datalog-two-fields-en.png" width="637" height="329" alt="to start, forever: public cloud record temperature as temp into channel gogo_lab7, public cloud record humidity as humidity into channel gogo_lab7, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-datalog-two-fields-th.png" width="639" height="329" alt="กำหนด start วนซ้ำตลอด: public cloud record temperature as temp into channel gogo_lab7 แล้ว public cloud record humidity as humidity into channel gogo_lab7 รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Two lines on one chart</span><span lang="th">สองเส้นบนกราฟเดียว</span></h3>
+    <p lang="en">Two record blocks with two names in the same channel give two fields. Breathe gently on the board and watch both lines move.</p>
+    <p lang="th">ถ้าใช้บล็อกบันทึกสองตัวที่ตั้งชื่อต่างกันในช่องเดียวกัน ก็จะได้ฟิลด์สองฟิลด์ ลองเป่าลมหายใจเบา ๆ ใส่บอร์ด แล้วดูเส้นทั้งสองขยับตาม</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  forever
+  [
+    publiccloudrecord ((readboardsensor 2)) &quot;temp&quot; &quot;gogo_lab7&quot;
+    publiccloudrecord ((readboardsensor 3)) &quot;humidity&quot; &quot;gogo_lab7&quot;
+    wait 1000
+   ]
+end</code></pre></details>
+
+<h2 id="view"><span lang="en">Seeing the data in GoGo Code</span><span lang="th">ดูข้อมูลใน GoGo Code</span></h2>
+<ol>
+  <li><span lang="en">At the top of GoGo Code, click the <b>Labs</b> menu (the flask icon), then <b>Data Logging</b>. Data Lab opens in a new tab.</span><span lang="th">คลิกเมนู <b>Labs</b> (ไอคอนขวดทดลอง) ที่ด้านบนของ GoGo Code แล้วเลือก <b>การบันทึกข้อมูล</b> หน้า Data Lab จะเปิดขึ้นมาในแท็บใหม่</span></li>
+  <li><span lang="en">Choose <b>View</b>.</span><span lang="th">เลือก <b>ดูข้อมูล</b></span></li>
+  <li><span lang="en">With <b>Public Log</b> on, type the channel name and click <b>Open</b>.</span><span lang="th">ตรวจว่าปุ่มสลับตั้งไว้ที่ <b>สาธารณะ</b> แล้วพิมพ์ชื่อช่องลงไป จากนั้นคลิก <b>เปิด</b></span></li>
+</ol>
+<p lang="en">The chart shows new points as they arrive, and fills in what the board recorded earlier. It opens on the last 5 minutes: choose a longer range to see more. Each name is a field in the <b>Fields</b> list, where we can show or hide its line. If the board stopped sending for a while, the line has a gap there instead of joining across it.</p>
+<p lang="th">กราฟจะแสดงจุดใหม่ทันทีที่ข้อมูลมาถึง และเติมข้อมูลที่บอร์ดบันทึกไว้ก่อนหน้าให้ด้วย ตอนเปิดครั้งแรกกราฟจะแสดงช่วง 5 นาทีล่าสุด ถ้าอยากดูย้อนหลังมากกว่านั้นก็เลือกช่วงเวลาให้ยาวขึ้น ชื่อแต่ละชื่อจะเป็นหนึ่งฟิลด์ในรายการ <b>ฟิลด์</b> และเรากดแสดงหรือซ่อนเส้นของแต่ละฟิลด์จากรายการนี้ได้ ถ้าบอร์ดหยุดส่งข้อมูลไปช่วงหนึ่ง เส้นกราฟจะเว้นช่องว่างไว้ตรงนั้น ไม่ลากเชื่อมข้ามไป</p>
+<p lang="en">To use the numbers in a spreadsheet, open the chart menu (☰) and choose <b>Download CSV (every point)</b>.</p>
+<p lang="th">ถ้าอยากนำตัวเลขไปใช้ในโปรแกรมตารางคำนวณ ให้เปิดเมนูของกราฟ (☰) แล้วเลือก <b>ดาวน์โหลด CSV (ทุกจุด)</b></p>
+
+<h2 id="private"><span lang="en">Our own account: cloud record</span><span lang="th">เก็บในบัญชีของเรา: cloud record</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-datalog_cloud_record-en.png" width="209" height="64" alt="cloud record 10 as ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-datalog_cloud_record-th.png" width="209" height="64" alt="บล็อก cloud record 10 as ( )" loading="lazy"></div>
+<p lang="en">"cloud record" has no channel: the data goes into the account we are signed in with. <b>Sign in to GoGo Code before downloading.</b> If we aren't signed in, the editor warns that it can't store the data. In Data Lab, switch <b>Public Log</b> to <b>Private Log</b> to see it. The switch works only while we are signed in.</p>
+<p lang="th">บล็อก "cloud record" ไม่มีช่องให้ใส่ชื่อช่อง เพราะข้อมูลจะไปเก็บในบัญชีที่เราเข้าสู่ระบบไว้ <b>เราจึงต้องเข้าสู่ระบบ GoGo Code ก่อนดาวน์โหลดโปรแกรม</b> ถ้ายังไม่ได้เข้าสู่ระบบ GoGo Code จะขึ้นข้อความเตือนว่าเก็บข้อมูลไม่ได้ เวลาดูข้อมูลใน Data Lab ให้เปลี่ยนปุ่มสลับจาก <b>สาธารณะ</b> เป็น <b>ส่วนตัว</b> ปุ่มสลับนี้จะใช้ได้ก็ต่อเมื่อเราเข้าสู่ระบบอยู่</p>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-datalog-private-en.png" width="398" height="281" alt="to start, forever: cloud record temperature as temp, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-datalog-private-th.png" width="400" height="281" alt="กำหนด start วนซ้ำตลอด: cloud record temperature as temp รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Record into our account</span><span lang="th">บันทึกเข้าบัญชีของเรา</span></h3>
+    <p lang="en">The same temperature, once a second, seen only by us. Use it for our own projects; use a public channel when the class works together.</p>
+    <p lang="th">บันทึกอุณหภูมิทุกหนึ่งวินาทีเหมือนตัวอย่างแรก แต่มีเราคนเดียวที่เห็น เหมาะกับโปรเจกต์ส่วนตัว ส่วนงานที่ทั้งห้องทำร่วมกัน ใช้ช่องสาธารณะจะสะดวกกว่า</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The chart stays empty</span><span lang="th">กราฟว่างเปล่า</span></h3>
+<p lang="en">Check that the board is on Wi-Fi, that the name after "as" isn't empty, and that the channel typed in Data Lab is exactly the one in the block. If the board recorded earlier, choose a range longer than 5 minutes.</p>
+<p lang="th">ให้ตรวจว่าบอร์ดต่อ Wi-Fi อยู่หรือเปล่า ช่องชื่อหลังคำว่า "as" ว่างอยู่หรือไม่ และชื่อช่องที่พิมพ์ใน Data Lab ตรงกับในบล็อกทุกตัวอักษรหรือยัง ถ้าบอร์ดบันทึกไว้ตั้งแต่ก่อนหน้านั้น ให้เลือกช่วงเวลาที่ยาวกว่า 5 นาที</p>
+<h3><span lang="en">Thai letters disappear from the name</span><span lang="th">พิมพ์ชื่อเป็นภาษาไทยแล้วตัวอักษรหายไป</span></h3>
+<p lang="en">The name boxes take English letters, digits and <code>_</code> only, and drop everything else as we type. Use a name such as <code>temp</code> or <code>light_room1</code>.</p>
+<p lang="th">ช่องชื่อรับเฉพาะตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> ตัวอื่นที่พิมพ์ลงไปจะหายไปทันที ให้ตั้งชื่อแบบ <code>temp</code> หรือ <code>light_room1</code> แทน</p>
+<h3><span lang="en">Someone else's data is on our chart</span><span lang="th">มีข้อมูลของคนอื่นปนมาในกราฟ</span></h3>
+<p lang="en">Another group uses the same public channel. Give each group its own channel name.</p>
+<p lang="th">แสดงว่ามีกลุ่มอื่นใช้ช่องสาธารณะชื่อเดียวกับเรา ให้แต่ละกลุ่มตั้งชื่อช่องของตัวเอง</p>
+<h3><span lang="en">Recording with no wait</span><span lang="th">บันทึกโดยไม่ใส่บล็อกรอ</span></h3>
+<p lang="en">Without a "wait" in the loop, the board sends readings as fast as it can, far more than a chart needs. Wait 1000 ms or more between readings.</p>
+<p lang="th">ถ้าในลูปไม่มีบล็อก "รอ" บอร์ดจะส่งข้อมูลถี่ที่สุดเท่าที่ทำได้ ซึ่งมากเกินกว่าที่กราฟต้องใช้ไปมาก เราจึงควรรออย่างน้อย 1000 มิลลิวินาทีก่อนบันทึกครั้งถัดไป</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../datalog/offline-record.html">offline record</a></li>
+  <li><a href="../communication/wifi.html">connect to wifi</a></li>
+  <li><a href="../datalog.html"><span lang="en">All Data Logging blocks</span><span lang="th">บล็อกหมวด Data Logging ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

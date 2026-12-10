@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>add value to end · GoGo Board 7</title>
+<meta name="claude:search" content="Changing a list in GoGo Code for the GoGo Board 7: start from an empty list, add values to the end, set or remove a value at a position, with an example that collects sensor readings, drawn as blocks. English and Thai.">
+<meta name="description" content="Changing a list in GoGo Code for the GoGo Board 7: start from an empty list, add values to the end, set or remove a value at a position, with an example that collects sensor readings, drawn as blocks. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3a4ba5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a><ul><li><a href="../lists/make.html"><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></a></li><li><a href="../lists/change.html" aria-current="page"><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></a></li></ul></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../lists.html"><span lang="en">List</span><span lang="th">ลิสต์</span></a><span aria-hidden="true">›</span><span><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></span></nav><h1><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-list_push-en.png" width="376" height="64" alt="my variable add value to end block" loading="lazy"><img lang="th" src="../img/blocks/b-list_push-th.png" width="346" height="64" alt="บล็อก my variable เพิ่มค่า ที่ท้าย" loading="lazy"></div>
+<p class="lead" lang="en">Adds a value after the last one, so the list grows by one. With an empty list to start from, it collects values while the program runs.</p>
+<p class="lead" lang="th">บล็อกนี้เพิ่มค่าต่อท้ายลิสต์ ลิสต์จึงยาวขึ้นทีละหนึ่งค่า ถ้าเริ่มจากลิสต์ว่าง เราก็ใช้บล็อกนี้สะสมค่าไปเรื่อย ๆ ระหว่างที่โปรแกรมทำงานได้</p>
+
+<h2><span lang="en">Start from an empty list</span><span lang="th">เริ่มจากลิสต์ว่าง</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-list_create_empty-en.png" width="132" height="48" alt="empty list block" loading="lazy"><img lang="th" src="../img/blocks/b-list_create_empty-th.png" width="117" height="48" alt="บล็อก ลิสต์ว่าง" loading="lazy"></div>
+<p lang="en">Drag <b>empty list</b> into a "set … to" block from the Variables category. The variable then holds a list with nothing in it, ready to fill.</p>
+<p lang="th">ลากบล็อก<b>ลิสต์ว่าง</b>ไปใส่ในบล็อก "กำหนดค่า … เป็น" ของหมวดตัวแปร ตัวแปรนั้นก็จะเก็บลิสต์ที่ยังไม่มีค่าอะไรเลย พร้อมให้เราเติมค่าลงไป</p>
+
+<h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-lists-collect-en.png" width="502" height="489" alt="to start: set readings to empty list; repeat 5 times: readings add value (sensor 1) to end, wait 1000 ms; show number (length of list readings); wait 2000 ms; show number (readings get value at 0)" loading="lazy"><img lang="th" src="../img/blocks/ex-lists-collect-th.png" width="484" height="489" alt="กำหนด start: กำหนดค่า readings เป็น ลิสต์ว่าง ทำซ้ำ 5 ครั้ง: readings เพิ่มค่า (เซ็นเซอร์ 1) ที่ท้าย รอ 1000 มิลลิวินาที แสดงตัวเลข (ความยาวของลิสต์ readings) รอ 2000 มิลลิวินาที แสดงตัวเลข (readings ดึงค่าที่ 0)" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Collect five readings</span><span lang="th">เก็บค่าจากเซ็นเซอร์ 5 ครั้ง</span></h3>
+    <p lang="en">Once a second, the program adds the reading of sensor port 1 to the end of <b>readings</b>. After five rounds the display shows the length of the list, 5, and then the first reading, which sits at position 0.</p>
+    <p lang="th">ทุก ๆ 1 วินาที โปรแกรมจะนำค่าจากพอร์ตเซ็นเซอร์ 1 ไปต่อท้ายลิสต์ <b>readings</b> พอครบ 5 รอบ หน้าจอจะแสดงความยาวของลิสต์คือ 5 แล้วจึงแสดงค่าแรกที่เก็บไว้ที่ตำแหน่ง 0</p>
+    <p lang="en">Try showing position 4 instead: that is the last reading.</p>
+    <p lang="th">ลองเปลี่ยนไปแสดงค่าที่ตำแหน่ง 4 ดู ค่านั้นคือค่าสุดท้ายที่เก็บไว้</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set readings 0
+  set readings ((list_create)) 
+  repeat 5
+  [
+    list_push readings (sensor1)
+    wait 1000
+   ]
+  show (list_len readings)
+  wait 2000
+  show (list_get readings (0))
+end</code></pre></details>
+
+<h2 id="set"><span lang="en">Other ways to change a list</span><span lang="th">แก้ไขลิสต์แบบอื่น ๆ</span></h2>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="../img/blocks/b-list_set_at-en.png" width="405" height="64" alt="my variable set value at 0 to" loading="lazy"><img lang="th" src="../img/blocks/b-list_set_at-th.png" width="413" height="64" alt="my variable กำหนดค่าที่ 0 เป็น" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set value at</span><span lang="th">กำหนดค่าที่</span></b><span lang="en">Puts a new value at a position, in place of the old one. The length stays the same.</span><span lang="th">ใส่ค่าใหม่ลงในตำแหน่งที่กำหนดแทนค่าเดิม ความยาวของลิสต์จึงเท่าเดิม</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="../img/blocks/b-list_insert_at-en.png" width="364" height="64" alt="my variable insert at 0" loading="lazy"><img lang="th" src="../img/blocks/b-list_insert_at-th.png" width="360" height="64" alt="my variable แทรก ที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">insert at</span><span lang="th">แทรกที่</span></b><span lang="en">Puts a value at a position, and the list grows by one.</span><span lang="th">ใส่ค่าลงในตำแหน่งที่กำหนด แล้วลิสต์ก็ยาวขึ้นหนึ่งค่า</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="../img/blocks/b-list_remove_at-en.png" width="359" height="64" alt="my variable remove value at 0" loading="lazy"><img lang="th" src="../img/blocks/b-list_remove_at-th.png" width="295" height="64" alt="my variable ลบค่าที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">remove value at</span><span lang="th">ลบค่าที่</span></b><span lang="en">Takes out the value at a position, and the list gets one shorter.</span><span lang="th">เอาค่าที่ตำแหน่งที่กำหนดออก แล้วลิสต์ก็สั้นลงหนึ่งค่า</span></div></div>
+</div>
+<p lang="en">The value slots of these blocks start empty. A slot left empty puts 0 into the list, so fill it with the value we want.</p>
+<p lang="th">ช่องใส่ค่าของบล็อกกลุ่มนี้จะว่างอยู่ตอนลากออกมา ถ้าปล่อยช่องว่างไว้ โปรแกรมจะใส่ 0 ลงในลิสต์แทน เราจึงต้องใส่ค่าที่ต้องการลงไปให้ครบ</p>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The list never gets longer</span><span lang="th">ลิสต์ไม่ยาวขึ้นเลย</span></h3>
+<p lang="en">The "set … to empty list" block is inside the loop, so the list starts empty again on every round. Move it before the loop.</p>
+<p lang="th">สาเหตุคือบล็อก "กำหนดค่า … เป็น ลิสต์ว่าง" อยู่ในลูป ลิสต์จึงกลับมาว่างใหม่ทุกรอบ ให้ย้ายบล็อกนี้ไปไว้ก่อนเข้าลูป</p>
+<h3><span lang="en">The blocks act on the wrong list</span><span lang="th">บล็อกไปทำงานกับลิสต์ผิดตัว</span></h3>
+<p lang="en">The List category fills its blocks with the newest variable. Click the name in each block and check that it is the list we mean.</p>
+<p lang="th">หมวดลิสต์จะใส่ตัวแปรที่สร้างล่าสุดไว้ในบล็อกให้เอง ให้คลิกที่ชื่อในแต่ละบล็อกแล้วตรวจดูว่าเป็นลิสต์ที่เราต้องการจริงหรือไม่</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../lists/make.html"><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></a></li>
+  <li><a href="../lists.html"><span lang="en">All List blocks</span><span lang="th">บล็อกลิสต์ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

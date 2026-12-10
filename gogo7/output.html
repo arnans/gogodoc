@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Output · GoGo Board 7</title>
+<meta name="claude:search" content="The Output blocks of the GoGo Board 7 in GoGo Code, which drive DC motors and lights on the four output ports. A labelled picture of the ports and a card for every block, in English and Thai.">
+<meta name="description" content="The Output blocks of the GoGo Board 7 in GoGo Code, which drive DC motors and lights on the four output ports. A labelled picture of the ports and a card for every block, in English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#f3a73c"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c" aria-current="page"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a><ul><li><a href="output/talk-to-output.html"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a></li><li><a href="output/turn-on-off.html"><span lang="en">turn on / turn off</span><span lang="th">ให้ เปิด / ให้ ปิด</span></a></li><li><a href="output/turn-on-for.html"><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></a></li><li><a href="output/power.html"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a></li><li><a href="output/direction.html"><span lang="en">direction</span><span lang="th">ทิศทาง</span></a></li></ul></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Output</span><span lang="th">เอาต์พุต</span></span></nav><p><span class="chip"><i class="fa fa-cogs" aria-hidden="true"></i> <span lang="en">Output</span><span lang="th">เอาต์พุต</span></span></p>
+<h1><span lang="en">Output</span><span lang="th">เอาต์พุต</span></h1>
+<p class="lead" lang="en">Output blocks control the four output ports along the top of the board. With them, our program turns a DC motor or a light on and off, sets how strongly it runs, and chooses which way a motor turns.</p>
+<p class="lead" lang="th">บล็อกหมวดเอาต์พุตใช้สั่งงานพอร์ตเอาต์พุตทั้ง 4 พอร์ตที่ขอบบนของบอร์ด โปรแกรมของเราใช้บล็อกเหล่านี้เปิดหรือปิดมอเตอร์ DC และไฟ ปรับว่าจะให้ทำงานแรงแค่ไหน และเลือกว่าจะให้มอเตอร์หมุนไปทางไหน</p>
+<p lang="en">Two blocks have a menu (▾): "turn on" can switch to off, and "turn Clockwise" to Counter-Clockwise. Click the menu on the block to choose. The toolbox has a block ready for each choice, and each one has a card below.</p>
+<p lang="th">บล็อกสองตัวมีเมนู (▾) คือ "ให้ เปิด" ซึ่งเปลี่ยนเป็นปิดได้ และ "หมุนตามเข็ม" ซึ่งเปลี่ยนเป็นหมุนทวนเข็มได้ คลิกที่เมนูบนบล็อกเพื่อเลือก ในกล่องบล็อกมีบล็อกของทุกตัวเลือกเตรียมไว้ให้แล้ว และด้านล่างก็มีการ์ดของทุกตัวเลือกด้วย</p>
+
+<nav class="opindex" aria-label="Output index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#choose"><span lang="en">Choose the ports</span><span lang="th">เลือกพอร์ต</span></a></dt>
+  <dd><a href="#op-talk-to-output"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a><a href="#op-talk-to-output-number"><span lang="en">talk to output ( )</span><span lang="th">สั่งงานเอาต์พุต ( )</span></a></dd>
+  <dt><a href="#on-off"><span lang="en">On and off</span><span lang="th">เปิดและปิด</span></a></dt>
+  <dd><a href="#op-turn-on"><span lang="en">turn on</span><span lang="th">ให้ เปิด</span></a><a href="#op-turn-off"><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></a><a href="#op-turn-on-for"><span lang="en">turn on for</span><span lang="th">เปิดเป็นเวลา</span></a></dd>
+  <dt><a href="#power-direction"><span lang="en">Power and direction</span><span lang="th">ความแรงและทิศทาง</span></a></dt>
+  <dd><a href="#op-power"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a><a href="#op-cw"><span lang="en">turn Clockwise</span><span lang="th">หมุนตามเข็ม</span></a><a href="#op-ccw"><span lang="en">turn Counter-Clockwise</span><span lang="th">หมุนทวนเข็ม</span></a><a href="#op-reverse"><span lang="en">reverse direction</span><span lang="th">กลับทิศ</span></a></dd>
+  <dt><a href="#check"><span lang="en">Check a motor</span><span lang="th">ตรวจสถานะมอเตอร์</span></a></dt>
+  <dd><a href="#op-is-on"><span lang="en">switched on?</span><span lang="th">กำลังทำงานอยู่?</span></a><a href="#op-is-cw"><span lang="en">turning CW?</span><span lang="th">กำลังหมุนตามเข็ม?</span></a></dd>
+</dl>
+</nav>
+
+<h2 id="ports"><span lang="en">Which port?</span><span lang="th">ต่อที่พอร์ตไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with output port 1, servo/relay port 1 and the USB-C port marked">
+    <a class="mk" href="#choose" style="left:66.5%;top:5%" aria-label="1">1</a>
+    <a class="mk" href="servo.html" style="left:24%;top:12%" aria-label="2">2</a>
+    <span class="mk" style="left:91.5%;top:31%" aria-label="3">3</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Output ports 1 to 4</span><span lang="th">พอร์ตเอาต์พุต 1 ถึง 4</span></b>
+      <span lang="en">For DC motors and lights. They are numbered 4, 3, 2, 1 from left to right, so port 1 (marked) is on the right. The light at each port is green for clockwise and red for counter-clockwise.</span><span lang="th">ไว้ต่อมอเตอร์ DC และไฟ พอร์ตเรียงหมายเลขจากซ้ายไปขวาเป็น 4, 3, 2, 1 พอร์ต 1 (ที่ทำเครื่องหมายไว้) จึงอยู่ขวาสุด ไฟประจำพอร์ตจะเป็นสีเขียวเมื่อตั้งให้หมุนตามเข็ม และเป็นสีแดงเมื่อตั้งให้หมุนทวนเข็ม</span></div></li>
+    <li><div><b><span lang="en">Servo/relay ports 1 to 4</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 1 ถึง 4</span></b>
+      <span lang="en">The yellow connectors marked Servos &amp; Relays, with port 1 (marked) at the top. Their blocks are in Servo/Relay, not here.</span><span lang="th">คือช่องเสียบสีเหลืองที่เขียนว่า Servos &amp; Relays โดยพอร์ต 1 (ที่ทำเครื่องหมายไว้) อยู่บนสุด บล็อกที่ใช้กับพอร์ตเหล่านี้อยู่ในหมวดเซอร์โว/รีเลย์ ไม่ใช่หมวดนี้</span></div></li>
+    <li><div><b><span lang="en">USB-C power</span><span lang="th">ช่อง USB-C สำหรับจ่ายไฟ</span></b>
+      <span lang="en">A normal computer USB port cannot run all four motor ports at full load. For several motors, use a strong USB charger or a power bank.</span><span lang="th">พอร์ต USB ของคอมพิวเตอร์ทั่วไปจ่ายไฟให้มอเตอร์ทั้ง 4 พอร์ตทำงานเต็มกำลังพร้อมกันไม่ไหว ถ้าใช้มอเตอร์หลายตัว ควรต่อบอร์ดกับที่ชาร์จ USB ที่จ่ายไฟได้แรง หรือพาวเวอร์แบงก์</span></div></li>
+  </ol>
+</div>
+
+<h2 id="choose"><span lang="en">Choose the ports</span><span lang="th">เลือกพอร์ต</span></h2>
+<div class="cards">
+  <a class="card" id="op-talk-to-output" href="output/talk-to-output.html"><div class="pic"><img lang="en" src="img/blocks/b-action_output-en.png" width="329" height="64" alt="talk to output, boxes 1 2 3 4" loading="lazy"><img lang="th" src="img/blocks/b-action_output-th.png" width="335" height="64" alt="สั่งงานเอาต์พุต ช่อง 1 2 3 4" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></b><span lang="en">Chooses the ports that the next blocks control. Tick at least one box.</span><span lang="th">เลือกพอร์ตที่บล็อกถัดไปจะสั่งงาน ต้องติ๊กอย่างน้อยหนึ่งช่อง</span></div></a>
+  <a class="card" id="op-talk-to-output-number" href="output/talk-to-output.html#number"><div class="pic"><img lang="en" src="img/blocks/b-action_motor_no-en.png" width="185" height="64" alt="talk to output (1)" loading="lazy"><img lang="th" src="img/blocks/b-action_motor_no-th.png" width="191" height="64" alt="สั่งงานเอาต์พุต (1)" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">talk to output ( )</span><span lang="th">สั่งงานเอาต์พุต ( )</span></b><span lang="en">Chooses one port by its number, so a variable can choose it.</span><span lang="th">เลือกพอร์ตเดียวด้วยหมายเลข เราจึงใส่ตัวแปรให้เป็นตัวเลือกพอร์ตได้</span></div></a>
+</div>
+
+<h2 id="on-off"><span lang="en">On and off</span><span lang="th">เปิดและปิด</span></h2>
+<div class="cards">
+  <a class="card" id="op-turn-on" href="output/turn-on-off.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_turn-en.png" width="136" height="64" alt="turn on" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_turn-th.png" width="134" height="64" alt="ให้ เปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn on</span><span lang="th">ให้ เปิด</span></b><span lang="en">Turns the chosen ports on. They stay on until something turns them off.</span><span lang="th">เปิดพอร์ตที่เลือกไว้ แล้วพอร์ตจะเปิดค้างอยู่จนกว่าจะมีอะไรมาสั่งปิด</span></div></a>
+  <a class="card" id="op-turn-off" href="output/turn-on-off.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_turn-2-en.png" width="136" height="64" alt="turn off" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_turn-2-th.png" width="128" height="64" alt="ให้ ปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></b><span lang="en">Turns the chosen ports off.</span><span lang="th">ปิดพอร์ตที่เลือกไว้</span></div></a>
+  <a class="card" id="op-turn-on-for" href="output/turn-on-for.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_onfor_ms-en.png" width="206" height="64" alt="turn on for 100 ms" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_onfor_ms-th.png" width="260" height="64" alt="เปิดเป็นเวลา 100 มิลลิวินาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></b><span lang="en">Turns the ports on for a time, then off. The program waits meanwhile.</span><span lang="th">เปิดพอร์ตไว้ตามเวลาที่กำหนดแล้วปิดเอง ระหว่างนั้นโปรแกรมจะรออยู่</span></div></a>
+</div>
+
+<h2 id="power-direction"><span lang="en">Power and direction</span><span lang="th">ความแรงและทิศทาง</span></h2>
+<div class="cards">
+  <a class="card" id="op-power" href="output/power.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_power-en.png" width="175" height="64" alt="Set power 100" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_power-th.png" width="193" height="64" alt="ตั้งค่าพลังงาน 100" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></b><span lang="en">How strongly the chosen ports run, from 0 to 100 %.</span><span lang="th">ตั้งว่าพอร์ตที่เลือกไว้จะทำงานแรงแค่ไหน ได้ตั้งแต่ 0 ถึง 100 %</span></div></a>
+  <a class="card" id="op-cw" href="output/direction.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_thisway-en.png" width="191" height="64" alt="turn Clockwise" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_thisway-th.png" width="182" height="64" alt="หมุนตามเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Clockwise</span><span lang="th">หมุนตามเข็ม</span></b><span lang="en">Sets the direction to clockwise, shown by a green light at the port.</span><span lang="th">ตั้งให้หมุนตามเข็มนาฬิกา ไฟที่พอร์ตจะเป็นสีเขียว</span></div></a>
+  <a class="card" id="op-ccw" href="output/direction.html"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_thisway-2-en.png" width="253" height="64" alt="turn Counter-Clockwise" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_thisway-2-th.png" width="184" height="64" alt="หมุนทวนเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Counter-Clockwise</span><span lang="th">หมุนทวนเข็ม</span></b><span lang="en">Sets the direction to counter-clockwise, shown by a red light at the port.</span><span lang="th">ตั้งให้หมุนทวนเข็มนาฬิกา ไฟที่พอร์ตจะเป็นสีแดง</span></div></a>
+  <a class="card" id="op-reverse" href="output/direction.html#reverse"><div class="pic"><img lang="en" src="img/blocks/b-motor_action_rd-en.png" width="164" height="64" alt="reverse direction" loading="lazy"><img lang="th" src="img/blocks/b-motor_action_rd-th.png" width="97" height="64" alt="กลับทิศ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">reverse direction</span><span lang="th">กลับทิศ</span></b><span lang="en">Switches the chosen ports to the other direction.</span><span lang="th">สลับให้พอร์ตที่เลือกไว้หมุนกลับไปอีกทาง</span></div></a>
+</div>
+
+<h2 id="check"><span lang="en">Check a motor</span><span lang="th">ตรวจสถานะมอเตอร์</span></h2>
+<div class="cards">
+  <div class="card" id="op-is-on"><div class="pic"><img lang="en" src="img/blocks/b-action_motor_is_on-en.png" width="414" height="48" alt="motor A switched on?" loading="lazy"><img lang="th" src="img/blocks/b-action_motor_is_on-th.png" width="439" height="48" alt="มอเตอร์ A กำลังทำงานอยู่?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">motor A switched on?</span><span lang="th">มอเตอร์ A กำลังทำงานอยู่?</span></b><span lang="en">True when all the ticked ports are on. A to D mean ports 1 to 4.</span><span lang="th">เป็นจริงเมื่อพอร์ตที่ติ๊กไว้เปิดอยู่ครบทุกพอร์ต ส่วนตัวอักษร A ถึง D ก็คือพอร์ต 1 ถึง 4</span></div></div>
+  <div class="card" id="op-is-cw"><div class="pic"><img lang="en" src="img/blocks/b-action_motor_is_cw-en.png" width="410" height="48" alt="motor A turning CW?" loading="lazy"><img lang="th" src="img/blocks/b-action_motor_is_cw-th.png" width="457" height="48" alt="มอเตอร์ A กำลังหมุนตามเข็ม?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">motor A turning CW?</span><span lang="th">มอเตอร์ A กำลังหมุนตามเข็ม?</span></b><span lang="en">True when all the ticked ports are set to clockwise.</span><span lang="th">เป็นจริงเมื่อพอร์ตที่ติ๊กไว้ตั้งให้หมุนตามเข็มอยู่ครบทุกพอร์ต</span></div></div>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">Start every program with "talk to output", a power and a direction. The board remembers the chosen ports, the power and the direction from the last run, from the motor cards in GoGo Code and from its Outputs screen.</span><span lang="th">ทุกโปรแกรมควรเริ่มด้วย "สั่งงานเอาต์พุต" แล้วตั้งค่าพลังงานกับทิศทางให้เรียบร้อย เพราะบอร์ดยังจำพอร์ต ค่าพลังงาน และทิศทางที่ตั้งไว้ครั้งล่าสุด ไม่ว่าจะมาจากการรันครั้งก่อน จากการ์ดมอเตอร์ใน GoGo Code หรือจากหน้าจอ Outputs บนบอร์ด</span></li>
+  <li><span lang="en">When the program ends, or we stop it, all the motors turn off.</span><span lang="th">เมื่อโปรแกรมทำงานจบหรือเราสั่งหยุด มอเตอร์ทุกตัวจะปิดเองทั้งหมด</span></li>
+  <li><span lang="en">The check blocks name the ports A to D: A is port 1, B is port 2, C is port 3 and D is port 4.</span><span lang="th">บล็อกตรวจสถานะมอเตอร์เรียกพอร์ตเป็น A ถึง D โดย A คือพอร์ต 1, B คือพอร์ต 2, C คือพอร์ต 3 และ D คือพอร์ต 4</span></li>
+  <li><span lang="en">Weak motors, or a board that restarts when the motors start, usually mean too little power from USB.</span><span lang="th">ถ้ามอเตอร์หมุนแผ่ว หรือบอร์ดรีสตาร์ตตอนมอเตอร์เริ่มหมุน ส่วนใหญ่เป็นเพราะไฟจาก USB ไม่พอ</span></li>
+  <li><span lang="en">To test the wiring without a program, use the Outputs screen on the board.</span><span lang="th">ถ้าอยากลองว่าต่อสายถูกหรือยังโดยไม่ต้องเขียนโปรแกรม ให้ใช้หน้าจอ Outputs บนบอร์ด</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

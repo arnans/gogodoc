@@ -1,0 +1,189 @@
+/* VOICE everyday learning: friendly, clear, block pictures do the explaining
+   IDEA the GoGo Code toolbox turned into a reference book (MakeCode docs): category colours as tabs, real blocks as illustrations
+   PICTURE the GoGo Board 7 illustration on the home page; the real blocks, large, on every block page
+   COLOUR white page, board magenta #7f0959 top bar, sunshine yellow hero (the board's servo ports), editor category colours
+   TYPE Mitr for headings, IBM Plex Sans Thai for text (Latin and Thai in one face)
+   LAYOUT top bar; home = hero band + category grid; docs = category sidebar + one reading column; phone: sidebar becomes a chip strip */
+
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#16111a);--ink:light-dark(#21172a,#f1eaf3);--soft:light-dark(#5d5266,#b8acc0);
+  --line:light-dark(#e8e1ec,#33293a);--panel:light-dark(#f7f4f9,#211a27);
+  --brand:#7f0959;--brand-ink:#ffffff;--sun:light-dark(#ffd84a,#2a1026);--sun-ink:light-dark(#2a1026,#fff3c4);
+  --accent:light-dark(#a3126f,#ff8fcf);--cat:#db3f8d}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto}
+a{color:var(--accent)}
+h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai",system-ui,sans-serif;font-weight:500;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px);margin:.2em 0 .3em}
+h2{font-size:26px;margin:1.8em 0 .5em}
+h3{font-size:19px;margin:1.4em 0 .4em}
+code{font:14px/1.4 ui-monospace,Consolas,monospace;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+
+/* one language at a time */
+:root:not([data-lang=th]) [lang=th]:not(html){display:none!important}
+:root[data-lang=th] [lang=en]:not(html){display:none!important}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--brand);color:var(--brand-ink);padding:8px max(3vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:500 19px/1 Mitr,system-ui,sans-serif}
+.brand svg{width:30px;height:30px}
+.brand small{font:400 15px/1 "IBM Plex Sans Thai",system-ui,sans-serif;opacity:.85}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.top nav a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:6px;white-space:nowrap}
+.top nav a:hover{background:rgb(255 255 255/.14)}
+.langs{display:flex;border:1px solid rgb(255 255 255/.5);border-radius:8px;overflow:hidden}
+.langs button{font:inherit;font-size:15px;color:inherit;background:none;border:0;min-width:48px;min-height:40px;cursor:pointer}
+.langs button[aria-pressed=true]{background:#fff;color:var(--brand);font-weight:600}
+.langs button:focus-visible,.btn:focus-visible,.card:focus-visible{outline:3px solid #ffd84a;outline-offset:2px}
+
+/* home hero */
+.hero{background:var(--sun);color:var(--sun-ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(16px,4vw,56px);padding:clamp(28px,5vw,64px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(40px,6vw,64px);margin:0 0 .25em;color:inherit}
+.hero p{font-size:19px;max-width:30em;margin:0 0 1.4em}
+.hero figure{margin:0;align-self:end}
+.hero img{display:block;width:100%;max-width:620px;margin:0 auto -6%;filter:drop-shadow(0 18px 24px rgb(60 0 40/.28))}
+.hero .copy{padding-bottom:clamp(28px,5vw,64px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 8px 8px 0}
+.btn.main{background:var(--brand);color:#fff}
+.btn.plain{background:transparent;color:inherit;border:2px solid currentColor}
+.band{padding:clamp(36px,5vw,64px) max(5vw,16px)}
+.band h2{margin-top:0}
+.inner{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:40em}
+
+/* category grid */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;list-style:none;padding:0;margin:20px 0 0}
+.cat{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;background:var(--bg)}
+.cat i{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:10px;background:var(--c);color:#fff;font-size:21px}
+.cat b{display:block;font-weight:600}
+.cat span.st{display:block;font-size:13px;color:var(--soft)}
+a.cat:hover{border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
+.cat.todo{opacity:.62}
+
+/* board facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 28px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{border-top:3px solid var(--brand);padding-top:8px}
+.facts b{display:block;font:500 18px/1.3 Mitr,system-ui,sans-serif}
+
+/* docs layout */
+.doc{display:grid;grid-template-columns:250px minmax(0,1fr);max-width:1240px;margin:0 auto;gap:clamp(20px,4vw,56px);padding:0 max(3vw,16px)}
+.side{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 64px);overflow:auto;padding:24px 0;font-size:15px}
+.side ul{list-style:none;margin:0;padding:0}
+.side .grp{margin:18px 10px 6px;font-size:13px;font-weight:600;color:var(--soft)}
+.side .grp:first-child{margin-top:0}
+.side a{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+.side a::before{content:"";flex:none;width:10px;height:10px;border-radius:3px;background:var(--c,var(--line))}
+.side a:hover{background:var(--panel)}
+.side a[aria-current=page]{background:color-mix(in srgb,var(--c,var(--brand)) 16%,transparent);font-weight:600}
+.side .todo a{color:var(--soft)}
+.side ul ul{margin:2px 0 6px 18px;border-left:2px solid color-mix(in srgb,var(--cat) 40%,transparent)}
+.side ul ul a::before{display:none}
+main{padding:24px 0 64px;max-width:860px}
+.crumbs{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px}
+.crumbs a{color:var(--soft)}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--c,var(--cat));color:#fff;border-radius:8px;padding:4px 12px;font-size:15px;font-weight:600}
+
+/* block pictures */
+.pic{background:color-mix(in srgb,var(--cat) 7%,var(--bg));border:1px solid color-mix(in srgb,var(--cat) 22%,var(--line));border-radius:14px;padding:18px;display:flex;align-items:center;overflow-x:auto}
+.pic img{display:block;max-width:none;flex:none;margin:auto}
+.pic.big{padding:28px;min-height:130px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin:14px 0 0}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--ink);text-decoration:none;background:var(--bg)}
+.card .pic{border:0;border-radius:0;min-height:96px;padding:14px;overflow:hidden}
+.card .pic img{max-width:100%;height:auto;flex:0 1 auto}
+.card .txt{padding:12px 14px 14px;font-size:15px}
+.card .txt b{display:block;font-size:16px;margin-bottom:2px}
+a.card:hover{border-color:var(--cat);box-shadow:0 0 0 2px var(--cat) inset}
+a.card .txt b::after{content:" →";color:var(--accent)}
+
+/* examples: picture beside its explanation */
+.ex{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:start;margin:12px 0 28px}
+.ex .pic img{margin:0 auto 0 0}
+.ex h3{margin-top:0}
+.note{border-left:4px solid var(--cat);background:var(--panel);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0}
+.note p{margin:.3em 0}
+dl.vals{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:12px 0}
+dl.vals dt{font-weight:600}
+dl.vals dd{margin:0}
+details.code{margin:24px 0;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+details.code summary{cursor:pointer;font-weight:600}
+details.code pre{margin:10px 0 2px;background:var(--panel);padding:10px 12px;border-radius:8px;overflow-x:auto}
+details.code pre code{background:none;padding:0;font-size:14px}
+.see{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.see a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+
+/* board figure with numbered markers */
+.board.shot{grid-template-columns:minmax(0,1fr)}
+.board.shot .legend{columns:2;column-gap:28px}
+.board.shot .legend li{break-inside:avoid}
+.board.shot figure img,img.ui{border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 10px rgb(0 0 0/.08)}
+img.ui{display:block;max-width:100%;height:auto;margin:14px 0}
+.uirow{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;margin:14px 0}
+.uirow figure{margin:0;flex:0 1 auto}
+.uirow>:not(figure){flex:1 1 300px;min-width:0}
+.uirow>:not(figure)>:first-child{margin-top:0}
+.uirow figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.board{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;margin:18px 0}
+.board figure{position:relative;margin:0}
+.board figure img{display:block;width:100%}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:var(--cat);color:#fff;border:2px solid #fff;display:grid;place-items:center;font:600 15px/1 system-ui,sans-serif;box-shadow:0 2px 6px rgb(0 0 0/.35);text-decoration:none}
+.legend{list-style:none;margin:0;padding:0;counter-reset:n}
+.legend li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.legend li::before{counter-increment:n;content:counter(n);width:26px;height:26px;border-radius:50%;background:var(--cat);color:#fff;display:grid;place-items:center;font:600 14px/1 system-ui,sans-serif;margin-top:2px}
+.legend b{display:block}
+.legend span{font-size:15px;color:var(--soft)}
+
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding:24px max(5vw,16px) 40px}
+footer .inner>*{margin:.3em 0}
+
+/* index of operations at the top of a long category page, and the menu tables it links to */
+.opindex{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:12px 16px 14px;margin:18px 0 8px}
+.opindex .opindex-title{margin:0 0 8px;font-weight:600}
+.opindex dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:0;align-items:baseline}
+.opindex dt{font-size:15px}
+.opindex dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.opindex dd a{display:inline-block;padding:2px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:14px}
+.opindex dd a:hover{border-color:var(--cat);box-shadow:0 0 0 1px var(--cat) inset}
+table.ops td:first-child{white-space:nowrap}
+table.ops td:last-child{white-space:nowrap}
+tr:target td,.card:target{background:color-mix(in srgb,var(--cat) 14%,var(--bg))}
+
+@media(max-width:900px){
+  .doc{grid-template-columns:minmax(0,1fr)}
+  .side{position:static;max-height:none;padding:12px 0 0;overflow-x:auto}
+  .side .grp{margin:8px 0 4px}
+  .side>ul{display:flex;gap:6px;flex-wrap:nowrap;padding-bottom:6px;overflow-x:auto}
+  .side>ul>li{flex:none}
+  .side>ul>li>ul{display:none}
+  .side a{white-space:nowrap;border:1px solid var(--line)}
+  main{padding-top:8px}
+}
+@media(max-width:720px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero .copy{padding-bottom:0}
+  .hero img{max-width:440px}
+  .ex,.board{grid-template-columns:minmax(0,1fr)}
+  .board.shot .legend{columns:1}
+}
+@media(max-width:600px){
+  .top nav a.code{display:none}
+  table{font-size:13px}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .cat{padding:8px;gap:8px}
+  .cat i{width:38px;height:38px;font-size:18px}
+  th,td{padding:6px 4px}
+  .opindex dl{grid-template-columns:minmax(0,1fr);gap:4px}
+  .opindex dd{margin-bottom:6px}
+  table.ops td:last-child{white-space:normal}
+}
+@media(prefers-reduced-motion:no-preference){
+  .hero img{animation:rise .7s ease-out both}
+  @keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+}

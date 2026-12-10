@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote Sensor · GoGo Board 7</title>
+<meta name="claude:search" content="The Remote Sensor blocks of GoGo Code for the GoGo Board 7: reading and switching Tasmota devices on Wi-Fi by channel number, the Remote Sensor card, two example programs and common mistakes. English and Thai.">
+<meta name="description" content="The Remote Sensor blocks of GoGo Code for the GoGo Board 7: reading and switching Tasmota devices on Wi-Fi by channel number, the Remote Sensor card, two example programs and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#813aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a><ul><li><a href="../advanced/cloud-services.html"><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></a></li><li><a href="../advanced/background.html"><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></a></li><li><a href="../advanced/multi-configurable.html"><span lang="en">Multi & Configurable</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้</span></a></li><li><a href="../advanced/remote-sensor.html" aria-current="page"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></a></li><li><a href="../advanced/vernier.html">Vernier</a></li><li><a href="../advanced/filter.html">Filter</a></li></ul></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../advanced.html">Advanced</a><span aria-hidden="true">›</span><span><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></span></nav><h1><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-remote_tasmota_when_receive-en.png" width="471" height="129" alt="when remote sensor (name) sends new readings do block" loading="lazy"><img lang="th" src="../img/blocks/b-remote_tasmota_when_receive-th.png" width="366" height="129" alt="บล็อก เมื่อเซ็นเซอร์ระยะไกล (ชื่อ) ส่งค่าใหม่มา ทำ" loading="lazy"></div>
+<p class="lead" lang="en">A remote sensor is a separate Tasmota device on Wi-Fi, such as a sensor out in the garden or a smart plug. It is not plugged into the board. The board reads it and switches it through the internet, so the two can be far apart.</p>
+<p class="lead" lang="th">เซ็นเซอร์ระยะไกลคืออุปกรณ์ Tasmota อีกตัวหนึ่งที่ต่อ Wi-Fi อยู่ เช่น เซ็นเซอร์ที่วางไว้ในสวน หรือปลั๊กไฟอัจฉริยะ อุปกรณ์นี้ไม่ได้เสียบอยู่กับบอร์ด แต่บอร์ดอ่านค่าและสั่งเปิดปิดได้ผ่านอินเทอร์เน็ต บอร์ดกับอุปกรณ์จึงอยู่ไกลกันได้</p>
+
+<h2 id="first"><span lang="en">What we need first</span><span lang="th">สิ่งที่ต้องเตรียมก่อน</span></h2>
+<ol>
+  <li><span lang="en"><b>The board on Wi-Fi</b>, through the board's Status &amp; Settings screen or the "connect to wifi" block.</span><span lang="th"><b>บอร์ดต้องต่อ Wi-Fi</b> โดยตั้งค่าที่หน้าจอ Status &amp; Settings ของบอร์ด หรือใช้บล็อก "connect to wifi"</span></li>
+  <li><span lang="en"><b>A channel number.</b> Remote sensors are grouped by channel. Type the number on the Remote Sensor card in GoGo Code to see the devices on that channel, and use the same number in "set remote sensor channel to".</span><span lang="th"><b>หมายเลข Channel</b> เซ็นเซอร์ระยะไกลแบ่งกลุ่มกันตาม Channel ให้พิมพ์หมายเลขลงในการ์ดเซ็นเซอร์ระยะไกลใน GoGo Code เพื่อดูอุปกรณ์ใน Channel นั้น แล้วใช้หมายเลขเดียวกันในบล็อก "ตั้ง Channel ของเซ็นเซอร์ระยะไกลเป็น"</span></li>
+  <li><span lang="en"><b>The device's name.</b> The blocks pick a device by name. Click the name box to choose from the devices the card has heard, or type the name as the card shows it.</span><span lang="th"><b>ชื่ออุปกรณ์</b> บล็อกจะเลือกอุปกรณ์จากชื่อ เราคลิกที่ช่องชื่อแล้วเลือกจากอุปกรณ์ที่การ์ดเจอแล้วได้ หรือจะพิมพ์ชื่อเองให้ตรงกับที่การ์ดแสดงก็ได้</span></li>
+</ol>
+<div class="note">
+  <p lang="en">A sensor plugged into the board's own Multi port or Configurable Ports is not a remote sensor. Use the Multi &amp; Configurable blocks for it.</p>
+  <p lang="th">เซ็นเซอร์ที่เสียบอยู่กับพอร์ตมัลติหรือพอร์ตที่ตั้งค่าได้ของบอร์ดเอง ไม่ใช่เซ็นเซอร์ระยะไกล ให้ใช้บล็อกในกลุ่มมัลติและพอร์ตที่ตั้งค่าได้แทน</p>
+</div>
+
+<h2 id="readings"><span lang="en">Readings</span><span lang="th">การอ่านค่า</span></h2>
+<dl class="vals">
+  <dt><span lang="en">What we can read</span><span lang="th">ค่าที่อ่านได้</span></dt>
+  <dd><span lang="en">Whatever the device sends, such as Temperature, Humidity or Distance. The list in "remote sensor, …" shows what each device has sent.</span><span lang="th">ค่าใดก็ได้ที่อุปกรณ์ส่งมา เช่น อุณหภูมิ ความชื้น หรือระยะห่าง รายการในบล็อก "ค่าเซ็นเซอร์ระยะไกล" จะบอกว่าอุปกรณ์แต่ละตัวส่งค่าอะไรมาบ้าง</span></dd>
+  <dt><span lang="en">How often</span><span lang="th">ความถี่</span></dt>
+  <dd><span lang="en">"update remote sensor values every … seconds" asks every remote sensor for new readings again and again, every 10 to 3600 seconds. "update remote sensor values now" asks once. The blocks under "more" do the same for one device.</span><span lang="th">บล็อก "อัปเดตค่าเซ็นเซอร์ระยะไกลทุก…วินาที" ขอค่าใหม่จากเซ็นเซอร์ระยะไกลทุกตัวซ้ำไปเรื่อย ๆ ตั้งเวลาได้ตั้งแต่ 10 ถึง 3600 วินาที ส่วน "อัปเดตค่าเซ็นเซอร์ระยะไกลเดี๋ยวนี้" ขอค่าแค่ครั้งเดียว และบล็อกในกลุ่ม "เพิ่มเติม" ก็ทำแบบเดียวกัน แต่ใช้กับอุปกรณ์ทีละตัว</span></dd>
+  <dt id="switch"><span lang="en">Switching</span><span lang="th">การสั่งเปิดปิด</span></dt>
+  <dd><span lang="en">"remote sensor, turn on …" can turn on, turn off or toggle a device's output. The block under "more" picks POWER1 to POWER8 for a device with several outputs.</span><span lang="th">บล็อก "เซ็นเซอร์ระยะไกล เปิด …" สั่งเปิด ปิด หรือสลับเอาต์พุตของอุปกรณ์ได้ ถ้าอุปกรณ์มีเอาต์พุตหลายช่อง ให้ใช้บล็อกในกลุ่ม "เพิ่มเติม" ซึ่งเลือก POWER1 ถึง POWER8 ได้</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-remote-readings-en.png" width="547" height="417" alt="to start: connect to wifi SSID MyWiFi with password password, set remote sensor channel to 1234, update remote sensor values every 10 seconds. Loose: when remote sensor garden sends new readings do: show number (remote sensor, garden Temperature)" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-remote-readings-th.png" width="526" height="417" alt="กำหนด start: connect to wifi SSID MyWiFi with password password ตั้ง Channel ของเซ็นเซอร์ระยะไกลเป็น 1234 อัปเดตค่าเซ็นเซอร์ระยะไกลทุก 10 วินาที และวางแยกไว้: เมื่อเซ็นเซอร์ระยะไกล garden ส่งค่าใหม่มา ทำ: แสดงตัวเลข ค่าเซ็นเซอร์ระยะไกล garden อุณหภูมิ" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Show the temperature in the garden</span><span lang="th">แสดงอุณหภูมิในสวน</span></h3>
+    <p lang="en">A Tasmota sensor named "garden" is on channel 1234. The board asks for new readings every 10 seconds, and each time "garden" answers, the display shows its temperature.</p>
+    <p lang="th">มีเซ็นเซอร์ Tasmota ชื่อ "garden" อยู่ใน Channel 1234 บอร์ดจะขอค่าใหม่ทุก 10 วินาที และทุกครั้งที่ "garden" ส่งค่ากลับมา หน้าจอก็จะแสดงอุณหภูมิจากเซ็นเซอร์ตัวนั้น</p>
+    <p lang="en">Change the channel and the name to match our own device on the Remote Sensor card.</p>
+    <p lang="th">อย่าลืมเปลี่ยนหมายเลข Channel และชื่ออุปกรณ์ให้ตรงกับอุปกรณ์ของเราในการ์ดเซ็นเซอร์ระยะไกลนะ</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-remote-switch-en.png" width="462" height="409" alt="to start: connect to wifi SSID MyWiFi with password password, set remote sensor channel to 1234, forever: if switch 1 just pressed do one time: remote sensor, toggle lamp" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-remote-switch-th.png" width="462" height="409" alt="กำหนด start: connect to wifi SSID MyWiFi with password password ตั้ง Channel ของเซ็นเซอร์ระยะไกลเป็น 1234 วนซ้ำตลอด: ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ ครั้งเดียว: เซ็นเซอร์ระยะไกล สลับ lamp" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A light switch for a smart plug</span><span lang="th">สวิทช์ไฟสำหรับปลั๊กอัจฉริยะ</span></h3>
+    <p lang="en">Each press of the button on sensor port 1 toggles the Tasmota plug named "lamp": on if it was off, off if it was on.</p>
+    <p lang="th">ทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 1 ปลั๊ก Tasmota ที่ชื่อ "lamp" จะสลับสถานะ ถ้าปิดอยู่ก็จะเปิด ถ้าเปิดอยู่ก็จะปิด</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  connectwifi &quot;MyWiFi&quot; &quot;password&quot;
+  tasmotasetchannel 1234
+  forever
+  [
+    ifstatechange sensor1 &gt; 500 [
+       tasmotasendcommand &quot;lamp&quot; &quot;POWER&quot; 2
+     ]
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">"Open the Remote Sensor card to list your remote sensors, or type a name."</span><span lang="th">"เปิดการ์ดเซ็นเซอร์ระยะไกลเพื่อดูรายชื่อเซ็นเซอร์ระยะไกล หรือพิมพ์ชื่อ"</span></h3>
+<p lang="en">The block has no device name yet. Open the Remote Sensor card, type the channel number, and then choose the device in the block.</p>
+<p lang="th">คำเตือนนี้แปลว่าบล็อกยังไม่มีชื่ออุปกรณ์ ให้เปิดการ์ดเซ็นเซอร์ระยะไกล พิมพ์หมายเลข Channel แล้วจึงเลือกอุปกรณ์ในบล็อก</p>
+<h3><span lang="en">"garden has not sent Temperature."</span><span lang="th">"garden ยังไม่ได้ส่งอุณหภูมิมา"</span></h3>
+<p lang="en">The device is on the card, but it has not sent that reading. Choose a reading that the list shows for this device.</p>
+<p lang="th">ข้อความนี้แปลว่าอุปกรณ์อยู่ในการ์ดแล้ว แต่ยังไม่เคยส่งค่านั้นมา ให้เลือกค่าที่รายการแสดงไว้สำหรับอุปกรณ์ตัวนี้</p>
+<h3><span lang="en">Nothing happens on the board</span><span lang="th">บอร์ดไม่ทำอะไรเลย</span></h3>
+<p lang="en">Check three things: the board is on Wi-Fi, "set remote sensor channel to" has the same number as the card, and the device name in the block matches the card exactly.</p>
+<p lang="th">ให้ตรวจสามเรื่อง คือ บอร์ดต่อ Wi-Fi แล้วหรือยัง หมายเลขในบล็อก "ตั้ง Channel ของเซ็นเซอร์ระยะไกลเป็น" ตรงกับในการ์ดหรือไม่ และชื่ออุปกรณ์ในบล็อกสะกดตรงกับในการ์ดทุกตัวอักษรหรือเปล่า</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../advanced/multi-configurable.html"><span lang="en">Multi &amp; Configurable: sensors plugged into the board</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้: เซ็นเซอร์ที่เสียบกับบอร์ด</span></a></li>
+  <li><a href="../advanced/background.html"><span lang="en">Blocks that sit loose and still run</span><span lang="th">บล็อกที่วางแยกไว้ก็ยังทำงาน</span></a></li>
+  <li><a href="../advanced.html#remote-sensor"><span lang="en">All Advanced blocks</span><span lang="th">บล็อก Advanced ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math · GoGo Board 7</title>
+<meta name="claude:search" content="The Math blocks of the GoGo Board 7 in GoGo Code: numbers, arithmetic, remainder, power, min and max, rounding, square root, sin, cos, tan and their inverses, random numbers, map and constrain, constants, and the bitwise blocks in Math more. Every menu choice is listed, with an index at the top. English and Thai, with real block pictures from the editor.">
+<meta name="description" content="The Math blocks of the GoGo Board 7 in GoGo Code: numbers, arithmetic, remainder, power, min and max, rounding, square root, sin, cos, tan and their inverses, random numbers, map and constrain, constants, and the bitwise blocks in Math more. Every menu choice is listed, with an index at the top. English and Thai, with real block pictures from the editor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3aa5a5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5" aria-current="page"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a><ul><li><a href="math/arithmetic.html">+ − * /</a></li><li><a href="math/random.html"><span lang="en">pick random</span><span lang="th">สุ่มตัวเลขจาก</span></a></li><li><a href="math/remainder.html"><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></a></li><li><a href="math/map-constrain.html"><span lang="en">map and constrain</span><span lang="th">map และ constrain</span></a></li></ul></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></span></nav><p><span class="chip"><i class="fa fa-calculator" aria-hidden="true"></i> <span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></span></p>
+<h1><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></h1>
+<p class="lead" lang="en">Math blocks work out numbers: add two sensor readings, turn a reading into a motor power, pick a random number for a game. Each block gives back a number that fits into any round slot.</p>
+<p class="lead" lang="th">บล็อกหมวดคณิตศาสตร์ใช้คำนวณตัวเลข เช่น บวกค่าจากเซ็นเซอร์สองตัว แปลงค่าที่อ่านได้ให้เป็นกำลังมอเตอร์ หรือสุ่มตัวเลขมาใช้ในเกม ผลที่ได้จากแต่ละบล็อกเป็นตัวเลข เราจึงนำไปใส่ในช่องทรงกลมช่องไหนก็ได้</p>
+<p lang="en">Several blocks have a menu (▾) with more operations than the one the block shows at first. Click the menu on the block to choose another. Every choice is listed below.</p>
+<p lang="th">บล็อกหลายตัวมีเมนู (▾) ซึ่งมีการคำนวณให้เลือกมากกว่าที่เห็นบนบล็อกตอนแรก คลิกที่เมนูบนบล็อกเพื่อเปลี่ยนเป็นแบบอื่นได้ ด้านล่างนี้มีรายการครบทุกตัวเลือก</p>
+
+<nav class="opindex" aria-label="Math index">
+<p class="opindex-title"><span lang="en">Find a block or operation</span><span lang="th">หาบล็อกหรือการคำนวณที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#arithmetic"><span lang="en">Arithmetic</span><span lang="th">การคำนวณพื้นฐาน</span></a></dt>
+  <dd><a href="#op-number"><span lang="en">number</span><span lang="th">ตัวเลข</span></a><a href="#op-add">+</a><a href="#op-sub">-</a><a href="#op-mul">*</a><a href="#op-div">/</a><a href="#op-mod">%</a><a href="#op-pow">pow</a><a href="#op-remainder"><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></a></dd>
+  <dt><a href="#functions"><span lang="en">Min, max, rounding</span><span lang="th">ค่าต่ำสุด สูงสุด ปัดเศษ</span></a></dt>
+  <dd><a href="#op-min"><span lang="en">min</span><span lang="th">ค่าต่ำสุด</span></a><a href="#op-max"><span lang="en">max</span><span lang="th">ค่าสูงสุด</span></a><a href="#op-abs"><span lang="en">absolute</span><span lang="th">ค่าสัมบูรณ์</span></a><a href="#op-round"><span lang="en">round</span><span lang="th">ปัดเศษ</span></a><a href="#op-ceiling"><span lang="en">ceiling</span><span lang="th">ปัดเศษขึ้น</span></a><a href="#op-floor"><span lang="en">floor</span><span lang="th">ปัดเศษลง</span></a></dd>
+  <dt><a href="#roots-trig"><span lang="en">Square root, trig</span><span lang="th">รากที่สอง ตรีโกณมิติ</span></a></dt>
+  <dd><a href="#op-sqrt"><span lang="en">square root</span><span lang="th">รากที่สอง</span></a><a href="#op-sin">sin</a><a href="#op-cos">cos</a><a href="#op-tan">tan</a><a href="#op-asin">asin</a><a href="#op-acos">acos</a><a href="#op-atan">atan</a><a href="#op-unit"><span lang="en">degrees / radians</span><span lang="th">องศา / เรเดียน</span></a></dd>
+  <dt><a href="#random"><span lang="en">Random</span><span lang="th">การสุ่ม</span></a></dt>
+  <dd><a href="#op-random"><span lang="en">pick random</span><span lang="th">สุ่มตัวเลข</span></a></dd>
+  <dt><a href="#map"><span lang="en">Map, constrain</span><span lang="th">แปลงช่วง จำกัดค่า</span></a></dt>
+  <dd><a href="#op-map">map</a><a href="#op-constrain">constrain</a></dd>
+  <dt><a href="#constants"><span lang="en">Constants</span><span lang="th">ค่าคงที่</span></a></dt>
+  <dd><a href="#op-pi">π</a><a href="#op-e">e</a><a href="#op-phi">φ</a><a href="#op-sqrt2">sqrt(2)</a><a href="#op-sqrt1-2">sqrt(½)</a><a href="#op-infinity">infinity</a></dd>
+  <dt><a href="#more"><span lang="en">Bitwise</span><span lang="th">ระดับบิต</span></a></dt>
+  <dd><a href="#op-bit-and">&amp;</a><a href="#op-bit-or">|</a><a href="#op-bit-xor">^</a><a href="#op-bit-left">&lt;&lt;</a><a href="#op-bit-right">&gt;&gt;</a></dd>
+</dl>
+</nav>
+
+<h2 id="arithmetic"><span lang="en">Numbers and arithmetic</span><span lang="th">ตัวเลขและการคำนวณพื้นฐาน</span></h2>
+<div class="cards">
+  <div class="card" id="op-number"><div class="pic"><img lang="en" src="img/blocks/b-math_float_number-en.png" width="71" height="48" alt="10.25" loading="lazy"><img lang="th" src="img/blocks/b-math_float_number-th.png" width="71" height="48" alt="10.25" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">number</span><span lang="th">ตัวเลข</span></b><span lang="en">A number to put in a slot. It can have decimals.</span><span lang="th">ตัวเลขที่เราใส่ลงในช่อง จะมีทศนิยมด้วยก็ได้</span></div></div>
+  <a class="card" href="math/arithmetic.html"><div class="pic"><img lang="en" src="img/blocks/b-math_operator-en.png" width="158" height="48" alt="3 + 3" loading="lazy"><img lang="th" src="img/blocks/b-math_operator-th.png" width="158" height="48" alt="3 + 3" loading="lazy"></div>
+    <div class="txt"><b>+ − * /</b><span lang="en">Adds, subtracts, multiplies or divides two numbers. The toolbox has one of each; the menu also has % and pow.</span><span lang="th">บวก ลบ คูณ หรือหารเลขสองจำนวน ในกล่องเครื่องมือมีให้แบบละตัว และในเมนูยังมี % กับ pow ให้เลือกด้วย</span></div></a>
+  <a class="card" id="op-remainder" href="math/remainder.html"><div class="pic"><img lang="en" src="img/blocks/b-math_modulo-en.png" width="223" height="48" alt="remainder of 10 / 3" loading="lazy"><img lang="th" src="img/blocks/b-math_modulo-th.png" width="237" height="48" alt="เศษของการหาร 10 / 3" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></b><span lang="en">What is left over after dividing: 10 / 3 leaves 1.</span><span lang="th">เศษที่เหลือจากการหาร เช่น 10 / 3 เหลือเศษ 1</span></div></a>
+</div>
+<h3><span lang="en">The menu of the + − * / block</span><span lang="th">เมนูของบล็อก + − * /</span></h3>
+<p lang="en">The four blocks in the toolbox are the same block. Each starts with a different choice in its menu.</p>
+<p lang="th">บล็อกทั้งสี่ตัวในกล่องเครื่องมือเป็นบล็อกเดียวกัน ต่างกันแค่ตัวเลือกที่ตั้งไว้ในเมนูตอนแรก</p>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">What it gives</span><span lang="th">ผลที่ได้</span></th><th><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></th></tr></thead>
+  <tbody>
+    <tr id="op-add"><td><code>+</code></td><td><span lang="en">The sum of the two numbers.</span><span lang="th">ผลบวกของเลขสองจำนวน</span></td><td>3 + 2 → 5</td></tr>
+    <tr id="op-sub"><td><code>-</code></td><td><span lang="en">The left number minus the right one.</span><span lang="th">เลขทางซ้ายลบด้วยเลขทางขวา</span></td><td>3 - 2 → 1</td></tr>
+    <tr id="op-mul"><td><code>*</code></td><td><span lang="en">The two numbers multiplied.</span><span lang="th">ผลคูณของเลขสองจำนวน</span></td><td>3 * 2 → 6</td></tr>
+    <tr id="op-div"><td><code>/</code></td><td><span lang="en">The left number divided by the right one. The answer can be a decimal.</span><span lang="th">เลขทางซ้ายหารด้วยเลขทางขวา ผลลัพธ์อาจมีทศนิยม</span></td><td>7 / 2 → 3.5</td></tr>
+    <tr id="op-mod"><td><code>%</code></td><td><span lang="en">The remainder, the same as the "remainder of" block.</span><span lang="th">เศษจากการหาร ได้ผลเหมือนบล็อก “เศษของการหาร”</span></td><td>10 % 3 → 1</td></tr>
+    <tr id="op-pow"><td><code>pow</code></td><td><span lang="en">The left number to the power of the right one.</span><span lang="th">เลขทางซ้ายยกกำลังด้วยเลขทางขวา</span></td><td>2 pow 3 → 8</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="functions"><span lang="en">Min, max, absolute and rounding</span><span lang="th">ค่าต่ำสุด ค่าสูงสุด ค่าสัมบูรณ์ และการปัดเศษ</span></h2>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-math_min_max-en.png" width="252" height="48" alt="min of 0 and 100" loading="lazy"><img lang="th" src="img/blocks/b-math_min_max-th.png" width="281" height="48" alt="ค่าต่ำสุด of 0 และ 100" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">min of / max of</span><span lang="th">ค่าต่ำสุด / ค่าสูงสุด of</span></b><span lang="en">The smaller or the bigger of two numbers. The toolbox has one of each.</span><span lang="th">ค่าที่น้อยกว่าหรือมากกว่าจากเลขสองจำนวน ในกล่องเครื่องมือมีให้แบบละตัว</span></div></div>
+  <div class="card" id="op-abs"><div class="pic"><img lang="en" src="img/blocks/b-math_abs-en.png" width="156" height="48" alt="absolute of -10" loading="lazy"><img lang="th" src="img/blocks/b-math_abs-th.png" width="173" height="48" alt="ค่าสัมบูรณ์ของ -10" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">absolute of</span><span lang="th">ค่าสัมบูรณ์ของ</span></b><span lang="en">The number without its minus sign: −10 gives 10.</span><span lang="th">ตัดเครื่องหมายลบออกจากตัวเลข เช่น −10 ได้ 10</span></div></div>
+  <a class="card" href="math/arithmetic.html#round"><div class="pic"><img lang="en" src="img/blocks/b-math_round-en.png" width="163" height="48" alt="round 3.14" loading="lazy"><img lang="th" src="img/blocks/b-math_round-th.png" width="169" height="48" alt="ปัดเศษ 3.14" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">round / ceiling / floor</span><span lang="th">ปัดเศษ / ปัดเศษขึ้น / ปัดเศษลง</span></b><span lang="en">Makes a whole number. The menu has three ways to round.</span><span lang="th">ทำให้เป็นจำนวนเต็ม ในเมนูมีวิธีปัดเศษให้เลือก 3 แบบ</span></div></a>
+</div>
+<h3><span lang="en">The menus</span><span lang="th">ตัวเลือกในเมนู</span></h3>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">What it gives</span><span lang="th">ผลที่ได้</span></th><th><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></th></tr></thead>
+  <tbody>
+    <tr id="op-min"><td><code><span lang="en">min</span><span lang="th">ค่าต่ำสุด</span></code></td><td><span lang="en">The smaller of the two numbers.</span><span lang="th">ค่าที่น้อยกว่าจากเลขสองจำนวน</span></td><td><span lang="en">min of 4 and 9 → 4</span><span lang="th">ค่าต่ำสุด of 4 และ 9 → 4</span></td></tr>
+    <tr id="op-max"><td><code><span lang="en">max</span><span lang="th">ค่าสูงสุด</span></code></td><td><span lang="en">The bigger of the two numbers.</span><span lang="th">ค่าที่มากกว่าจากเลขสองจำนวน</span></td><td><span lang="en">max of 4 and 9 → 9</span><span lang="th">ค่าสูงสุด of 4 และ 9 → 9</span></td></tr>
+    <tr id="op-round"><td><code><span lang="en">round</span><span lang="th">ปัดเศษ</span></code></td><td><span lang="en">The nearest whole number. Halves go away from zero.</span><span lang="th">จำนวนเต็มที่ใกล้ที่สุด ถ้าเศษเป็นครึ่งพอดีจะปัดออกจากศูนย์</span></td><td>3.4 → 3, 3.5 → 4, −3.5 → −4</td></tr>
+    <tr id="op-ceiling"><td><code><span lang="en">ceiling</span><span lang="th">ปัดเศษขึ้น</span></code></td><td><span lang="en">Rounds up to the next whole number.</span><span lang="th">ปัดขึ้นเป็นจำนวนเต็มตัวถัดไป</span></td><td>3.1 → 4, −3.9 → −3</td></tr>
+    <tr id="op-floor"><td><code><span lang="en">floor</span><span lang="th">ปัดเศษลง</span></code></td><td><span lang="en">Rounds down to the whole number below.</span><span lang="th">ปัดลงเป็นจำนวนเต็มตัวที่ต่ำกว่า</span></td><td>3.9 → 3, −3.1 → −4</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="roots-trig"><span lang="en">Square root and trigonometry</span><span lang="th">รากที่สองและตรีโกณมิติ</span></h2>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-math_arithmetic_unified-en.png" width="189" height="48" alt="square root 90" loading="lazy"><img lang="th" src="img/blocks/b-math_arithmetic_unified-th.png" width="171" height="48" alt="รากที่สอง 90" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">square root / sin / cos …</span><span lang="th">รากที่สอง / sin / cos …</span></b><span lang="en">One block with seven choices in its menu: square root and six trig functions.</span><span lang="th">บล็อกเดียวที่มีตัวเลือกในเมนู 7 แบบ คือรากที่สองกับฟังก์ชันตรีโกณมิติอีก 6 ตัว</span></div></div>
+</div>
+<p id="op-unit" lang="en">When we choose one of the trig functions, a second menu appears at the end of the block: <b>degrees</b> or <b>radians</b>. It starts on degrees, so sin, cos and tan take an angle in degrees, and asin, acos and atan give an angle in degrees. Square root has no second menu.</p>
+<p lang="th">เมื่อเลือกฟังก์ชันตรีโกณมิติตัวใดตัวหนึ่ง จะมีเมนูที่สองโผล่ขึ้นมาท้ายบล็อก ให้เลือก <b>องศา</b> หรือ <b>เรเดียน</b> ค่าตั้งต้นคือองศา sin, cos และ tan จึงรับมุมเป็นองศา ส่วน asin, acos และ atan ก็ให้ผลเป็นมุมในหน่วยองศา สำหรับรากที่สองจะไม่มีเมนูที่สองนี้</p>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">What it gives</span><span lang="th">ผลที่ได้</span></th><th><span lang="en">Example (degrees)</span><span lang="th">ตัวอย่าง (หน่วยองศา)</span></th></tr></thead>
+  <tbody>
+    <tr id="op-sqrt"><td><code><span lang="en">square root</span><span lang="th">รากที่สอง</span></code></td><td><span lang="en">The number that, multiplied by itself, gives this one. A negative number gives 0.</span><span lang="th">ตัวเลขที่คูณตัวเองแล้วได้ค่านี้ ถ้าใส่เลขติดลบจะได้ 0</span></td><td>9 → 3</td></tr>
+    <tr id="op-sin"><td><code>sin</code></td><td><span lang="en">The sine of an angle.</span><span lang="th">ค่าไซน์ของมุม</span></td><td>sin 30 → 0.5</td></tr>
+    <tr id="op-cos"><td><code>cos</code></td><td><span lang="en">The cosine of an angle.</span><span lang="th">ค่าโคไซน์ของมุม</span></td><td>cos 60 → 0.5</td></tr>
+    <tr id="op-tan"><td><code>tan</code></td><td><span lang="en">The tangent of an angle.</span><span lang="th">ค่าแทนเจนต์ของมุม</span></td><td>tan 45 → 1</td></tr>
+    <tr id="op-asin"><td><code>asin</code></td><td><span lang="en">The angle whose sine is this number (−1 to 1).</span><span lang="th">มุมที่มีค่าไซน์เท่ากับตัวเลขนี้ (−1 ถึง 1)</span></td><td>asin 0.5 → 30</td></tr>
+    <tr id="op-acos"><td><code>acos</code></td><td><span lang="en">The angle whose cosine is this number (−1 to 1).</span><span lang="th">มุมที่มีค่าโคไซน์เท่ากับตัวเลขนี้ (−1 ถึง 1)</span></td><td>acos 0.5 → 60</td></tr>
+    <tr id="op-atan"><td><code>atan</code></td><td><span lang="en">The angle whose tangent is this number.</span><span lang="th">มุมที่มีค่าแทนเจนต์เท่ากับตัวเลขนี้</span></td><td>atan 1 → 45</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="random"><span lang="en">Random numbers</span><span lang="th">การสุ่มตัวเลข</span></h2>
+<div class="cards">
+  <a class="card" id="op-random" href="math/random.html"><div class="pic"><img lang="en" src="img/blocks/b-math_random_int-en.png" width="238" height="48" alt="pick random 1 to 100" loading="lazy"><img lang="th" src="img/blocks/b-math_random_int-th.png" width="244" height="48" alt="สุ่มตัวเลขจาก 1 ถึง 100" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">pick random</span><span lang="th">สุ่มตัวเลขจาก</span></b><span lang="en">A random whole number from the first number to the second, both included.</span><span lang="th">สุ่มจำนวนเต็มตั้งแต่ตัวเลขแรกจนถึงตัวเลขที่สอง และอาจได้ตัวเลขทั้งสองนี้ด้วย</span></div></a>
+</div>
+
+<h2 id="map"><span lang="en">Mapping and constraining</span><span lang="th">การแปลงช่วงและการจำกัดค่า</span></h2>
+<div class="cards">
+  <a class="card" id="op-map" href="math/map-constrain.html"><div class="pic"><img lang="en" src="img/blocks/b-math_map-en.png" width="538" height="48" alt="map 500 from low 0 high 1023 to low 0 high 100" loading="lazy"><img lang="th" src="img/blocks/b-math_map-th.png" width="538" height="48" alt="map 500 from low 0 high 1023 to low 0 high 100" loading="lazy"></div>
+    <div class="txt"><b>map</b><span lang="en">Converts a number from one range to another, for example a 0 to 1023 reading to 0 to 100.</span><span lang="th">แปลงตัวเลขจากช่วงหนึ่งไปเป็นอีกช่วงหนึ่ง เช่น แปลงค่า 0 ถึง 1023 ให้เป็น 0 ถึง 100</span></div></a>
+  <a class="card" id="op-constrain" href="math/map-constrain.html#constrain"><div class="pic"><img lang="en" src="img/blocks/b-math_constrain-en.png" width="355" height="48" alt="constrain 125 between 0 and 100" loading="lazy"><img lang="th" src="img/blocks/b-math_constrain-th.png" width="355" height="48" alt="constrain 125 between 0 and 100" loading="lazy"></div>
+    <div class="txt"><b>constrain</b><span lang="en">Keeps a number between two limits: 125 between 0 and 100 gives 100.</span><span lang="th">จำกัดตัวเลขให้อยู่ระหว่างสองค่า เช่น จำกัด 125 ไว้ระหว่าง 0 ถึง 100 จะได้ 100</span></div></a>
+</div>
+
+<h2 id="constants"><span lang="en">Constants</span><span lang="th">ค่าคงที่</span></h2>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-math_constant-en.png" width="80" height="48" alt="π" loading="lazy"><img lang="th" src="img/blocks/b-math_constant-th.png" width="80" height="48" alt="π" loading="lazy"></div>
+    <div class="txt"><b>π</b><span lang="en">A fixed number. The menu has six to choose from.</span><span lang="th">ตัวเลขที่มีค่าคงที่ ในเมนูมีให้เลือก 6 ตัว</span></div></div>
+</div>
+<div class="scroll"><table class="ops">
+  <thead><tr><th><span lang="en">Choice</span><span lang="th">ตัวเลือก</span></th><th><span lang="en">What it is</span><span lang="th">คืออะไร</span></th><th><span lang="en">Value</span><span lang="th">ค่า</span></th></tr></thead>
+  <tbody>
+    <tr id="op-pi"><td><code>π</code></td><td><span lang="en">Pi: a circle's circumference divided by its diameter.</span><span lang="th">ค่าพาย คือเส้นรอบวงของวงกลมหารด้วยเส้นผ่านศูนย์กลาง</span></td><td>3.14159…</td></tr>
+    <tr id="op-e"><td><code>e</code></td><td><span lang="en">Euler's number, used for growth and decay.</span><span lang="th">ค่าคงที่ของออยเลอร์ ใช้กับเรื่องการเติบโตและการลดลงแบบเอกซ์โพเนนเชียล</span></td><td>2.71828…</td></tr>
+    <tr id="op-phi"><td><code>φ</code></td><td><span lang="en">The golden ratio.</span><span lang="th">อัตราส่วนทองคำ</span></td><td>1.61803…</td></tr>
+    <tr id="op-sqrt2"><td><code>sqrt(2)</code></td><td><span lang="en">The square root of 2.</span><span lang="th">รากที่สองของ 2</span></td><td>1.41421…</td></tr>
+    <tr id="op-sqrt1-2"><td><code>sqrt(½)</code></td><td><span lang="en">The square root of ½.</span><span lang="th">รากที่สองของ ½</span></td><td>0.70711…</td></tr>
+    <tr id="op-infinity"><td><code>infinity</code></td><td><span lang="en">Bigger than any number. Handy as the starting value when looking for the smallest reading.</span><span lang="th">มากกว่าตัวเลขทุกตัว เหมาะใช้เป็นค่าเริ่มต้นเวลาหาค่าที่อ่านได้ต่ำที่สุด</span></td><td>∞</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="more"><span lang="en">Math › more: bitwise blocks</span><span lang="th">คณิตศาสตร์ › เพิ่มเติม: การดำเนินการระดับบิต</span></h2>
+<p lang="en">These blocks work on the bits of whole numbers, for example to pack several on/off values into one number. Most programs never need them. The five blocks are one block with five choices in its menu.</p>
+<p lang="th">บล็อกกลุ่มนี้ทำงานกับบิตของจำนวนเต็ม เช่น ใช้เก็บค่าเปิดปิดหลายค่าไว้ในตัวเลขตัวเดียว แต่โปรแกรมส่วนใหญ่ไม่ต้องใช้บล็อกกลุ่มนี้เลย บล็อกทั้งห้าตัวเป็นบล็อกเดียวกันที่มีตัวเลือกในเมนู 5 แบบ</p>
+<div class="cards">
+  <div class="card" id="op-bit-and"><div class="pic"><img lang="en" src="img/blocks/b-math_bitwise-en.png" width="159" height="48" alt="0 &amp;amp; 0" loading="lazy"><img lang="th" src="img/blocks/b-math_bitwise-th.png" width="159" height="48" alt="0 &amp;amp; 0" loading="lazy"></div>
+    <div class="txt"><b>&amp;</b><span lang="en">Bitwise AND: a bit is 1 only where both numbers have a 1.</span><span lang="th">AND ระดับบิต ได้บิตเป็น 1 เฉพาะตำแหน่งที่ตัวเลขทั้งสองมีบิตเป็น 1</span></div></div>
+  <div class="card" id="op-bit-or"><div class="pic"><img lang="en" src="img/blocks/b-math_bitwise-2-en.png" width="153" height="48" alt="0 | 0" loading="lazy"><img lang="th" src="img/blocks/b-math_bitwise-2-th.png" width="153" height="48" alt="0 | 0" loading="lazy"></div>
+    <div class="txt"><b>|</b><span lang="en">Bitwise OR: a bit is 1 where either number has a 1.</span><span lang="th">OR ระดับบิต ได้บิตเป็น 1 ในตำแหน่งที่ตัวเลขตัวใดตัวหนึ่งมีบิตเป็น 1</span></div></div>
+  <div class="card" id="op-bit-xor"><div class="pic"><img lang="en" src="img/blocks/b-math_bitwise-3-en.png" width="156" height="48" alt="0 ^ 0" loading="lazy"><img lang="th" src="img/blocks/b-math_bitwise-3-th.png" width="156" height="48" alt="0 ^ 0" loading="lazy"></div>
+    <div class="txt"><b>^</b><span lang="en">Bitwise XOR: a bit is 1 where the two numbers differ. It is not a power.</span><span lang="th">XOR ระดับบิต ได้บิตเป็น 1 ในตำแหน่งที่บิตของตัวเลขทั้งสองต่างกัน เครื่องหมายนี้ไม่ใช่การยกกำลังนะ</span></div></div>
+  <div class="card" id="op-bit-left"><div class="pic"><img lang="en" src="img/blocks/b-math_bitwise-4-en.png" width="167" height="48" alt="1 &amp;lt;&amp;lt; 1" loading="lazy"><img lang="th" src="img/blocks/b-math_bitwise-4-th.png" width="167" height="48" alt="1 &amp;lt;&amp;lt; 1" loading="lazy"></div>
+    <div class="txt"><b>&lt;&lt;</b><span lang="en">Shifts the bits left: 1 &lt;&lt; 1 gives 2.</span><span lang="th">เลื่อนบิตไปทางซ้าย เช่น 1 &lt;&lt; 1 ได้ 2</span></div></div>
+  <div class="card" id="op-bit-right"><div class="pic"><img lang="en" src="img/blocks/b-math_bitwise-5-en.png" width="167" height="48" alt="8 &amp;gt;&amp;gt; 1" loading="lazy"><img lang="th" src="img/blocks/b-math_bitwise-5-th.png" width="167" height="48" alt="8 &amp;gt;&amp;gt; 1" loading="lazy"></div>
+    <div class="txt"><b>&gt;&gt;</b><span lang="en">Shifts the bits right: 8 &gt;&gt; 1 gives 4.</span><span lang="th">เลื่อนบิตไปทางขวา เช่น 8 &gt;&gt; 1 ได้ 4</span></div></div>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">Every number on the board is a decimal number, so 7 / 2 gives 3.5. "show number" always shows one decimal place: 5 shows as 5.0.</span><span lang="th">ตัวเลขทุกตัวบนบอร์ดเป็นเลขทศนิยม 7 / 2 จึงได้ 3.5 และบล็อก “แสดงตัวเลข” จะแสดงทศนิยมหนึ่งตำแหน่งเสมอ เลข 5 จึงขึ้นเป็น 5.0</span></li>
+  <li><span lang="en">Where the board needs a whole number, as in "wait" or "repeat", it cuts the fraction off: a wait of 2.7 ms waits 2 ms.</span><span lang="th">ถ้าบล็อกนั้นต้องใช้จำนวนเต็ม เช่น บล็อกรอ หรือบล็อกทำซ้ำ บอร์ดจะตัดเศษทิ้งไป ถ้าสั่งให้รอ 2.7 มิลลิวินาที บอร์ดจึงรอแค่ 2 มิลลิวินาที</span></li>
+  <li><span lang="en">^ in Math › more is XOR, not a power. For a power, choose <a href="#op-pow">pow</a> in the menu of the + block.</span><span lang="th">เครื่องหมาย ^ ในหมวด คณิตศาสตร์ › เพิ่มเติม คือ XOR ไม่ใช่การยกกำลัง ถ้าต้องการยกกำลัง ให้เลือก <a href="#op-pow">pow</a> ในเมนูของบล็อก +</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

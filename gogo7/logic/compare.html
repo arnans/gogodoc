@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparisons · GoGo Board 7</title>
+<meta name="claude:search" content="The comparison blocks of GoGo Code for the GoGo Board 7: =, &gt;, ≥, &lt;, ≤, how to say not equal, the is in between block and why its ends do not count, with examples drawn as blocks. English and Thai.">
+<meta name="description" content="The comparison blocks of GoGo Code for the GoGo Board 7: =, &gt;, ≥, &lt;, ≤, how to say not equal, the is in between block and why its ends do not count, with examples drawn as blocks. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#418bd2"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a><ul><li><a href="../logic/if.html"><span lang="en">if do</span><span lang="th">ถ้า ทำ</span></a></li><li><a href="../logic/compare.html" aria-current="page"><span lang="en">Comparisons</span><span lang="th">การเปรียบเทียบ</span></a></li><li><a href="../logic/and-or-not.html"><span lang="en">and, or, not</span><span lang="th">และ หรือ ไม่</span></a></li><li><a href="../logic/becomes-true.html"><span lang="en">if becomes true do one time</span><span lang="th">ถ้า กลายเป็นจริง ทำ ครั้งเดียว</span></a></li></ul></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../logic.html"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a><span aria-hidden="true">›</span><span><span lang="en">Comparisons</span><span lang="th">การเปรียบเทียบ</span></span></nav><h1><span lang="en">Comparisons</span><span lang="th">การเปรียบเทียบ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-math_equal_dynamic-2-en.png" width="208" height="48" alt="500 &amp;lt; 500 block" loading="lazy"><img lang="th" src="../img/blocks/b-math_equal_dynamic-2-th.png" width="208" height="48" alt="บล็อก 500 &amp;lt; 500" loading="lazy"></div>
+<p class="lead" lang="en">Compares two numbers and gives back true or false. Put it in the slot of an "if", a loop or "wait until".</p>
+<p class="lead" lang="th">เปรียบเทียบตัวเลขสองค่า แล้วให้ผลเป็นจริงหรือเท็จ เรานำบล็อกนี้ไปใส่ในช่องเงื่อนไขของบล็อก “ถ้า” บล็อกวนซ้ำ หรือบล็อก “รอจนกว่า” ได้</p>
+
+<h2><span lang="en">The choices</span><span lang="th">ตัวเลือกในเมนู</span></h2>
+<p lang="en">Click the sign in the middle of the block to choose it.</p>
+<p lang="th">คลิกที่เครื่องหมายตรงกลางบล็อกเพื่อเลือกแบบที่ต้องการ</p>
+<dl class="vals">
+  <dt>=</dt>
+  <dd><span lang="en">True when both numbers are the same.</span><span lang="th">เป็นจริงเมื่อตัวเลขทั้งสองเท่ากัน</span></dd>
+  <dt>&gt;</dt>
+  <dd><span lang="en">True when the left number is bigger.</span><span lang="th">เป็นจริงเมื่อตัวเลขทางซ้ายมากกว่า</span></dd>
+  <dt>≥</dt>
+  <dd><span lang="en">True when the left number is bigger or the same.</span><span lang="th">เป็นจริงเมื่อตัวเลขทางซ้ายมากกว่าหรือเท่ากับ</span></dd>
+  <dt>&lt;</dt>
+  <dd><span lang="en">True when the left number is smaller.</span><span lang="th">เป็นจริงเมื่อตัวเลขทางซ้ายน้อยกว่า</span></dd>
+  <dt>≤</dt>
+  <dd><span lang="en">True when the left number is smaller or the same.</span><span lang="th">เป็นจริงเมื่อตัวเลขทางซ้ายน้อยกว่าหรือเท่ากับ</span></dd>
+</dl>
+<p lang="en">Either side can hold a number, a sensor block, a variable or a calculation.</p>
+<p lang="th">ช่องทั้งสองข้างใส่ได้ทั้งตัวเลข บล็อกเซ็นเซอร์ ตัวแปร หรือบล็อกคำนวณ</p>
+
+<h2 id="not-equal"><span lang="en">Not equal</span><span lang="th">ไม่เท่ากับ</span></h2>
+<p lang="en">The menu has no "not equal". Put an "=" block inside a <a href="../logic/and-or-not.html#not">not</a> block instead.</p>
+<p lang="th">ในเมนูไม่มีเครื่องหมาย “ไม่เท่ากับ” ให้นำบล็อก = ไปใส่ไว้ในบล็อก “<a href="../logic/and-or-not.html#not">ไม่</a>” แทน</p>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-logic-not-equal-en.png" width="496" height="377" alt="to start, forever: if not (sensor 1 = last), set last to sensor 1, show number last" loading="lazy"><img lang="th" src="../img/blocks/ex-logic-not-equal-th.png" width="503" height="377" alt="กำหนด start วนซ้ำตลอด: ถ้า ไม่ (เซ็นเซอร์ 1 = last) กำหนดค่า last เป็น เซ็นเซอร์ 1 แสดงตัวเลข last" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Show the reading only when it changes</span><span lang="th">แสดงค่าเฉพาะตอนที่ค่าเปลี่ยน</span></h3>
+    <p lang="en">The variable <b>last</b> remembers the reading we showed. When the new reading is not equal to it, the program saves the new reading and shows it. While the reading stays the same, the display is left alone.</p>
+    <p lang="th">ตัวแปร <b>last</b> จำค่าที่แสดงไปครั้งล่าสุดไว้ ถ้าค่าใหม่ไม่เท่ากับค่านี้ โปรแกรมจะเก็บค่าใหม่ไว้แล้วแสดงบนหน้าจอ แต่ถ้าค่ายังเท่าเดิม โปรแกรมก็จะปล่อยหน้าจอไว้อย่างนั้น</p>
+  </div>
+</div>
+
+<h2 id="between"><span lang="en">is in between</span><span lang="th">มีค่าระหว่าง</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-math_in_between-en.png" width="329" height="48" alt="10 is in between 0 and 100 block" loading="lazy"><img lang="th" src="../img/blocks/b-math_in_between-th.png" width="312" height="48" alt="บล็อก 10 มีค่าระหว่าง 0 และ 100" loading="lazy"></div>
+<p lang="en">True when the first number is bigger than the low end and smaller than the high end. The ends themselves do not count: "100 is in between 0 and 100" is false.</p>
+<p lang="th">เป็นจริงเมื่อตัวเลขแรกมากกว่าค่าขอบล่าง และน้อยกว่าค่าขอบบน ส่วนค่าที่เท่ากับขอบพอดีจะไม่นับ “100 มีค่าระหว่าง 0 และ 100” จึงเป็นเท็จ</p>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-logic-between-en.png" width="556" height="369" alt="to start, forever: if sensor 1 is in between 300 and 700, beep; wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-logic-between-th.png" width="551" height="369" alt="กำหนด start วนซ้ำตลอด: ถ้า เซ็นเซอร์ 1 มีค่าระหว่าง 300 และ 700 ส่งเสียงบี๊บ รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Beep in the middle range</span><span lang="th">ส่งเสียงเมื่อค่าอยู่ช่วงกลาง</span></h3>
+    <p lang="en">The board beeps once a second while the reading of port 1 is between 300 and 700. Turn a knob on port 1 and listen for where the beeping starts and stops.</p>
+    <p lang="th">บอร์ดส่งเสียงบี๊บวินาทีละครั้ง ตลอดเวลาที่ค่าจากพอร์ต 1 อยู่ระหว่าง 300 ถึง 700 ลองหมุนปุ่มหมุนที่ต่อกับพอร์ต 1 แล้วฟังดูว่าเสียงเริ่มดังและหยุดดังที่ตำแหน่งไหน</p>
+  </div>
+</div>
+<p lang="en">To include the ends, build it from two comparisons instead: (sensor 1 ≥ 300) <a href="../logic/and-or-not.html">and</a> (sensor 1 ≤ 700).</p>
+<p lang="th">ถ้าอยากให้นับค่าที่ขอบด้วย ให้ใช้บล็อกเปรียบเทียบสองบล็อกมาต่อกันด้วยบล็อก “<a href="../logic/and-or-not.html">และ</a>” แทน คือ (เซ็นเซอร์ 1 ≥ 300) และ (เซ็นเซอร์ 1 ≤ 700)</p>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">"sensor 1 = 500" is almost never true</span><span lang="th">“เซ็นเซอร์ 1 = 500” แทบไม่เคยเป็นจริง</span></h3>
+<p lang="en">Sensor readings are raw and move around a little, so the reading can jump from 498 to 503 without ever being exactly 500. Use &gt; or &lt; with sensor readings.</p>
+<p lang="th">ค่าจากเซ็นเซอร์เป็นค่าดิบที่ขยับขึ้นลงนิดหน่อยอยู่ตลอด ค่าที่อ่านได้อาจกระโดดจาก 498 ไป 503 โดยไม่เคยเป็น 500 พอดีเลย เวลาเปรียบเทียบค่าจากเซ็นเซอร์ เราจึงควรใช้ &gt; หรือ &lt;</p>
+<h3><span lang="en">Two decimals that should be equal are not</span><span lang="th">ทศนิยมที่น่าจะเท่ากันกลับไม่เท่ากัน</span></h3>
+<p lang="en">The board keeps decimals to a limited accuracy, and "=" compares exactly. So (0.1 + 0.2) = 0.3 can be false. With decimals, check a small range instead of one exact value.</p>
+<p lang="th">บอร์ดเก็บเลขทศนิยมได้ละเอียดแค่ระดับหนึ่ง แต่บล็อก = เทียบกันแบบต้องตรงทุกหลัก (0.1 + 0.2) = 0.3 จึงอาจเป็นเท็จได้ ถ้าใช้ทศนิยม ให้ตรวจว่าค่าอยู่ในช่วงแคบ ๆ แทนที่จะเทียบให้ตรงกับค่าเดียว</p>
+<h3><span lang="en">It triggers the wrong way round</span><span lang="th">ทำงานกลับด้านกับที่ตั้งใจ</span></h3>
+<p lang="en">Check the sign. "sensor 1 &gt; 500" and "sensor 1 &lt; 500" do opposite things. Also check that the number sits inside the range the sensor really reads. See <a href="../sensing/sensor.html">choosing a threshold</a>.</p>
+<p lang="th">ให้ตรวจเครื่องหมายก่อน เพราะ “เซ็นเซอร์ 1 &gt; 500” กับ “เซ็นเซอร์ 1 &lt; 500” ทำงานตรงกันข้ามกัน แล้วตรวจด้วยว่าตัวเลขที่ใช้อยู่ในช่วงที่เซ็นเซอร์อ่านได้จริงหรือไม่ ดูเพิ่มได้ที่<a href="../sensing/sensor.html">การเลือกค่าเกณฑ์</a></p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>( sensor1 &lt; 500 )</code> · <code>not ( a = b )</code> · <code>(x &gt; 0) and (x &lt; 100)</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../logic/and-or-not.html"><span lang="en">and, or, not</span><span lang="th">และ หรือ ไม่</span></a></li>
+  <li><a href="../logic/if.html"><span lang="en">if do</span><span lang="th">ถ้า ทำ</span></a></li>
+  <li><a href="../logic.html"><span lang="en">All Logic blocks</span><span lang="th">บล็อกตรรกะทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

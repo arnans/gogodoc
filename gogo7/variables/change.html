@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>increase / decrease by · GoGo Board 7</title>
+<meta name="claude:search" content="The increase by and decrease by blocks of GoGo Code for the GoGo Board 7: counting button presses and counting down, as example programs drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The increase by and decrease by blocks of GoGo Code for the GoGo Board 7: counting button presses and counting down, as example programs drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#a53a6f"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a><ul><li><a href="../variables/set.html"><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></a></li><li><a href="../variables/change.html" aria-current="page"><span lang="en">increase / decrease by</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ</span></a></li></ul></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../variables.html"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a><span aria-hidden="true">›</span><span><span lang="en">increase / decrease by</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ</span></span></nav><h1><span lang="en">increase / decrease by</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-variable_increase_by-en.png" width="284" height="64" alt="increase my variable by 1 block" loading="lazy"><img lang="th" src="../img/blocks/b-variable_increase_by-th.png" width="279" height="64" alt="บล็อก เพิ่มค่า my variable ทีละ 1" loading="lazy"></div>
+<p class="lead" lang="en">Adds a number to a variable. It is the block for counting: each time it runs, the variable goes up by 1, or by the number we type in.</p>
+<p class="lead" lang="th">บล็อกนี้บวกตัวเลขเพิ่มเข้าไปในตัวแปร เราจึงใช้บล็อกนี้นับ ทุกครั้งที่บล็อกทำงาน ค่าในตัวแปรจะเพิ่มขึ้น 1 หรือเพิ่มตามตัวเลขที่เราใส่ไว้</p>
+
+<h2 id="decrease"><span lang="en">Its partner: decrease by</span><span lang="th">บล็อกคู่กัน: ลดค่า ทีละ</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-variable_decrease_by-en.png" width="289" height="64" alt="decrease my variable by 1 block" loading="lazy"><img lang="th" src="../img/blocks/b-variable_decrease_by-th.png" width="273" height="64" alt="บล็อก ลดค่า my variable ทีละ 1" loading="lazy"></div>
+<p lang="en">Takes a number away from a variable, for counting down. The value can go below 0.</p>
+<p lang="th">บล็อกนี้ลบตัวเลขออกจากตัวแปร ใช้นับถอยหลัง และค่าในตัวแปรลดลงจนต่ำกว่า 0 ได้ด้วย</p>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-variables-count-en.png" width="326" height="457" alt="to start: set count to 0, show number count; forever: if switch 1 just pressed do one time: increase count by 1, show number count" loading="lazy"><img lang="th" src="../img/blocks/ex-variables-count-th.png" width="325" height="457" alt="กำหนด start: กำหนดค่า count เป็น 0 แสดงตัวเลข count วนซ้ำตลอด: ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ เพิ่มค่า count ทีละ 1 แสดงตัวเลข count ครั้งเดียว" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Count button presses</span><span lang="th">นับจำนวนครั้งที่กดปุ่ม</span></h3>
+    <p lang="en">Each press of the button on sensor port 1 adds 1 to <b>count</b>, and the display shows the new total. Holding the button down counts only once, because "if switch just pressed" runs at the moment the button goes down.</p>
+    <p lang="th">ทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 1 ค่าใน <b>count</b> จะเพิ่มขึ้น 1 แล้วหน้าจอก็แสดงยอดรวมใหม่ ถ้ากดปุ่มค้างไว้ โปรแกรมจะนับแค่ครั้งเดียว เพราะบล็อก "ถ้าสวิทช์พึ่งจะถูกกด" ทำงานเฉพาะตอนที่เริ่มกดปุ่ม</p>
+    <p lang="en">The display shows 1.0, 2.0 and so on, because "show number" shows one decimal place.</p>
+    <p lang="th">หน้าจอจะแสดงเป็น 1.0, 2.0 ไปเรื่อย ๆ เพราะบล็อก "แสดงตัวเลข" แสดงทศนิยมหนึ่งตำแหน่งเสมอ</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-variables-countdown-en.png" width="335" height="473" alt="to start: set countdown to 10; repeat 10 times: show number countdown, wait 1000 ms, decrease countdown by 1; show number countdown; beep" loading="lazy"><img lang="th" src="../img/blocks/ex-variables-countdown-th.png" width="321" height="473" alt="กำหนด start: กำหนดค่า countdown เป็น 10 ทำซ้ำ 10 ครั้ง: แสดงตัวเลข countdown รอ 1000 มิลลิวินาที ลดค่า countdown ทีละ 1 แสดงตัวเลข countdown ส่งเสียงบี๊บ" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Count down from 10</span><span lang="th">นับถอยหลังจาก 10</span></h3>
+    <p lang="en">The display counts down from 10, one number a second. When it reaches 0, the board beeps. Try another starting number: change it in both the set block and the repeat block.</p>
+    <p lang="th">หน้าจอจะนับถอยหลังจาก 10 ลงไปทีละหนึ่งทุกวินาที พอถึง 0 บอร์ดก็ส่งเสียงบี๊บ ลองเปลี่ยนเลขเริ่มต้นดู แต่ต้องแก้ทั้งในบล็อกกำหนดค่าและในบล็อกทำซ้ำให้ตรงกันนะ</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">One press counts many times</span><span lang="th">กดครั้งเดียวแต่นับไปหลายครั้ง</span></h3>
+<p lang="en">The program uses "switch is pressed?" in an "if" inside "forever". The loop checks many times a second, so it counts again and again while the button is down. Use "if switch just pressed" as in the first example.</p>
+<p lang="th">สาเหตุคือโปรแกรมใช้บล็อก "สวิทช์ถูกกด?" ในบล็อก "ถ้า" ที่อยู่ในลูปวนซ้ำตลอด ลูปตรวจวินาทีละหลายครั้ง โปรแกรมจึงนับซ้ำไปเรื่อย ๆ ตลอดเวลาที่กดปุ่มค้างไว้ ให้ใช้บล็อก "ถ้าสวิทช์พึ่งจะถูกกด" แบบในตัวอย่างแรกแทน</p>
+<h3><span lang="en">The count never goes past 1</span><span lang="th">นับไปได้ไม่เกิน 1</span></h3>
+<p lang="en">There is a "set … to 0" inside the loop, so the count goes back to 0 on every round. Move it before the loop.</p>
+<p lang="th">สาเหตุคือมีบล็อก "กำหนดค่า … เป็น 0" อยู่ในลูป ตัวนับจึงกลับเป็น 0 ทุกรอบ ให้ย้ายบล็อกนี้ไปไว้ก่อนเข้าลูป</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>set my_variable my_variable + 1</code> · <code>set my_variable my_variable - 1</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../variables/set.html"><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></a></li>
+  <li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li>
+  <li><a href="../variables.html"><span lang="en">All Variables blocks</span><span lang="th">บล็อกตัวแปรทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

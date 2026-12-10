@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>map and constrain · GoGo Board 7</title>
+<meta name="claude:search" content="The map and constrain blocks of GoGo Code for the GoGo Board 7: turning a sensor reading into a motor power, keeping a number inside its limits, two examples drawn as blocks, and why a motor never reaches full speed. English and Thai.">
+<meta name="description" content="The map and constrain blocks of GoGo Code for the GoGo Board 7: turning a sensor reading into a motor power, keeping a number inside its limits, two examples drawn as blocks, and why a motor never reaches full speed. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3aa5a5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a><ul><li><a href="../math/arithmetic.html">+ − * /</a></li><li><a href="../math/random.html"><span lang="en">pick random</span><span lang="th">สุ่มตัวเลขจาก</span></a></li><li><a href="../math/remainder.html"><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></a></li><li><a href="../math/map-constrain.html" aria-current="page"><span lang="en">map and constrain</span><span lang="th">map และ constrain</span></a></li></ul></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../math.html"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a><span aria-hidden="true">›</span><span><span lang="en">map and constrain</span><span lang="th">map และ constrain</span></span></nav><h1><span lang="en">map and constrain</span><span lang="th">map และ constrain</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-math_map-en.png" width="538" height="48" alt="map 500 from low 0 high 1023 to low 0 high 100 block" loading="lazy"><img lang="th" src="../img/blocks/b-math_map-th.png" width="538" height="48" alt="บล็อก map 500 from low 0 high 1023 to low 0 high 100" loading="lazy"></div>
+<p class="lead" lang="en">"map" converts a number from one range to another, for example a sensor reading from 0–1023 into a power from 0–100. "constrain" keeps a number between two limits.</p>
+<p class="lead" lang="th">บล็อก map ใช้แปลงตัวเลขจากช่วงหนึ่งไปเป็นอีกช่วงหนึ่ง เช่น แปลงค่าจากเซ็นเซอร์ที่อยู่ในช่วง 0 ถึง 1023 ให้เป็นกำลังมอเตอร์ในช่วง 0 ถึง 100 ส่วนบล็อก constrain ใช้จำกัดตัวเลขให้อยู่ระหว่างสองค่า</p>
+
+<h2><span lang="en">The slots of map</span><span lang="th">ช่องต่าง ๆ ของบล็อก map</span></h2>
+<dl class="vals">
+  <dt><span lang="en">map</span><span lang="th">map</span></dt>
+  <dd><span lang="en">The number to convert, usually a sensor block.</span><span lang="th">ตัวเลขที่ต้องการแปลง ส่วนใหญ่มักใส่บล็อกเซ็นเซอร์</span></dd>
+  <dt><span lang="en">from low, high</span><span lang="th">from low, high</span></dt>
+  <dd><span lang="en">The range the number comes from. For a sensor port, 0 and 1023.</span><span lang="th">ช่วงเดิมของตัวเลข ถ้าเป็นค่าจากพอร์ตเซ็นเซอร์ก็ใส่ 0 กับ 1023</span></dd>
+  <dt><span lang="en">to low, high</span><span lang="th">to low, high</span></dt>
+  <dd><span lang="en">The range we want. A reading halfway between 0 and 1023 comes out about halfway between these two.</span><span lang="th">ช่วงที่เราต้องการ ถ้าค่าที่อ่านได้อยู่กึ่งกลางระหว่าง 0 ถึง 1023 ผลที่ได้ก็จะอยู่ประมาณกึ่งกลางของช่วงนี้ด้วย</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-math-map-en.png" width="801" height="385" alt="to start: talk to output 1; turn on; forever: set power (map sensor 1 from low 0 high 1023 to low 0 high 100), wait 50 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-math-map-th.png" width="831" height="385" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้เปิด วนซ้ำตลอด: ตั้งค่าพลังงาน (map เซ็นเซอร์ 1 from low 0 high 1023 to low 0 high 100) รอ 50 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A knob for the motor's speed</span><span lang="th">ปุ่มหมุนปรับความเร็วมอเตอร์</span></h3>
+    <p lang="en">Plug a knob into sensor port 1 and a motor into output 1. Turning the knob from one end to the other changes the power from 0 to 100, so the motor goes from stopped to full speed.</p>
+    <p lang="th">เสียบปุ่มหมุนที่พอร์ตเซ็นเซอร์ 1 แล้วต่อมอเตอร์เข้าที่เอาต์พุต 1 เมื่อหมุนปุ่มจากสุดด้านหนึ่งไปจนสุดอีกด้านหนึ่ง กำลังมอเตอร์ก็จะเปลี่ยนจาก 0 ไปถึง 100 มอเตอร์จึงหมุนตั้งแต่หยุดนิ่งไปจนถึงเร็วสุด</p>
+    <p lang="en">Try swapping 0 and 100 in the "to" slots: the knob then works the other way round.</p>
+    <p lang="th">ลองสลับเลข 0 กับ 100 ในช่อง to ดู ปุ่มหมุนก็จะทำงานกลับด้าน</p>
+  </div>
+</div>
+
+<h2 id="constrain"><span lang="en">constrain</span><span lang="th">constrain</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-math_constrain-en.png" width="355" height="48" alt="constrain 125 between 0 and 100 block" loading="lazy"><img lang="th" src="../img/blocks/b-math_constrain-th.png" width="355" height="48" alt="บล็อก constrain 125 between 0 and 100" loading="lazy"></div>
+<p lang="en">Gives back the number itself when it is between the two limits. A number below the low limit gives the low limit, and one above the high limit gives the high limit: "constrain 125 between 0 and 100" gives 100.</p>
+<p lang="th">ถ้าตัวเลขอยู่ระหว่างสองค่าที่กำหนด บล็อกนี้ก็ให้ผลเป็นตัวเลขนั้นเลย ถ้าต่ำกว่าค่าล่างก็จะได้ค่าล่าง และถ้าสูงกว่าค่าบนก็จะได้ค่าบน “constrain 125 between 0 and 100” จึงได้ 100</p>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-math-constrain-en.png" width="723" height="393" alt="to start: talk to output 1; turn on; forever: set power (constrain (sensor 1 / 5) between 0 and 100), wait 50 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-math-constrain-th.png" width="753" height="393" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้เปิด วนซ้ำตลอด: ตั้งค่าพลังงาน (constrain (เซ็นเซอร์ 1 / 5) between 0 and 100) รอ 50 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Full power sooner</span><span lang="th">ให้ถึงกำลังเต็มเร็วขึ้น</span></h3>
+    <p lang="en">Here the power is the reading divided by 5, so the motor reaches full power at a reading of 500. Above that, the result would go past 100 (a reading of 750 gives 150), but constrain holds it at 100.</p>
+    <p lang="th">ในตัวอย่างนี้ กำลังมอเตอร์คือค่าที่อ่านได้หารด้วย 5 มอเตอร์จึงได้กำลังเต็มตั้งแต่อ่านค่าได้ 500 ถ้าค่าสูงกว่านั้น ผลหารจะเกิน 100 เช่น ค่า 750 ได้ 150 แต่บล็อก constrain จะจำกัดไว้ที่ 100</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The motor never reaches full speed</span><span lang="th">มอเตอร์หมุนไม่ถึงความเร็วสุด</span></h3>
+<p lang="en">The "from" range is wider than what the sensor really reads. If the knob only reaches 900, a reading of 900 maps to less than 100. Watch the live reading at both ends, and use those numbers as "from low" and "from high". If the reading can then go outside that range, put the map inside constrain.</p>
+<p lang="th">สาเหตุคือช่วง from กว้างกว่าค่าที่เซ็นเซอร์อ่านได้จริง เช่น ถ้าหมุนปุ่มได้สูงสุดแค่ 900 ค่า 900 ก็จะแปลงได้ไม่ถึง 100 ให้ดูค่าที่บอร์ดอ่านได้ตอนหมุนไปสุดแต่ละด้าน แล้วนำตัวเลขนั้นมาใส่ในช่อง from low และ from high และถ้าค่าที่อ่านได้มีโอกาสหลุดออกนอกช่วงนี้ ก็ให้นำบล็อก map ไปใส่ไว้ใน constrain อีกชั้นหนึ่ง</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>map sensor1 0 1023 0 100</code> · <code>constrain 125 0 100</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li>
+  <li><a href="../math/arithmetic.html"><span lang="en">+ − * /</span><span lang="th">+ − * /</span></a></li>
+  <li><a href="../math.html"><span lang="en">All Math blocks</span><span lang="th">บล็อกคณิตศาสตร์ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

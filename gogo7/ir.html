@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IR Control · GoGo Board 7</title>
+<meta name="claude:search" content="The IR Control blocks of the GoGo Board 7 in GoGo Code: reading an infrared remote, where the IR receiver is on the board, and the IR Data blocks that need firmware 4.0. A card for every block, in English and Thai.">
+<meta name="description" content="The IR Control blocks of the GoGo Board 7 in GoGo Code: reading an infrared remote, where the IR receiver is on the board, and the IR Data blocks that need firmware 4.0. A card for every block, in English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#f4511e"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e" aria-current="page"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a><ul><li><a href="ir/remote.html"><span lang="en">reading a remote</span><span lang="th">อ่านค่าจากรีโมต</span></a></li></ul></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></span></nav><p><span class="chip"><i class="fa fa-feed" aria-hidden="true"></i> <span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></span></p>
+<h1><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></h1>
+<p class="lead" lang="en">IR Control blocks let an infrared remote control, like the one for a TV or an air conditioner, steer our program. Each button on the remote sends its own number, and our program decides what to do with it.</p>
+<p class="lead" lang="th">บล็อกหมวดรีโมตคอนโทรลช่วยให้เราใช้รีโมตอินฟราเรด แบบเดียวกับรีโมตทีวีหรือรีโมตแอร์ มาสั่งงานโปรแกรมได้ ปุ่มแต่ละปุ่มบนรีโมตจะส่งตัวเลขประจำปุ่มออกมา แล้วโปรแกรมของเราก็เลือกได้ว่าจะทำอะไรเมื่อได้รับตัวเลขนั้น</p>
+
+<h2 id="board"><span lang="en">Where the infrared parts are</span><span lang="th">ตัวรับและตัวส่งอินฟราเรดอยู่ตรงไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with its infrared receiver and transmitter numbered">
+    <a class="mk" href="#remote" style="left:38%;top:75.4%" aria-label="1">1</a>
+    <a class="mk" href="#data" style="left:81.4%;top:33.6%" aria-label="2">2</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Infrared receiver</span><span lang="th">ตัวรับอินฟราเรด</span></b>
+      <span lang="en">Below the screen, on the left. Point the remote at it.</span><span lang="th">อยู่ใต้หน้าจอทางซ้าย เวลากดรีโมตให้หันรีโมตมาทางนี้</span></div></li>
+    <li><div><b><span lang="en">Infrared transmitter</span><span lang="th">ตัวส่งอินฟราเรด</span></b>
+      <span lang="en">Above the joystick. Programs can use it with firmware 4.0 or newer.</span><span lang="th">อยู่เหนือจอยสติก โปรแกรมจะใช้ตัวส่งนี้ได้เมื่อบอร์ดใช้เฟิร์มแวร์ 4.0 ขึ้นไป</span></div></li>
+  </ol>
+</div>
+
+<h2 id="remote"><span lang="en">IR Remote</span><span lang="th">รีโมตอินฟราเรด</span></h2>
+<div class="cards">
+  <a class="card" href="ir/remote.html"><div class="pic"><img lang="en" src="img/blocks/b-input__output__storage_new_ir-en.png" width="172" height="48" alt="new infrared?" loading="lazy"><img lang="th" src="img/blocks/b-input__output__storage_new_ir-th.png" width="188" height="48" alt="มีอินฟราเรดใหม่?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">new infrared?</span><span lang="th">มีอินฟราเรดใหม่?</span></b><span lang="en">True when a new signal has come from the remote.</span><span lang="th">เป็นจริงเมื่อมีสัญญาณใหม่จากรีโมตเข้ามา</span></div></a>
+  <a class="card" href="ir/remote.html#value"><div class="pic"><img lang="en" src="img/blocks/b-input__output__storage_get_ir-en.png" width="140" height="48" alt="get infrared" loading="lazy"><img lang="th" src="img/blocks/b-input__output__storage_get_ir-th.png" width="144" height="48" alt="ค่าอินฟราเรด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get infrared</span><span lang="th">ค่าอินฟราเรด</span></b><span lang="en">The number of the last button pressed on the remote.</span><span lang="th">ตัวเลขของปุ่มล่าสุดที่กดบนรีโมต</span></div></a>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_send_code-en.png" width="178" height="64" alt="send IR code 1" loading="lazy"><img lang="th" src="img/blocks/b-ir_send_code-th.png" width="197" height="64" alt="ส่งรหัสอินฟราเรด 1" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">send IR code</span><span lang="th">ส่งรหัสอินฟราเรด</span></b><span lang="en">Sends a remote-control code, 0 to 255, from the board's transmitter. Needs firmware 4.0 or newer.</span><span lang="th">ส่งรหัสรีโมต (0 ถึง 255) ออกทางตัวส่งอินฟราเรดของบอร์ด ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป</span></div></div>
+</div>
+
+<h2 id="data"><span lang="en">IR Data</span><span lang="th">ข้อมูลอินฟราเรด</span></h2>
+<p lang="en">These blocks send values from one board to boards nearby, over infrared. They need firmware 4.0 or newer, and the editor shows them only for a board with that firmware.</p>
+<p lang="th">บล็อกกลุ่มนี้ใช้ส่งค่าผ่านอินฟราเรดจากบอร์ดหนึ่งไปยังบอร์ดอื่นที่อยู่ใกล้ ๆ ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป และ GoGo Code จะแสดงบล็อกเหล่านี้เฉพาะเมื่อบอร์ดใช้เฟิร์มแวร์นั้น</p>
+<div class="cards">
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_set_channel-en.png" width="186" height="64" alt="set IR channel 0" loading="lazy"><img lang="th" src="img/blocks/b-ir_set_channel-th.png" width="197" height="64" alt="ตั้งช่องอินฟราเรด 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set IR channel</span><span lang="th">ตั้งช่องอินฟราเรด</span></b><span lang="en">Chooses the channel, 0 to 255, for publish and subscribe.</span><span lang="th">เลือกช่อง 0 ถึง 255 ที่ใช้ส่งและติดตามข้อความ</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_transmit_range-en.png" width="281" height="64" alt="set IR range 30 cm (0 = max)" loading="lazy"><img lang="th" src="img/blocks/b-ir_transmit_range-th.png" width="331" height="64" alt="ตั้งระยะอินฟราเรด 30 ซม. (0 = ไกลสุด)" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set IR range</span><span lang="th">ตั้งระยะอินฟราเรด</span></b><span lang="en">Limits how far the signal reaches, in centimetres. 0 means as far as it can.</span><span lang="th">จำกัดระยะที่สัญญาณส่งไปถึง หน่วยเป็นเซนติเมตร ถ้าใส่ 0 จะส่งได้ไกลที่สุด</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_publish-en.png" width="296" height="64" alt="publish value (empty text) to IR topic" loading="lazy"><img lang="th" src="img/blocks/b-ir_publish-th.png" width="308" height="64" alt="ส่งค่า (ข้อความว่าง) ไปยังหัวข้ออินฟราเรด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">publish value to IR topic</span><span lang="th">ส่งค่า ไปยังหัวข้ออินฟราเรด</span></b><span lang="en">Sends a piece of text to nearby boards under a topic name. The text can be at most 13 bytes.</span><span lang="th">ส่งข้อความไปยังบอร์ดที่อยู่ใกล้ ๆ โดยระบุชื่อหัวข้อไว้ ข้อความยาวได้ไม่เกิน 13 ไบต์</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_publish-2-en.png" width="296" height="64" alt="publish value 1 to IR topic" loading="lazy"><img lang="th" src="img/blocks/b-ir_publish-2-th.png" width="308" height="64" alt="ส่งค่า 1 ไปยังหัวข้ออินฟราเรด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">publish value 1 to IR topic</span><span lang="th">ส่งค่า 1 ไปยังหัวข้ออินฟราเรด</span></b><span lang="en">The same, with a number.</span><span lang="th">เหมือนบล็อกก่อนหน้า แต่ส่งเป็นตัวเลข</span></div></div>
+  <div class="card"><div class="pic"><img lang="en" src="img/blocks/b-ir_subscribe-en.png" width="380" height="129" alt="subscribe to IR topic with IR message do" loading="lazy"><img lang="th" src="img/blocks/b-ir_subscribe-th.png" width="423" height="129" alt="ติดตามหัวข้ออินฟราเรด ด้วย ข้อความอินฟราเรด ทำ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">subscribe to IR topic</span><span lang="th">ติดตามหัวข้ออินฟราเรด</span></b><span lang="en">Runs its blocks when a message arrives under the topic. Drag out the "IR message" pill to use the value inside it.</span><span lang="th">เมื่อมีข้อความส่งมาในหัวข้อนี้ ก็จะทำบล็อกข้างใน ถ้าอยากใช้ค่าที่ได้รับ ให้ลากป้าย "ข้อความอินฟราเรด" ออกมาใช้</span></div></div>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">The board understands <b>NEC</b> remotes only. Sony remotes do not work.</span><span lang="th">บอร์ดอ่านสัญญาณได้เฉพาะรีโมตแบบ <b>NEC</b> เท่านั้น ส่วนรีโมตของ Sony ใช้ไม่ได้</span></li>
+  <li><span lang="en">Button code <b>149</b> is kept for the board itself: it starts and stops the program, and our program never sees it.</span><span lang="th">รหัสปุ่ม <b>149</b> สงวนไว้ให้บอร์ดใช้เริ่มและหยุดโปรแกรม โปรแกรมของเราจึงไม่ได้รับรหัสนี้เลย</span></li>
+  <li><span lang="en">"get infrared" goes back to 0 half a second after the last signal. Read it as soon as "new infrared?" is true.</span><span lang="th">"ค่าอินฟราเรด" จะกลับเป็น 0 เมื่อผ่านไปครึ่งวินาทีหลังสัญญาณล่าสุด เราจึงควรอ่านค่าทันทีที่ "มีอินฟราเรดใหม่?" เป็นจริง</span></li>
+  <li><span lang="en">Holding a button down sends its number again and again.</span><span lang="th">ถ้ากดปุ่มค้างไว้ รีโมตจะส่งตัวเลขของปุ่มนั้นซ้ำไปเรื่อย ๆ</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

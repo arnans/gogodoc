@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>to start · GoGo Board 7</title>
+<meta name="claude:search" content="The to start block of GoGo Code for the GoGo Board 7: the main program that runs when we press Run, why loose blocks do not run, and how naming it autorun starts the program when the board is switched on. English and Thai.">
+<meta name="description" content="The to start block of GoGo Code for the GoGo Board 7: the main program that runs when we press Run, why loose blocks do not run, and how naming it autorun starts the program when the board is switched on. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#933aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><ul><li><a href="../procedures/start.html" aria-current="page"><span lang="en">to start</span><span lang="th">กำหนด start</span></a></li><li><a href="../procedures/make.html"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li><li><a href="../procedures/return.html"><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></a></li><li><a href="../procedures/define.html"><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></a></li></ul></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../procedures.html"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><span aria-hidden="true">›</span><span><span lang="en">to start</span><span lang="th">กำหนด start</span></span></nav><h1><span lang="en">to start</span><span lang="th">กำหนด start</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/ex-procedures-start-en.png" width="168" height="153" alt="to start block with a beep block inside" loading="lazy"><img lang="th" src="../img/blocks/ex-procedures-start-th.png" width="168" height="153" alt="บล็อก กำหนด start ที่มีบล็อกส่งเสียงบี๊บอยู่ข้างใน" loading="lazy"></div>
+<p class="lead" lang="en">The main program. When we press Run, the board runs the blocks inside "to start", from top to bottom.</p>
+<p class="lead" lang="th">บล็อกนี้คือโปรแกรมหลักของเรา เมื่อกดรัน บอร์ดจะทำงานตามบล็อกที่อยู่ใน "กำหนด start" ไล่จากบนลงล่าง</p>
+
+<h2><span lang="en">Where it comes from</span><span lang="th">บล็อกนี้มาจากไหน</span></h2>
+<p lang="en">A new project already has "to start" on the workspace, so it is not in any category. It cannot be deleted. We build our program by snapping blocks inside it.</p>
+<p lang="th">"กำหนด start" วางรออยู่ในพื้นที่ทำงานตั้งแต่สร้างโปรเจกต์ใหม่ จึงไม่ได้อยู่ในหมวดไหนเลย และลบทิ้งไม่ได้ด้วย เราเขียนโปรแกรมด้วยการต่อบล็อกเข้าไปข้างในบล็อกนี้</p>
+<ul>
+  <li><span lang="en">Only blocks attached to "to start", or to a procedure, run. A stack that sits on its own is left out of the program.</span><span lang="th">บล็อกที่จะทำงานได้ต้องต่ออยู่กับ "กำหนด start" หรือกับกระบวนการ ส่วนชุดบล็อกที่วางแยกไว้เฉย ๆ จะไม่ได้อยู่ในโปรแกรม</span></li>
+  <li><span lang="en">Event blocks such as "when … do" and "run in background" are the exception: they sit on their own and still run.</span><span lang="th">ข้อยกเว้นคือบล็อกเหตุการณ์ เช่น "when … do" และ "run in background" (ทำงานเบื้องหลัง) บล็อกเหล่านี้วางแยกไว้ต่างหากได้ และยังทำงานตามปกติ</span></li>
+  <li><span lang="en">When the last block inside has run, the program ends and the board turns its motors off, unless a background block is still running.</span><span lang="th">เมื่อบล็อกสุดท้ายข้างในทำงานเสร็จ โปรแกรมก็จบ และบอร์ดจะปิดมอเตอร์ทั้งหมด เว้นแต่ยังมีบล็อกที่ทำงานเบื้องหลังอยู่</span></li>
+</ul>
+
+<h2 id="autorun"><span lang="en">Run on power-up: name it autorun</span><span lang="th">ให้โปรแกรมทำงานทันทีที่เปิดบอร์ด: ตั้งชื่อว่า autorun</span></h2>
+<p lang="en">Click the word <b>start</b> and type <b>autorun</b>. After the next download, the board starts the program by itself about 1.2 seconds after it is switched on, without pressing Run.</p>
+<p lang="th">คลิกที่คำว่า <b>start</b> แล้วพิมพ์ <b>autorun</b> แทน พอดาวน์โหลดโปรแกรมครั้งต่อไปแล้ว เมื่อเปิดบอร์ดได้ราว 1.2 วินาที บอร์ดจะเริ่มรันโปรแกรมเองโดยไม่ต้องกดรัน</p>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-procedures-autorun-en.png" width="221" height="281" alt="to autorun, forever: beep, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-procedures-autorun-th.png" width="256" height="281" alt="กำหนด autorun วนซ้ำตลอด: ส่งเสียงบี๊บ รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A board that beeps when switched on</span><span lang="th">เปิดบอร์ดแล้วส่งเสียงบี๊บเอง</span></h3>
+    <p lang="en">Download this program, switch the board off, and switch it on again. It starts beeping once a second without the computer.</p>
+    <p lang="th">ดาวน์โหลดโปรแกรมนี้ลงบอร์ด แล้วลองปิดและเปิดบอร์ดใหม่ บอร์ดจะเริ่มส่งเสียงบี๊บวินาทีละครั้งได้เอง โดยไม่ต้องต่อคอมพิวเตอร์</p>
+  </div>
+</div>
+<div class="note">
+  <p lang="en"><b>Every download changes this setting.</b> If the main program is named autorun, the download turns auto-run on. With any other name, it turns auto-run off. The setting can also be changed on the board's Status &amp; Settings screen.</p>
+  <p lang="th"><b>ทุกครั้งที่ดาวน์โหลด ค่านี้จะเปลี่ยนไปด้วย</b> ถ้าโปรแกรมหลักชื่อ autorun การดาวน์โหลดจะเปิด auto-run ให้ แต่ถ้าใช้ชื่ออื่นก็จะปิด auto-run นอกจากนี้ เรายังเปิดหรือปิดค่านี้เองได้ที่หน้าจอ Status &amp; Settings บนบอร์ด</p>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">Some blocks do nothing</span><span lang="th">บล็อกบางส่วนไม่ทำงาน</span></h3>
+<p lang="en">They are not attached to "to start". Drag the stack until it snaps inside.</p>
+<p lang="th">เป็นเพราะบล็อกเหล่านั้นไม่ได้ต่ออยู่กับ "กำหนด start" ให้ลากชุดบล็อกไปวางข้างในจนติดเข้าที่</p>
+<h3><span lang="en">The program runs once and stops</span><span lang="th">โปรแกรมทำงานครั้งเดียวแล้วหยุด</span></h3>
+<p lang="en">Without a loop, the blocks run once and the program ends. A sensor check sees only the value at that one moment. Put the blocks inside "forever".</p>
+<p lang="th">ถ้าไม่มีลูป บล็อกจะทำงานรอบเดียวแล้วโปรแกรมก็จบ บล็อกที่ตรวจเซ็นเซอร์จึงเห็นแค่ค่าตอนนั้นตอนเดียว ให้วางบล็อกไว้ใน "วนซ้ำตลอด"</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>to start</code> … <code>end</code></p>
+  <p lang="en">The main program always comes first in the code, so it is the one the board runs.</p>
+  <p lang="th">ในโค้ด โปรแกรมหลักจะอยู่ก่อนเสมอ บอร์ดจึงรันโปรแกรมนี้</p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../procedures/make.html"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li>
+  <li><a href="../procedures.html"><span lang="en">All Procedures blocks</span><span lang="th">บล็อกกระบวนการทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen, joystick and lights · GoGo Board 7</title>
+<meta name="claude:search" content="The GoGo Board 7's colour screen and its nine built-in screens, the 5-way joystick, the Run LEDs A, B and C, the light at every port, the buzzer, the microphone and the IR transmitter.">
+<meta name="description" content="The GoGo Board 7's colour screen and its nine built-in screens, the 5-way joystick, the Run LEDs A, B and C, the light at every port, the buzzer, the microphone and the IR transmitter.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><ul><li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li><li><a href="../hardware/power-usb.html"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li><li><a href="../hardware/screen.html" aria-current="page"><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></a></li><li><a href="../hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li></ul></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><span aria-hidden="true">›</span><span><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></span></nav><h1><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></h1>
+<p class="lead" lang="en">We can use the board without writing any code. The screen and joystick let us read sensors and switch motors on straight from the board, and the lights tell us what the board is doing.</p>
+<p class="lead" lang="th">เราใช้บอร์ดได้เลยโดยไม่ต้องเขียนโปรแกรม เพราะดูค่าเซ็นเซอร์และสั่งมอเตอร์ได้จากหน้าจอกับจอยสติกบนบอร์ดโดยตรง ส่วนไฟต่าง ๆ ก็บอกให้รู้ว่าบอร์ดกำลังทำอะไรอยู่</p>
+
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the screen, joystick, Run LEDs and microphone marked">
+    <a class="mk" href="#screen" style="left:54.9%;top:50.4%">1</a>
+    <a class="mk" href="#joystick" style="left:84%;top:49.4%">2</a>
+    <a class="mk" href="#leds" style="left:52.5%;top:20%">3</a>
+    <a class="mk" href="#port-lights" style="left:57.4%;top:12.6%">4</a>
+    <a class="mk" href="#sound" style="left:52.2%;top:29.7%">5</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Screen</span><span lang="th">หน้าจอ</span></b><span lang="en">1.8-inch colour</span><span lang="th">จอสี 1.8 นิ้ว</span></div></li>
+    <li><div><b><span lang="en">Joystick</span><span lang="th">จอยสติก</span></b><span lang="en">Move and select</span><span lang="th">เลื่อนและเลือกเมนู</span></div></li>
+    <li><div><b><span lang="en">Run LEDs A, B, C</span><span lang="th">ไฟ A, B, C</span></b><span lang="en">Show a program is running</span><span lang="th">บอกว่าโปรแกรมกำลังทำงาน</span></div></li>
+    <li><div><b><span lang="en">Port lights</span><span lang="th">ไฟข้างพอร์ต</span></b><span lang="en">One at every port</span><span lang="th">มีอยู่ทุกพอร์ต</span></div></li>
+    <li><div><b><span lang="en">Microphone hole</span><span lang="th">รูไมโครโฟน</span></b><span lang="en">Under Run LED B</span><span lang="th">อยู่ใต้ไฟ B</span></div></li>
+  </ol>
+</div>
+
+<h2 id="screen"><span lang="en">The screen</span><span lang="th">หน้าจอ</span></h2>
+<p lang="en">A 1.8-inch colour screen in the middle of the board. When the board starts it shows the GoGo logo. Our programs can show text, numbers and pictures on it with the <a href="../display.html">Built-in Display</a> blocks.</p>
+<p lang="th">หน้าจอสีขนาด 1.8 นิ้วอยู่ตรงกลางบอร์ด ตอนเปิดบอร์ดจะเห็นโลโก้ GoGo ขึ้นมาก่อน และในโปรแกรม เราใช้บล็อกหมวด<a href="../display.html">หน้าจอ</a>แสดงข้อความ ตัวเลข และรูปภาพบนจอนี้ได้</p>
+
+<h3 id="menus"><span lang="en">The board's own screens</span><span lang="th">หน้าจอเมนูบนบอร์ด</span></h3>
+<p lang="en">Push the joystick left or right to move between screens, and press it to choose.</p>
+<p lang="th">โยกจอยสติกไปทางซ้ายหรือขวาเพื่อเปลี่ยนหน้าจอ แล้วกดลงเพื่อเลือก</p>
+<dl class="vals">
+  <dt>Home</dt><dd><span lang="en">The GoGo logo, and whatever our program shows.</span><span lang="th">แสดงโลโก้ GoGo และสิ่งที่โปรแกรมของเราสั่งให้แสดง</span></dd>
+  <dt>Inputs</dt><dd><span lang="en">Live readings of sensor ports 1 to 4.</span><span lang="th">แสดงค่าที่อ่านได้จากพอร์ตเซ็นเซอร์ 1 ถึง 4 แบบสด ๆ</span></dd>
+  <dt>Outputs</dt><dd><span lang="en">Switch the motor ports on and off, and change their direction and power.</span><span lang="th">เปิดปิดพอร์ตมอเตอร์ เปลี่ยนทิศทางการหมุน และปรับกำลัง</span></dd>
+  <dt>Servo Motors</dt><dd><span lang="en">Set servo angles.</span><span lang="th">ตั้งมุมของเซอร์โว</span></dd>
+  <dt>Relay Control</dt><dd><span lang="en">Switch relays and change their power.</span><span lang="th">เปิดปิดรีเลย์และปรับกำลัง</span></dd>
+  <dt>Integrated Sensors</dt><dd><span lang="en">Readings from the sensors built into the board.</span><span lang="th">แสดงค่าจากเซ็นเซอร์ที่ติดมากับบอร์ด</span></dd>
+  <dt>Vernier</dt><dd><span lang="en">Pair and read Vernier sensors.</span><span lang="th">จับคู่และอ่านค่าเซ็นเซอร์ Vernier</span></dd>
+  <dt>Status &amp; Settings</dt><dd><span lang="en">Wi-Fi, firmware version, brightness, time zone, auto-run when switched on, and more.</span><span lang="th">ตั้งค่า Wi-Fi ดูรุ่นเฟิร์มแวร์ ปรับความสว่าง ตั้งเขตเวลา เปิดการรันอัตโนมัติเมื่อเปิดบอร์ด และอื่น ๆ</span></dd>
+  <dt>Run Program</dt><dd><span lang="en">Run and stop the program on the board.</span><span lang="th">สั่งรันและหยุดโปรแกรมที่อยู่ในบอร์ด</span></dd>
+</dl>
+<div class="note">
+  <p lang="en">The Inputs, Outputs, Servo and Relay screens are the quickest way to test wiring. If a motor turns from the Outputs screen but not from our program, the wiring is fine and the problem is in the program.</p>
+  <p lang="th">ถ้าอยากทดสอบการต่อสาย หน้าจอ Inputs, Outputs, Servo และ Relay คือทางที่เร็วที่สุด ถ้ามอเตอร์หมุนได้เมื่อสั่งจากหน้าจอ Outputs แต่ไม่หมุนเมื่อสั่งจากโปรแกรม แสดงว่าสายต่อถูกแล้ว และปัญหาอยู่ที่โปรแกรม</p>
+</div>
+<p lang="en">What we set on the Outputs screen (which ports are selected, power and direction) stays in place for the next program run, because programs use the same settings.</p>
+<p lang="th">ค่าที่เราตั้งไว้ในหน้าจอ Outputs ไม่ว่าจะเป็นพอร์ตที่เลือก กำลัง หรือทิศทาง จะยังมีผลตอนรันโปรแกรมครั้งถัดไปด้วย เพราะโปรแกรมใช้ค่าชุดเดียวกัน</p>
+
+<h2 id="joystick"><span lang="en">The joystick</span><span lang="th">จอยสติก</span></h2>
+<p lang="en">The small 5-way joystick to the right of the screen. It moves up, down, left and right, and presses down in the middle. We use it to move through the board's screens and to change values on them.</p>
+<p lang="th">จอยสติกตัวเล็กอยู่ทางขวาของหน้าจอ โยกได้ 4 ทิศ คือ ขึ้น ลง ซ้าย ขวา และกดลงตรงกลางได้อีกหนึ่งทาง เราใช้จอยสติกนี้เลื่อนไปมาระหว่างหน้าจอเมนู และปรับค่าต่าง ๆ ในหน้าจอเหล่านั้น</p>
+
+<h2 id="leds"><span lang="en">Run LEDs A, B and C</span><span lang="th">ไฟ A, B และ C</span></h2>
+<p lang="en">The three small lights above the screen, marked A, B and C. They light one after another, like a running light, while a program is running. When they stop, the program has ended or been stopped.</p>
+<p lang="th">เหนือหน้าจอมีไฟดวงเล็ก 3 ดวง กำกับด้วยตัวอักษร A, B และ C ระหว่างที่โปรแกรมรันอยู่ ไฟทั้งสามจะติดสลับกันไปเหมือนไฟวิ่ง ถ้าไฟหยุดวิ่ง แสดงว่าโปรแกรมจบแล้ว หรือมีการสั่งหยุดโปรแกรม</p>
+
+<h2 id="port-lights"><span lang="en">Port lights</span><span lang="th">ไฟข้างพอร์ต</span></h2>
+<p lang="en">Every port has a small colour light next to it. On a motor port, the light shows the direction: green for clockwise, red for counter-clockwise. A light that stays off when our program turns a port on is worth checking: the program may be using a different port number.</p>
+<p lang="th">ข้างพอร์ตทุกพอร์ตมีไฟสีดวงเล็ก ๆ อยู่ ที่พอร์ตมอเตอร์ ไฟนี้จะบอกทิศทางการหมุน คือสีเขียวเมื่อหมุนตามเข็มนาฬิกา และสีแดงเมื่อหมุนทวนเข็มนาฬิกา ถ้าโปรแกรมสั่งเปิดพอร์ตแล้วไฟไม่ติด ให้ลองตรวจดูว่าโปรแกรมใช้หมายเลขพอร์ตตรงกับที่เสียบไว้หรือเปล่า</p>
+
+<h2 id="sound"><span lang="en">Buzzer, microphone and IR</span><span lang="th">ลำโพงบัซเซอร์ ไมโครโฟน และอินฟราเรด</span></h2>
+<ul>
+  <li><span lang="en"><b>Buzzer:</b> underneath, behind the screen. It plays the beeps and notes from the <a href="../sound.html">Sound</a> blocks.</span><span lang="th"><b>บัซเซอร์</b> อยู่ใต้บอร์ดหลังหน้าจอ ใช้ส่งเสียงบี๊บและเล่นโน้ตตามบล็อกหมวด<a href="../sound.html">เสียง</a></span></li>
+  <li><span lang="en"><b>Microphone:</b> its sound hole is under Run LED B. The loudness block reads it.</span><span lang="th"><b>ไมโครโฟน</b> มีรูรับเสียงอยู่ใต้ไฟ B บล็อกวัดความดังของเสียงอ่านค่าจากไมโครโฟนนี้</span></li>
+  <li><span lang="en"><b>IR receiver:</b> below the screen on the left. It reads NEC-type TV remotes, see <a href="../ir.html">IR Control</a>.</span><span lang="th"><b>ตัวรับอินฟราเรด</b> อยู่ใต้หน้าจอทางซ้าย ใช้รับสัญญาณจากรีโมตทีวีแบบ NEC ดูเพิ่มได้ที่หมวด<a href="../ir.html">รีโมตคอนโทรล</a></span></li>
+  <li><span lang="en"><b>IR transmitter:</b> above the joystick. The <a href="../ir.html">IR Control</a> blocks send codes through it.</span><span lang="th"><b>ตัวส่งอินฟราเรด</b> อยู่เหนือจอยสติก บล็อกในหมวด<a href="../ir.html">รีโมตคอนโทรล</a>ใช้ส่งรหัสอินฟราเรดออกทางนี้</span></li>
+</ul>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul>
+  <li><a href="../sensing.html"><span lang="en">Sensing: the built-in sensors</span><span lang="th">เซ็นเซอร์ที่ติดมากับบอร์ด</span></a></li>
+  <li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

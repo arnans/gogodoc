@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time · GoGo Board 7</title>
+<meta name="claude:search" content="The Time blocks of the GoGo Board 7 in GoGo Code: wait, the timer, the clock (hour, minute, day and more) and ticks, with a card for every block. English and Thai, with real block pictures from the editor.">
+<meta name="description" content="The Time blocks of the GoGo Board 7 in GoGo Code: wait, the timer, the clock (hour, minute, day and more) and ticks, with a card for every block. English and Thai, with real block pictures from the editor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#a55d3a"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a" aria-current="page"><span lang="en">Time</span><span lang="th">เวลา</span></a><ul><li><a href="time/wait.html"><span lang="en">wait</span><span lang="th">รอ</span></a></li><li><a href="time/timer.html"><span lang="en">timer</span><span lang="th">ไทม์เมอร์</span></a></li><li><a href="time/clock.html"><span lang="en">clock</span><span lang="th">นาฬิกา</span></a></li><li><a href="time/ticks.html"><span lang="en">Ticks</span><span lang="th">Tick</span></a></li></ul></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Time</span><span lang="th">เวลา</span></span></nav><p><span class="chip"><i class="fa fa-clock-o" aria-hidden="true"></i> <span lang="en">Time</span><span lang="th">เวลา</span></span></p>
+<h1><span lang="en">Time</span><span lang="th">เวลา</span></h1>
+<p class="lead" lang="en">Time blocks make our program wait, measure how long something takes, and read the time of day. Times in these blocks are in milliseconds (ms) unless the block says seconds: 1000 ms is one second.</p>
+<p class="lead" lang="th">บล็อกหมวดเวลาใช้สั่งให้โปรแกรมหยุดรอ ใช้จับเวลาว่างานหนึ่ง ๆ ใช้เวลานานเท่าไร และใช้อ่านเวลาจากนาฬิกาว่าตอนนี้กี่โมงแล้ว ถ้าบล็อกไม่ได้เขียนว่าวินาที เวลาในบล็อกหมวดนี้จะนับเป็นมิลลิวินาที ซึ่ง 1000 มิลลิวินาทีก็คือ 1 วินาที</p>
+<p lang="en">The "get" block of Internet Time has a menu (▾) for what it reads: day, month, year, hour, minute, second or day of week. Click the menu on the block to choose another. Each choice has its own card below.</p>
+<p lang="th">บล็อก “ค่า” ในกลุ่มเวลาอินเทอร์เน็ตมีเมนู (▾) ให้เลือกว่าจะอ่านค่าอะไร ได้แก่ วัน เดือน ปี ชั่วโมง นาที วินาที หรือลำดับวันในสัปดาห์ คลิกที่เมนูบนบล็อกเพื่อเปลี่ยนเป็นแบบอื่นได้ และด้านล่างนี้ก็มีการ์ดแยกไว้ให้ครบทุกตัวเลือก</p>
+
+<nav class="opindex" aria-label="Time index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#wait"><span lang="en">Wait</span><span lang="th">รอ</span></a></dt>
+  <dd><a href="#op-wait-sec"><span lang="en">wait second(s)</span><span lang="th">รอ วินาที</span></a><a href="#op-wait-ms"><span lang="en">wait ms</span><span lang="th">รอ มิลลิวินาที</span></a></dd>
+  <dt><a href="#timer"><span lang="en">Timer</span><span lang="th">จับเวลา</span></a></dt>
+  <dd><a href="#op-get-timer"><span lang="en">get timer</span><span lang="th">ค่าไทม์เมอร์</span></a><a href="#op-reset-timer"><span lang="en">reset timer</span><span lang="th">รีเซ็ตไทม์เมอร์</span></a></dd>
+  <dt><a href="#clock"><span lang="en">Internet Time</span><span lang="th">เวลาอินเทอร์เน็ต</span></a></dt>
+  <dd><a href="#op-day"><span lang="en">day</span><span lang="th">วัน</span></a><a href="#op-month"><span lang="en">month</span><span lang="th">เดือน</span></a><a href="#op-year"><span lang="en">year</span><span lang="th">ปี</span></a><a href="#op-hour"><span lang="en">hour</span><span lang="th">ชั่วโมง</span></a><a href="#op-minute"><span lang="en">minute</span><span lang="th">นาที</span></a><a href="#op-second"><span lang="en">second</span><span lang="th">วินาที</span></a><a href="#op-day-of-week"><span lang="en">day of week</span><span lang="th">ลำดับวันในสัปดาห์</span></a></dd>
+  <dt><a href="#more"><span lang="en">Ticks</span><span lang="th">Tick</span></a></dt>
+  <dd><a href="#op-tick-every">Tick every</a><a href="#op-if-ticked">if Ticked</a><a href="#op-ticked">Ticked?</a><a href="#op-tick-count">Tick count</a><a href="#op-clear-tick">clear Tick</a></dd>
+</dl>
+</nav>
+
+<h2 id="wait"><span lang="en">Wait</span><span lang="th">รอ</span></h2>
+<div class="cards">
+  <a class="card" id="op-wait-sec" href="time/wait.html"><div class="pic"><img lang="en" src="img/blocks/b-action_wait_custom_sec_gogo6-en.png" width="202" height="64" alt="wait 1 second(s)" loading="lazy"><img lang="th" src="img/blocks/b-action_wait_custom_sec_gogo6-th.png" width="156" height="64" alt="รอ 1 วินาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">wait second(s)</span><span lang="th">รอ วินาที</span></b><span lang="en">Pauses for a number of seconds, then goes on to the next block.</span><span lang="th">หยุดรอตามจำนวนวินาทีที่ใส่ไว้ แล้วจึงทำบล็อกถัดไป</span></div></a>
+  <a class="card" id="op-wait-ms" href="time/wait.html"><div class="pic"><img lang="en" src="img/blocks/b-action_wait_ms-en.png" width="162" height="64" alt="wait 100 ms" loading="lazy"><img lang="th" src="img/blocks/b-action_wait_ms-th.png" width="195" height="64" alt="รอ 100 มิลลิวินาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">wait ms</span><span lang="th">รอ มิลลิวินาที</span></b><span lang="en">Pauses for a number of milliseconds. 1000 ms is one second.</span><span lang="th">หยุดรอตามจำนวนมิลลิวินาทีที่ใส่ไว้ 1000 มิลลิวินาทีก็คือ 1 วินาที</span></div></a>
+</div>
+
+<h2 id="timer"><span lang="en">Timer</span><span lang="th">จับเวลา</span></h2>
+<div class="cards">
+  <a class="card" id="op-get-timer" href="time/timer.html"><div class="pic"><img lang="en" src="img/blocks/b-action_gettimer-en.png" width="116" height="48" alt="get timer" loading="lazy"><img lang="th" src="img/blocks/b-action_gettimer-th.png" width="133" height="48" alt="ค่าไทม์เมอร์" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get timer</span><span lang="th">ค่าไทม์เมอร์</span></b><span lang="en">The milliseconds counted since the timer was last reset.</span><span lang="th">จำนวนมิลลิวินาทีที่นับได้ตั้งแต่รีเซ็ตไทม์เมอร์ครั้งล่าสุด</span></div></a>
+  <a class="card" id="op-reset-timer" href="time/timer.html"><div class="pic"><img lang="en" src="img/blocks/b-action_reset_timer-en.png" width="122" height="64" alt="reset timer" loading="lazy"><img lang="th" src="img/blocks/b-action_reset_timer-th.png" width="140" height="64" alt="รีเซ็ตไทม์เมอร์" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">reset timer</span><span lang="th">รีเซ็ตไทม์เมอร์</span></b><span lang="en">Sets the timer back to 0, so it starts counting again.</span><span lang="th">ตั้งไทม์เมอร์กลับเป็น 0 เพื่อเริ่มนับใหม่</span></div></a>
+</div>
+
+<h2 id="clock"><span lang="en">Internet Time</span><span lang="th">เวลาอินเทอร์เน็ต</span></h2>
+<p lang="en">These blocks read the board's clock, which sets itself from the internet. They need the board on Wi-Fi.</p>
+<p lang="th">บล็อกกลุ่มนี้อ่านเวลาจากนาฬิกาในบอร์ด และนาฬิกานี้ตั้งเวลาเองจากอินเทอร์เน็ต บอร์ดจึงต้องต่อ Wi-Fi ไว้ด้วย</p>
+<div class="cards">
+  <a class="card" id="op-day" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-en.png" width="148" height="48" alt="get day" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-th.png" width="135" height="48" alt="ค่า วัน" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get day</span><span lang="th">ค่า วัน</span></b><span lang="en">The day of the month, 1 to 31.</span><span lang="th">วันที่ในเดือน ตั้งแต่ 1 ถึง 31</span></div></a>
+  <a class="card" id="op-month" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-2-en.png" width="167" height="48" alt="get month" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-2-th.png" width="152" height="48" alt="ค่า เดือน" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get month</span><span lang="th">ค่า เดือน</span></b><span lang="en">The month, 1 to 12.</span><span lang="th">เลขเดือน ตั้งแต่ 1 ถึง 12</span></div></a>
+  <a class="card" id="op-year" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-3-en.png" width="154" height="48" alt="get year" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-3-th.png" width="128" height="48" alt="ค่า ปี" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get year</span><span lang="th">ค่า ปี</span></b><span lang="en">The year, such as 2026.</span><span lang="th">ปีคริสต์ศักราช เช่น 2026</span></div></a>
+  <a class="card" id="op-hour" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-4-en.png" width="155" height="48" alt="get hour" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-4-th.png" width="161" height="48" alt="ค่า ชั่วโมง" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get hour</span><span lang="th">ค่า ชั่วโมง</span></b><span lang="en">The hour on a 24-hour clock, 0 to 23.</span><span lang="th">ชั่วโมงแบบ 24 ชั่วโมง ตั้งแต่ 0 ถึง 23</span></div></a>
+  <a class="card" id="op-minute" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-5-en.png" width="171" height="48" alt="get minute" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-5-th.png" width="146" height="48" alt="ค่า นาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get minute</span><span lang="th">ค่า นาที</span></b><span lang="en">The minute, 0 to 59.</span><span lang="th">นาที ตั้งแต่ 0 ถึง 59</span></div></a>
+  <a class="card" id="op-second" href="time/clock.html"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-6-en.png" width="174" height="48" alt="get second" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-6-th.png" width="154" height="48" alt="ค่า วินาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get second</span><span lang="th">ค่า วินาที</span></b><span lang="en">The second, 0 to 59.</span><span lang="th">วินาที ตั้งแต่ 0 ถึง 59</span></div></a>
+  <a class="card" id="op-day-of-week" href="time/clock.html#dow"><div class="pic"><img lang="en" src="img/blocks/b-clock_date-7-en.png" width="207" height="48" alt="get day of week" loading="lazy"><img lang="th" src="img/blocks/b-clock_date-7-th.png" width="238" height="48" alt="ค่า ลำดับวันในสัปดาห์" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get day of week</span><span lang="th">ค่า ลำดับวันในสัปดาห์</span></b><span lang="en">The day of the week as a number: 0 is Sunday, 6 is Saturday.</span><span lang="th">วันในสัปดาห์แบบตัวเลข 0 คือวันอาทิตย์ ไปจนถึง 6 คือวันเสาร์</span></div></a>
+</div>
+
+<h2 id="more"><span lang="en">Ticks (in Time › more)</span><span lang="th">Tick (ในหมวดเวลา › เพิ่มเติม)</span></h2>
+<p lang="en">A tick is a beat that the board counts by itself, every so many milliseconds. Our loop can check for a tick and carry on with its other work in between.</p>
+<p lang="th">Tick คือจังหวะที่บอร์ดนับเองทุก ๆ กี่มิลลิวินาทีตามที่เราตั้งไว้ ลูปของเราจึงแค่คอยดูว่าถึงจังหวะแล้วหรือยัง ส่วนระหว่างนั้นก็ทำงานอื่นไปได้ตามปกติ</p>
+<div class="cards">
+  <a class="card" id="op-tick-every" href="time/ticks.html"><div class="pic"><img lang="en" src="img/blocks/b-action_settickrate_ms-en.png" width="205" height="64" alt="Tick every 100 ms" loading="lazy"><img lang="th" src="img/blocks/b-action_settickrate_ms-th.png" width="250" height="64" alt="Tick every 100 มิลลิวินาที" loading="lazy"></div>
+    <div class="txt"><b>Tick every</b><span lang="en">Sets the time between ticks, in milliseconds.</span><span lang="th">ตั้งว่าจะให้เกิด Tick ทุก ๆ กี่มิลลิวินาที</span></div></a>
+  <a class="card" id="op-if-ticked" href="time/ticks.html"><div class="pic"><img lang="en" src="img/blocks/b-control_if_ticked-en.png" width="168" height="120" alt="if Ticked do" loading="lazy"><img lang="th" src="img/blocks/b-control_if_ticked-th.png" width="168" height="120" alt="if Ticked do" loading="lazy"></div>
+    <div class="txt"><b>if Ticked do</b><span lang="en">Runs its blocks if a tick has come, then clears the count.</span><span lang="th">ถ้าถึงจังหวะ Tick แล้ว ก็ทำบล็อกข้างใน แล้วล้างตัวนับ Tick ให้ด้วย</span></div></a>
+  <a class="card" id="op-ticked" href="time/ticks.html"><div class="pic"><img lang="en" src="img/blocks/b-action_ticked-en.png" width="126" height="48" alt="Ticked?" loading="lazy"><img lang="th" src="img/blocks/b-action_ticked-th.png" width="126" height="48" alt="Ticked?" loading="lazy"></div>
+    <div class="txt"><b>Ticked?</b><span lang="en">True if at least one tick has come since the count was cleared.</span><span lang="th">เป็นจริงถ้ามี Tick เกิดขึ้นอย่างน้อย 1 ครั้งหลังล้างตัวนับครั้งล่าสุด</span></div></a>
+  <a class="card" id="op-tick-count" href="time/ticks.html"><div class="pic"><img lang="en" src="img/blocks/b-action_gettickcount-en.png" width="126" height="48" alt="Tick count" loading="lazy"><img lang="th" src="img/blocks/b-action_gettickcount-th.png" width="126" height="48" alt="Tick count" loading="lazy"></div>
+    <div class="txt"><b>Tick count</b><span lang="en">How many ticks have come since the count was cleared.</span><span lang="th">จำนวน Tick ที่เกิดขึ้นหลังล้างตัวนับครั้งล่าสุด</span></div></a>
+  <a class="card" id="op-clear-tick" href="time/ticks.html"><div class="pic"><img lang="en" src="img/blocks/b-action_cleartick-en.png" width="114" height="64" alt="clear Tick" loading="lazy"><img lang="th" src="img/blocks/b-action_cleartick-th.png" width="114" height="64" alt="clear Tick" loading="lazy"></div>
+    <div class="txt"><b>clear Tick</b><span lang="en">Sets the tick count back to 0.</span><span lang="th">ล้างตัวนับ Tick ให้กลับเป็น 0</span></div></a>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">Times are in <b>milliseconds</b>: "wait (1000) ms" is one second. Old tutorials for GoGo 4 and 5 count in tenths of a second, so their <code>wait 10</code> (one second) is only 10 ms on a GoGo Board 7.</span><span lang="th">เวลาในบล็อกมีหน่วยเป็น<b>มิลลิวินาที</b> "รอ (1000) มิลลิวินาที" จึงเท่ากับ 1 วินาที ส่วนบทเรียนเก่าของ GoGo รุ่น 4 และ 5 นับเวลาทีละหนึ่งในสิบวินาที <code>wait 10</code> ในบทเรียนเหล่านั้นจึงหมายถึง 1 วินาที แต่ถ้าใช้บน GoGo Board 7 บอร์ดจะรอแค่ 10 มิลลิวินาทีเท่านั้น</span></li>
+  <li><span lang="en">The timer is <b>not</b> reset when a program starts. Put "reset timer" at the start of the program.</span><span lang="th">เมื่อโปรแกรมเริ่มทำงาน ไทม์เมอร์<b>ไม่ได้</b>เริ่มนับจาก 0 ใหม่ เราจึงควรวางบล็อก "รีเซ็ตไทม์เมอร์" ไว้ตอนต้นโปรแกรม</span></li>
+  <li><span lang="en">The clock blocks need <b>Wi-Fi</b>, because the board gets the time from the internet. The timezone is set on the board; the default is UTC+7, Thailand's time.</span><span lang="th">บล็อกนาฬิกาต้องใช้ <b>Wi-Fi</b> เพราะบอร์ดดึงเวลามาจากอินเทอร์เน็ต ส่วนเขตเวลาตั้งได้ที่บอร์ด ค่าเริ่มต้นคือ UTC+7 ซึ่งเป็นเวลาประเทศไทย</span></li>
+  <li><span lang="en">"wait" pauses only the part of the program that runs it. Background blocks keep running.</span><span lang="th">บล็อก "รอ" หยุดเฉพาะส่วนของโปรแกรมที่สั่งรอเท่านั้น ส่วนบล็อกที่ทำงานอยู่เบื้องหลังก็ยังทำงานต่อไปตามปกติ</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

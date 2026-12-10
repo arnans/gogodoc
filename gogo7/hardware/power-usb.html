@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power, USB and firmware · GoGo Board 7</title>
+<meta name="claude:search" content="How to switch the GoGo Board 7 on, give it enough power for motors, connect it to GoGo Code over USB, and update its firmware, including bootloader mode with the Boot button.">
+<meta name="description" content="How to switch the GoGo Board 7 on, give it enough power for motors, connect it to GoGo Code over USB, and update its firmware, including bootloader mode with the Boot button.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><ul><li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li><li><a href="../hardware/power-usb.html" aria-current="page"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li><li><a href="../hardware/screen.html"><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></a></li><li><a href="../hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li></ul></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><span aria-hidden="true">›</span><span><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></span></nav><h1><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></h1>
+<p class="lead" lang="en">The board runs on USB power. The same USB cable carries our programs from GoGo Code to the board.</p>
+<p class="lead" lang="th">บอร์ดใช้ไฟจากสาย USB และสาย USB เส้นเดียวกันนี้ก็ใช้ส่งโปรแกรมจาก GoGo Code ไปยังบอร์ดด้วย</p>
+
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the on/off switch and USB-C port marked">
+    <a class="mk" href="#switch" style="left:83%;top:21%">1</a>
+    <a class="mk" href="#usb" style="left:92.5%;top:32.5%">2</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">On/off switch</span><span lang="th">สวิทช์เปิดปิด</span></b><span lang="en">Upper-right edge</span><span lang="th">ขอบขวาด้านบน</span></div></li>
+    <li><div><b><span lang="en">USB-C port</span><span lang="th">พอร์ต USB-C</span></b><span lang="en">Power and programs</span><span lang="th">รับไฟและรับโปรแกรม</span></div></li>
+  </ol>
+</div>
+
+<h2 id="switch"><span lang="en">The on/off switch</span><span lang="th">สวิทช์เปิดปิด</span></h2>
+<p lang="en">The slide switch on the upper-right edge, just above the USB-C port. With the cable plugged in, slide it on and the screen lights up with the GoGo logo.</p>
+<p lang="th">สวิทช์เปิดปิดเป็นสวิทช์แบบเลื่อน อยู่ที่ขอบขวาด้านบน เหนือพอร์ต USB-C พอดี พอเสียบสายแล้วเลื่อนสวิทช์ไปที่ตำแหน่งเปิด หน้าจอก็จะติดขึ้นมาพร้อมโลโก้ GoGo</p>
+<ul>
+  <li><span lang="en">Switching off stops the running program. Our program stays on the board, so we don't need to download it again.</span><span lang="th">ปิดสวิทช์เมื่อไร โปรแกรมที่กำลังรันอยู่ก็จะหยุด แต่โปรแกรมของเรายังเก็บอยู่ในบอร์ด เปิดใหม่จึงไม่ต้องดาวน์โหลดซ้ำ</span></li>
+  <li><span lang="en">To make the program start by itself when the board is switched on, turn on auto-run in the board's Status &amp; Settings screen.</span><span lang="th">ถ้าอยากให้โปรแกรมเริ่มทำงานเองทุกครั้งที่เปิดบอร์ด ให้เปิดการรันอัตโนมัติ (auto-run) ที่หน้าจอ Status &amp; Settings บนบอร์ด</span></li>
+</ul>
+
+<h2 id="usb"><span lang="en">USB-C and power</span><span lang="th">พอร์ต USB-C และไฟเลี้ยง</span></h2>
+<p lang="en">The USB-C port below the switch does two jobs: it powers the board and it connects the board to GoGo Code. Inside, three separate regulators make 3.3 V for the main processor, the screen and the second processor.</p>
+<p lang="th">พอร์ต USB-C ที่อยู่ใต้สวิทช์ทำหน้าที่สองอย่าง คือจ่ายไฟให้บอร์ด และเชื่อมบอร์ดเข้ากับ GoGo Code ภายในบอร์ดมีวงจรแปลงไฟเป็น 3.3 V แยกกัน 3 ชุด คอยจ่ายไฟให้หน่วยประมวลผลหลัก หน้าจอ และหน่วยประมวลผลตัวที่สอง</p>
+
+<h3><span lang="en">Enough power for motors</span><span lang="th">จ่ายไฟให้พอสำหรับมอเตอร์</span></h3>
+<p lang="en">A normal USB port on a computer can't run all four motor ports at full load. These are signs of too little power:</p>
+<p lang="th">พอร์ต USB ทั่วไปบนคอมพิวเตอร์จ่ายไฟไม่พอให้มอเตอร์ทั้ง 4 พอร์ตทำงานเต็มกำลังพร้อมกัน อาการที่บอกว่าไฟไม่พอ ได้แก่</p>
+<ul>
+  <li><span lang="en">the motors turn weakly</span><span lang="th">มอเตอร์หมุนไม่ค่อยมีแรง</span></li>
+  <li><span lang="en">the screen dims when a motor starts</span><span lang="th">หน้าจอหรี่ลงตอนมอเตอร์เริ่มหมุน</span></li>
+  <li><span lang="en">the board restarts when the motors start</span><span lang="th">บอร์ดรีสตาร์ตเองตอนมอเตอร์เริ่มหมุน</span></li>
+</ul>
+<p lang="en">Use a strong USB charger or a power bank, or run fewer motors at the same time.</p>
+<p lang="th">ทางแก้คือเปลี่ยนไปใช้หัวชาร์จ USB ที่จ่ายไฟได้แรงขึ้น หรือใช้พาวเวอร์แบงก์ หรือไม่ก็ลดจำนวนมอเตอร์ที่ทำงานพร้อมกันลง</p>
+
+<h3><span lang="en">The second USB-C port</span><span lang="th">พอร์ต USB-C ตัวที่สอง</span></h3>
+<p lang="en">Underneath, on the left edge, is another USB-C port. It belongs to the second processor (the one that runs Tasmota). We don't need it for GoGo Code. Use the port on the upper-right.</p>
+<p lang="th">ใต้บอร์ดที่ขอบซ้ายมีพอร์ต USB-C อีกตัวหนึ่ง พอร์ตนี้เป็นของหน่วยประมวลผลตัวที่สอง (ตัวที่รัน Tasmota) เวลาใช้งานกับ GoGo Code เราไม่ต้องใช้พอร์ตนี้ ให้เสียบที่พอร์ตด้านขวาบน</p>
+
+<h2 id="connect"><span lang="en">Connecting to GoGo Code</span><span lang="th">การเชื่อมต่อกับ GoGo Code</span></h2>
+<ol>
+  <li><span lang="en">Plug the board into the computer with a USB-C cable and switch it on.</span><span lang="th">ใช้สาย USB-C ต่อบอร์ดเข้ากับคอมพิวเตอร์ แล้วเปิดสวิทช์</span></li>
+  <li><span lang="en">Open <a href="https://code.gogoboard.org">code.gogoboard.org</a> in Chrome or another Chrome-family browser, such as Edge.</span><span lang="th">เปิด <a href="https://code.gogoboard.org">code.gogoboard.org</a> ด้วย Chrome หรือเบราว์เซอร์ตระกูลเดียวกันอย่าง Edge</span></li>
+  <li><span lang="en">GoGo Code finds the board by itself, either directly or through the GoGo Plugin app. The board's name shows at the bottom left of the editor. See <a href="../editor/connect-run.html">Connecting and running</a>.</span><span lang="th">GoGo Code จะหาบอร์ดเจอเอง ไม่ว่าจะเชื่อมต่อโดยตรงหรือผ่านแอป GoGo Plugin เมื่อเชื่อมต่อแล้ว ชื่อบอร์ดจะขึ้นที่มุมซ้ายล่างของ GoGo Code ดูรายละเอียดได้ที่<a href="../editor/connect-run.html">การเชื่อมต่อและการรันโปรแกรม</a></span></li>
+</ol>
+<div class="note"><p lang="en">Our program is turned into board code on GoGo's server, so Download needs an internet connection.</p><p lang="th">เซิร์ฟเวอร์ของ GoGo เป็นตัวแปลงโปรแกรมของเราให้เป็นโค้ดสำหรับบอร์ด เวลากดดาวน์โหลดจึงต้องต่ออินเทอร์เน็ตไว้ด้วย</p></div>
+
+<h3><span lang="en">Messages we may see</span><span lang="th">ข้อความที่อาจเจอ</span></h3>
+<dl class="vals">
+  <dt>GoGo Board is not connected!</dt>
+  <dd><span lang="en">GoGo Code can't find the board. Check the cable, the switch and that we used the upper-right USB-C port. Some cables only charge and carry no data; try another cable.</span><span lang="th">GoGo Code หาบอร์ดไม่เจอ ให้ตรวจดูสาย สวิทช์ และดูว่าเสียบที่พอร์ต USB-C ด้านขวาบนหรือเปล่า สาย USB บางเส้นชาร์จไฟได้อย่างเดียวแต่ส่งข้อมูลไม่ได้ ลองเปลี่ยนสายดู</span></dd>
+  <dt>Please update GoGo Board firmware…</dt>
+  <dd><span lang="en">The firmware on the board is too old for GoGo Code. Update it as below.</span><span lang="th">เฟิร์มแวร์ในบอร์ดเก่าเกินกว่าที่ GoGo Code รองรับ ให้อัปเดตตามวิธีด้านล่าง</span></dd>
+  <dt>Cloud Service is unavailable or no internet connection</dt>
+  <dd><span lang="en">GoGo Code can't reach the server. Check the internet connection and try again.</span><span lang="th">GoGo Code ติดต่อเซิร์ฟเวอร์ไม่ได้ ให้ตรวจดูการเชื่อมต่ออินเทอร์เน็ตแล้วลองใหม่อีกครั้ง</span></dd>
+</dl>
+
+<h2 id="firmware"><span lang="en">Updating the firmware</span><span lang="th">การอัปเดตเฟิร์มแวร์</span></h2>
+<p lang="en">Firmware is the board's own software. It runs our programs.</p>
+<p lang="th">เฟิร์มแวร์คือซอฟต์แวร์ประจำตัวบอร์ด และเป็นตัวที่รันโปรแกรมที่เราเขียน</p>
+<ul>
+  <li><span lang="en">When an update is ready, the Menu button (three lines) at the top right of GoGo Code shows a red dot.</span><span lang="th">เมื่อมีอัปเดตใหม่ ปุ่มเมนู (รูปสามขีด) ที่มุมขวาบนของ GoGo Code จะมีจุดสีแดงขึ้นมา</span></li>
+  <li><span lang="en"><b>Firmware 2.3.8 or newer:</b> update with one click from that menu.</span><span lang="th"><b>เฟิร์มแวร์ 2.3.8 ขึ้นไป</b> คลิกครั้งเดียวจากเมนูนั้นก็อัปเดตได้เลย</span></li>
+  <li><span lang="en"><b>Older than 2.3.8:</b> update by hand at install-firmware.gogoboard.org, with the board in bootloader mode (below).</span><span lang="th"><b>เฟิร์มแวร์ที่เก่ากว่า 2.3.8</b> ต้องอัปเดตเองที่ install-firmware.gogoboard.org โดยให้บอร์ดอยู่ในโหมด bootloader ก่อน (ดูวิธีด้านล่าง)</span></li>
+</ul>
+
+<h3 id="boot"><span lang="en">Bootloader mode and the Boot button</span><span lang="th">โหมด bootloader และปุ่ม Boot</span></h3>
+<ol>
+  <li><span lang="en">Switch the board off.</span><span lang="th">ปิดสวิทช์บอร์ด</span></li>
+  <li><span lang="en">Hold down the Boot button. It is on the edge of the board near the switch, or on the back of a 7C board.</span><span lang="th">กดปุ่ม Boot ค้างไว้ ปุ่มนี้อยู่ที่ขอบบอร์ดใกล้กับสวิทช์ แต่ถ้าเป็นบอร์ดรุ่น 7C ปุ่มจะอยู่ด้านหลัง</span></li>
+  <li><span lang="en">Switch the board on while still holding Boot. The screen turns solid white.</span><span lang="th">เปิดสวิทช์ทั้งที่ยังกดปุ่ม Boot อยู่ แล้วหน้าจอจะขึ้นเป็นสีขาวทั้งจอ</span></li>
+  <li><span lang="en">Let go and follow the steps on install-firmware.gogoboard.org.</span><span lang="th">ปล่อยปุ่ม แล้วทำตามขั้นตอนในเว็บ install-firmware.gogoboard.org</span></li>
+</ol>
+<p lang="en">The back of the board has a second Boot button for the Tasmota processor. We don't need it when updating the GoGo firmware.</p>
+<p lang="th">ด้านหลังบอร์ดยังมีปุ่ม Boot อีกปุ่มหนึ่งสำหรับหน่วยประมวลผลที่รัน Tasmota แต่เวลาอัปเดตเฟิร์มแวร์ GoGo เราไม่ต้องใช้ปุ่มนี้</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul>
+  <li><a href="../hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li>
+  <li><a href="../hardware/screen.html"><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>switch is pressed? · GoGo Board 7</title>
+<meta name="claude:search" content="The switch is pressed? block of GoGo Code for the GoGo Board 7: how it decides, a hold-to-run example drawn as blocks, and why one press can beep many times. English and Thai.">
+<meta name="description" content="The switch is pressed? block of GoGo Code for the GoGo Board 7: how it decides, a hold-to-run example drawn as blocks, and why one press can beep many times. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#db3f8d"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><ul><li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../sensing/switch-pressed.html" aria-current="page"><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></a></li><li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li><li><a href="../sensing/illuminance.html">illuminance</a></li></ul></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sensing.html"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><span aria-hidden="true">›</span><span><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></span></nav><h1><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/switch-pressed-en.png" width="254" height="48" alt="switch 1 is pressed? block" loading="lazy"><img lang="th" src="../img/blocks/switch-pressed-th.png" width="214" height="48" alt="บล็อก สวิทช์ 1 ถูกกด?" loading="lazy"></div>
+<p class="lead" lang="en">True while the button on the chosen sensor port is held down, false when it is not.</p>
+<p class="lead" lang="th">ถ้ากดปุ่มที่ต่อกับพอร์ตเซ็นเซอร์ที่เลือกค้างไว้ บล็อกนี้จะให้ค่าจริงตลอดเวลาที่กด และให้ค่าเท็จเมื่อไม่ได้กด</p>
+
+<h2><span lang="en">How it decides</span><span lang="th">บล็อกรู้ได้อย่างไรว่ากด</span></h2>
+<p lang="en">The block reads the sensor port and checks whether the reading is above 500. A button reads about 1023 when pressed and about 0 when released, so 500 sits safely in between.</p>
+<p lang="th">บล็อกนี้อ่านค่าจากพอร์ตเซ็นเซอร์ แล้วดูว่าค่ามากกว่า 500 หรือไม่ ปุ่มกดจะอ่านได้ประมาณ 1023 ตอนกด และประมาณ 0 ตอนปล่อย เลข 500 จึงอยู่ตรงกลาง ห่างจากทั้งสองค่ามากพอ</p>
+<ul>
+  <li><span lang="en">Works with push buttons and with the limit switches from the Sensor Set.</span><span lang="th">ใช้ได้ทั้งกับปุ่มกดและลิมิตสวิทช์จากชุด Sensor Set</span></li>
+  <li><span lang="en">An empty port reads 0, so the block says <b>not pressed</b>.</span><span lang="th">พอร์ตว่างอ่านได้ 0 บล็อกจึงบอกว่า<b>ไม่ได้กด</b></span></li>
+  <li><span lang="en">If a sensor reads low when pressed, compare it yourself instead: <b>sensor 1 &lt; 500</b>.</span><span lang="th">ถ้าเซ็นเซอร์ของเราให้ค่าต่ำตอนกด ให้เขียนการเปรียบเทียบเองแทน คือ <b>เซ็นเซอร์ 1 &lt; 500</b></span></li>
+</ul>
+
+<h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-switch-hold-en.png" width="413" height="505" alt="to start, forever: if switch 1 is pressed?, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-switch-hold-th.png" width="423" height="505" alt="กำหนด start วนซ้ำตลอด: ถ้า สวิทช์ 1 ถูกกด? สั่งงานเอาต์พุต 1 ให้เปิด นอกเหนือจากนี้ สั่งงานเอาต์พุต 1 ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Hold to run</span><span lang="th">กดค้างเพื่อให้ทำงาน</span></h3>
+    <p lang="en">The motor or light on output 1 runs only while the button on port 1 is held down. Let go and it stops.</p>
+    <p lang="th">มอเตอร์หรือไฟที่ต่อกับเอาต์พุต 1 จะทำงานเฉพาะตอนที่เรากดปุ่มที่พอร์ต 1 ค้างไว้ พอปล่อยปุ่มก็หยุด</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">One press, many beeps</span><span lang="th">กดครั้งเดียว แต่ดังหลายครั้ง</span></h3>
+<p lang="en">Inside a forever loop, “if switch 1 is pressed? do beep” beeps again and again while the button is held, because the loop checks many times a second. To do something once for each press, use <a href="../sensing/switch-just-pressed.html">if switch just pressed</a>.</p>
+<p lang="th">ถ้าวาง “ถ้า สวิทช์ 1 ถูกกด? ทำ ส่งเสียงบี๊บ” ไว้ในลูปวนซ้ำตลอด บอร์ดจะส่งเสียงซ้ำไปเรื่อย ๆ ตลอดเวลาที่กดปุ่มค้าง เพราะลูปตรวจปุ่มวินาทีละหลายครั้ง ถ้าอยากให้กดหนึ่งครั้งแล้วทำงานแค่ครั้งเดียว ให้ใช้บล็อก <a href="../sensing/switch-just-pressed.html">ถ้าสวิทช์พึ่งจะถูกกด</a></p>
+<h3><span lang="en">It never says pressed</span><span lang="th">กดแล้วบล็อกไม่บอกว่ากดเลย</span></h3>
+<p lang="en">Check that the port number in the block matches the port the button is plugged into, and check the cable.</p>
+<p lang="th">ลองดูว่าหมายเลขพอร์ตในบล็อกตรงกับพอร์ตที่เสียบปุ่มไว้หรือไม่ แล้วตรวจสายด้วย</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>sensor1 &gt; 500</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li>
+  <li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li>
+  <li><a href="../sensing.html"><span lang="en">All Sensing blocks</span><span lang="th">บล็อกเซ็นเซอร์ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

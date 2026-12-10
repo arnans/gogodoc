@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>play note · GoGo Board 7</title>
+<meta name="claude:search" content="The play note and set tempo blocks of GoGo Code for the GoGo Board 7: the notes in the list, what the numbers mean, and how tempo sets the length of a beat. English and Thai.">
+<meta name="description" content="The play note and set tempo blocks of GoGo Code for the GoGo Board 7: the notes in the list, what the numbers mean, and how tempo sets the length of a beat. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#607d8d"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a><ul><li><a href="../sound/beep.html"><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></a></li><li><a href="../sound/play-note.html" aria-current="page">play note</a></li></ul></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sound.html"><span lang="en">Sound</span><span lang="th">เสียง</span></a><span aria-hidden="true">›</span><span>play note</span></nav><h1>play note</h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-sound_dropdown_note-en.png" width="268" height="64" alt="play note C for 1 beats block" loading="lazy"><img lang="th" src="../img/blocks/b-sound_dropdown_note-th.png" width="268" height="64" alt="บล็อก play note C for 1 beats" loading="lazy"></div>
+<p class="lead" lang="en">Plays a note on the board's buzzer for a number of beats. The program waits until the note ends.</p>
+<p class="lead" lang="th">ใช้เล่นโน้ตหนึ่งตัวด้วยบัซเซอร์บนบอร์ด ยาวตามจำนวนจังหวะที่กำหนด และโปรแกรมจะรอจนโน้ตตัวนั้นจบก่อน</p>
+
+<h2 id="list"><span lang="en">The notes in the list</span><span lang="th">โน้ตในรายการ</span></h2>
+<p lang="en">The list has the twelve notes of one octave: C, C#, D, Eb, E, F, F#, G, G#, A, Bb and B. Click the note on the block to choose another.</p>
+<p lang="th">ในรายการมีโน้ตครบ 12 ตัวของหนึ่งอ็อกเทฟ ได้แก่ C, C#, D, Eb, E, F, F#, G, G#, A, Bb และ B ถ้าอยากเปลี่ยนโน้ต ให้คลิกที่ชื่อโน้ตบนบล็อกแล้วเลือกตัวใหม่</p>
+
+<h2 id="number"><span lang="en">A note as a number</span><span lang="th">ระบุโน้ตเป็นตัวเลข</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-sound_note-en.png" width="260" height="64" alt="play note 5 for 1 beats block" loading="lazy"><img lang="th" src="../img/blocks/b-sound_note-th.png" width="260" height="64" alt="บล็อก play note 5 for 1 beats" loading="lazy"></div>
+<p lang="en">"play note ( ) for ( ) beats" takes a number in place of a note name, so a variable or a calculation can choose the note. Some of the numbers:</p>
+<p lang="th">"play note ( ) for ( ) beats" ใช้ตัวเลขแทนชื่อโน้ต เราจึงให้ตัวแปรหรือผลการคำนวณเป็นตัวเลือกโน้ตได้ ตัวอย่างตัวเลขมีดังนี้</p>
+<dl class="vals">
+  <dt>49</dt><dd><span lang="en">middle C, 262 Hz</span><span lang="th">โดกลาง 262 เฮิรตซ์</span></dd>
+  <dt>61</dt><dd><span lang="en">C5, 523 Hz</span><span lang="th">โดสูง (C5) 523 เฮิรตซ์</span></dd>
+  <dt>70</dt><dd><span lang="en">A5, 880 Hz</span><span lang="th">ลาสูง (A5) 880 เฮิรตซ์</span></dd>
+</dl>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-sound-note-number-en.png" width="294" height="249" alt="to start: set tempo 120 beats per minute, play note 49 for 1 beats, play note 61 for 1 beats" loading="lazy"><img lang="th" src="../img/blocks/ex-sound-note-number-th.png" width="294" height="249" alt="กำหนด start: set tempo 120 beats per minute, play note 49 for 1 beats, play note 61 for 1 beats" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Something to try</span><span lang="th">ลองดู</span></h3>
+    <p lang="en">This program plays middle C and then the C above it, half a second each. Try other numbers between 49 and 70.</p>
+    <p lang="th">โปรแกรมนี้เล่นเสียงโดกลาง แล้วต่อด้วยโดตัวที่สูงขึ้นไป ตัวละครึ่งวินาที ลองเปลี่ยนเป็นตัวเลขอื่นระหว่าง 49 ถึง 70 ดู</p>
+  </div>
+</div>
+
+<h2 id="tempo"><span lang="en">Tempo</span><span lang="th">ความเร็วจังหวะ</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-sound_note_tempo-en.png" width="269" height="64" alt="set tempo 10 beats per minute block" loading="lazy"><img lang="th" src="../img/blocks/b-sound_note_tempo-th.png" width="269" height="64" alt="บล็อก set tempo 10 beats per minute" loading="lazy"></div>
+<p lang="en">"set tempo" sets how many beats fit in a minute, so it sets how long each beat lasts. The board starts at 120 beats per minute, which is 500 ms a beat.</p>
+<p lang="th">"set tempo" ใช้กำหนดว่าหนึ่งนาทีมีกี่จังหวะ ซึ่งก็คือกำหนดว่าแต่ละจังหวะยาวเท่าไรนั่นเอง ตอนเปิดบอร์ดค่าจะเริ่มที่นาทีละ 120 จังหวะ หรือจังหวะละ 500 มิลลิวินาที</p>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The program stops for a long time at a note</span><span lang="th">โปรแกรมค้างอยู่ที่โน้ตนานมาก</span></h3>
+<p lang="en">"set tempo" comes out of the toolbox with 10 beats per minute, so one beat lasts six seconds, and the program waits for every note. Change it to 120. Never use 0.</p>
+<p lang="th">เมื่อลาก "set tempo" ออกมาจากกล่องบล็อก ค่าจะตั้งไว้ที่นาทีละ 10 จังหวะ หนึ่งจังหวะจึงยาวถึง 6 วินาที แล้วโปรแกรมก็ต้องรอจนโน้ตทุกตัวเล่นจบ ให้เปลี่ยนเป็น 120 และห้ามใส่ 0</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sound/beep.html"><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></a></li>
+  <li><a href="../sound.html"><span lang="en">All Sound blocks</span><span lang="th">บล็อกเสียงทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

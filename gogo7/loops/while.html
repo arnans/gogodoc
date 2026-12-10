@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>while, repeat until, break · GoGo Board 7</title>
+<meta name="claude:search" content="The while, repeat until and break out of loop blocks of GoGo Code for the GoGo Board 7: repeating while or until a condition holds, leaving a loop early, three examples drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The while, repeat until and break out of loop blocks of GoGo Code for the GoGo Board 7: repeating while or until a condition holds, leaving a loop early, three examples drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3aa56f"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><ul><li><a href="../loops/forever.html"><span lang="en">forever</span><span lang="th">วนซ้ำตลอด</span></a></li><li><a href="../loops/repeat.html"><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></a></li><li><a href="../loops/wait-until.html"><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></a></li><li><a href="../loops/while.html" aria-current="page"><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง ออกจากการวนซ้ำ</span></a></li></ul></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../loops.html"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><span aria-hidden="true">›</span><span><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง ออกจากการวนซ้ำ</span></span></nav><h1><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง ออกจากการวนซ้ำ</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-control_while-en.png" width="168" height="120" alt="while ( ) do block" loading="lazy"><img lang="th" src="../img/blocks/b-control_while-th.png" width="168" height="120" alt="บล็อก ทำซ้ำขณะที่ ( ) ทำ" loading="lazy"></div>
+<p class="lead" lang="en">These loops repeat for as long as a condition says so, instead of a fixed number of times. "break out of loop" leaves a loop early.</p>
+<p class="lead" lang="th">ลูปกลุ่มนี้ใช้เงื่อนไขเป็นตัวบอกว่าจะทำซ้ำไปอีกนานแค่ไหน ไม่ได้กำหนดจำนวนครั้งไว้ตายตัว ส่วนบล็อก “ออกจากการวนซ้ำ” ใช้ออกจากลูปก่อนกำหนด</p>
+
+<h2><span lang="en">The three blocks</span><span lang="th">บล็อกทั้งสาม</span></h2>
+<dl class="vals">
+  <dt><span lang="en">while</span><span lang="th">ทำซ้ำขณะที่</span></dt>
+  <dd><span lang="en">Repeats the blocks inside as long as the condition is true.</span><span lang="th">ทำงานตามบล็อกข้างในซ้ำไปเรื่อย ๆ ตราบใดที่เงื่อนไขยังเป็นจริงอยู่</span></dd>
+  <dt><span lang="en">repeat until</span><span lang="th">ทำซ้ำจนกระทั่ง</span></dt>
+  <dd><span lang="en">Repeats the blocks inside until the condition becomes true. It is the same as "while not".</span><span lang="th">ทำงานตามบล็อกข้างในซ้ำไปเรื่อย ๆ จนกว่าเงื่อนไขจะเป็นจริง บล็อกนี้ก็คือ “ทำซ้ำขณะที่ ไม่” นั่นเอง</span></dd>
+  <dt><span lang="en">break out of loop</span><span lang="th">ออกจากการวนซ้ำ</span></dt>
+  <dd><span lang="en">Leaves the innermost "repeat", "forever", "while" or "repeat until" loop it is in. The program goes on below that loop.</span><span lang="th">ออกจากลูปชั้นในสุดที่บล็อกนี้อยู่ ไม่ว่าจะเป็น “ทำซ้ำ” “วนซ้ำตลอด” “ทำซ้ำขณะที่” หรือ “ทำซ้ำจนกระทั่ง” แล้วโปรแกรมก็ไปทำบล็อกที่อยู่ใต้ลูปนั้นต่อ</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-loops-while-en.png" width="388" height="385" alt="to start: talk to output 1; turn on; while sensor 1 &amp;lt; 500 do: wait 10 ms; turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-loops-while-th.png" width="442" height="385" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้เปิด ทำซ้ำขณะที่ เซ็นเซอร์ 1 &amp;lt; 500 ทำ รอ 10 มิลลิวินาที ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Run until the sensor sees it</span><span lang="th">ทำงานจนกว่าเซ็นเซอร์จะเจอ</span></h3>
+    <p lang="en">Output 1 turns on, and the program stays in the loop while the reading of port 1 is below 500. As soon as the reading reaches 500, the loop ends and the next block turns output 1 off.</p>
+    <p lang="th">เอาต์พุต 1 เปิดขึ้น แล้วโปรแกรมก็วนอยู่ในลูปไปเรื่อย ๆ ตราบใดที่ค่าจากพอร์ต 1 ยังต่ำกว่า 500 พอค่าขึ้นถึง 500 ลูปก็จบทันที แล้วบล็อกถัดไปก็สั่งปิดเอาต์พุต 1</p>
+    <p lang="en">The short wait is there because a loop needs at least one block inside it.</p>
+    <p lang="th">ที่ใส่บล็อกรอสั้น ๆ ไว้ในลูป ก็เพราะลูปจะต้องมีบล็อกอยู่ข้างในอย่างน้อยหนึ่งบล็อก</p>
+  </div>
+</div>
+<div class="ex" id="until">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-loops-until-en.png" width="373" height="329" alt="to start: repeat until switch 1 is pressed? do: beep, wait 1 second; show text OK" loading="lazy"><img lang="th" src="../img/blocks/ex-loops-until-th.png" width="354" height="329" alt="กำหนด start: ทำซ้ำจนกระทั่ง สวิทช์ 1 ถูกกด? ทำ ส่งเสียงบี๊บ รอ 1 วินาที แสดงตัวหนังสือ OK" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">An alarm that waits for a press</span><span lang="th">เสียงเตือนที่ดังจนกว่าจะกดปุ่ม</span></h3>
+    <p lang="en">The board beeps once a second until the button on port 1 is pressed, then shows OK. The loop checks the button once each round, after the wait, so hold the button until the beeping stops.</p>
+    <p lang="th">บอร์ดส่งเสียงบี๊บวินาทีละครั้งไปจนกว่าเราจะกดปุ่มที่พอร์ต 1 แล้วจึงแสดงคำว่า OK ลูปนี้ตรวจปุ่มแค่รอบละครั้ง คือตอนที่รอเสร็จแล้ว เราจึงต้องกดปุ่มค้างไว้จนกว่าเสียงจะหยุด</p>
+  </div>
+</div>
+<div class="ex" id="break">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-loops-break-en.png" width="360" height="457" alt="to start: repeat 10 times: beep, wait 1 second, if switch 1 is pressed? break out of loop; show text END" loading="lazy"><img lang="th" src="../img/blocks/ex-loops-break-th.png" width="322" height="457" alt="กำหนด start: ทำซ้ำ 10 ครั้ง: ส่งเสียงบี๊บ รอ 1 วินาที ถ้า สวิทช์ 1 ถูกกด? ออกจากการวนซ้ำ แสดงตัวหนังสือ END" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Stop early</span><span lang="th">หยุดก่อนครบรอบ</span></h3>
+    <p lang="en">The board beeps up to ten times. If the button on port 1 is held when the "if" checks it, "break out of loop" leaves the loop at once, and the display shows END.</p>
+    <p lang="th">บอร์ดส่งเสียงบี๊บได้มากที่สุดสิบครั้ง ถ้าเรากดปุ่มที่พอร์ต 1 ค้างไว้ตอนที่บล็อก “ถ้า” ตรวจ บล็อก “ออกจากการวนซ้ำ” จะพาโปรแกรมออกจากลูปทันที แล้วหน้าจอก็แสดงคำว่า END</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  repeat 10
+  [
+    beep
+    wait ( 1 * 1000 ) 
+    _if sensor1 &gt; 500
+    [
+      break
+    ]
+   ]
+  show &quot;END&quot;
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The loop never runs</span><span lang="th">ลูปไม่ทำงานเลยสักรอบ</span></h3>
+<p lang="en">"while" runs only while its condition is true. If the condition is already false when the program gets there, the blocks inside are skipped. Watch the live reading and check the sign (&lt; or &gt;).</p>
+<p lang="th">“ทำซ้ำขณะที่” ทำงานเฉพาะตอนที่เงื่อนไขเป็นจริง ถ้าตอนที่โปรแกรมทำงานมาถึง เงื่อนไขเป็นเท็จอยู่แล้ว โปรแกรมก็จะข้ามบล็อกข้างในไปเลย ลองดูค่าที่อ่านได้จริง แล้วตรวจเครื่องหมาย &lt; หรือ &gt; อีกครั้ง</p>
+<h3><span lang="en">"the 'while' loop body is too long"</span><span lang="th">ขึ้นข้อความ “the 'while' loop body is too long”</span></h3>
+<p lang="en">The inside of a "while" or "repeat until" loop has a size limit. Move some of its blocks into a procedure and call the procedure from the loop.</p>
+<p lang="th">ลูป “ทำซ้ำขณะที่” และ “ทำซ้ำจนกระทั่ง” ใส่บล็อกไว้ข้างในได้ไม่เกินขนาดที่จำกัดไว้ ให้ย้ายบล็อกบางส่วนไปไว้ในกระบวนการ แล้วเรียกใช้กระบวนการนั้นจากในลูปแทน</p>
+<h3><span lang="en">break leaves only one loop</span><span lang="th">“ออกจากการวนซ้ำ” ออกได้แค่ลูปเดียว</span></h3>
+<p lang="en">When loops sit inside each other, "break out of loop" leaves only the innermost one. The outer loop carries on.</p>
+<p lang="th">ถ้ามีลูปซ้อนกันอยู่ บล็อก “ออกจากการวนซ้ำ” จะออกจากลูปชั้นในสุดเพียงลูปเดียว ส่วนลูปชั้นนอกก็ยังทำงานต่อไป</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>while cond [ … ]</code> · <code>while not cond [ … ]</code> · <code>break</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../loops/wait-until.html"><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></a></li>
+  <li><a href="../loops/repeat.html"><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></a></li>
+  <li><a href="../loops.html"><span lang="en">All Loops blocks</span><span lang="th">บล็อกการวนซ้ำทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

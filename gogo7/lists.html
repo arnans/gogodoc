@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List · GoGo Board 7</title>
+<meta name="claude:search" content="The List blocks of GoGo Code for the GoGo Board 7: how to create a list and a card for every block, with an index at the top. English and Thai, with real block pictures from the editor.">
+<meta name="description" content="The List blocks of GoGo Code for the GoGo Board 7: how to create a list and a card for every block, with an index at the top. English and Thai, with real block pictures from the editor.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3a4ba5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5" aria-current="page"><span lang="en">List</span><span lang="th">ลิสต์</span></a><ul><li><a href="lists/make.html"><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></a></li><li><a href="lists/change.html"><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></a></li></ul></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">List</span><span lang="th">ลิสต์</span></span></nav><p><span class="chip"><i class="fa fa-list-ol" aria-hidden="true"></i> <span lang="en">List</span><span lang="th">ลิสต์</span></span></p>
+<h1><span lang="en">List</span><span lang="th">ลิสต์</span></h1>
+<p class="lead" lang="en">A list keeps many values in one variable, in order: five readings from a sensor, the pauses of a rhythm, or a few words to pick from. We can read any value by its position, and add or remove values while the program runs.</p>
+<p class="lead" lang="th">ลิสต์ (list) ใช้เก็บค่าหลาย ๆ ค่าเรียงกันไว้ในตัวแปรตัวเดียว เช่น ค่าจากเซ็นเซอร์ 5 ครั้ง ช่วงเว้นระหว่างเสียงในจังหวะ หรือคำหลาย ๆ คำไว้ให้สุ่มเลือก เราอ่านค่าไหนก็ได้โดยบอกตำแหน่งของค่านั้น และระหว่างที่โปรแกรมทำงาน เราก็เพิ่มหรือลบค่าในลิสต์ได้ด้วย</p>
+
+<nav class="opindex" aria-label="List index">
+<p class="opindex-title"><span lang="en">Find a block</span><span lang="th">หาบล็อกที่ต้องการ</span></p>
+<dl>
+  <dt><a href="#create-list"><span lang="en">Create a list first</span><span lang="th">สร้างลิสต์ก่อน</span></a></dt>
+  <dd><a href="#create-list"><span lang="en">Create list...</span><span lang="th">สร้างลิสต์...</span></a></dd>
+  <dt><a href="#create"><span lang="en">Make a list</span><span lang="th">สร้างลิสต์</span></a></dt>
+  <dd><a href="#b-list-of"><span lang="en">list of</span><span lang="th">ลิสต์จาก</span></a><a href="#b-list-of-words"><span lang="en">list of a b c</span><span lang="th">ลิสต์จาก a b c</span></a><a href="#b-empty-list"><span lang="en">empty list</span><span lang="th">ลิสต์ว่าง</span></a></dd>
+  <dt><a href="#read"><span lang="en">Read</span><span lang="th">อ่าน</span></a></dt>
+  <dd><a href="#b-length"><span lang="en">length of list</span><span lang="th">ความยาวของลิสต์</span></a><a href="#b-get-at"><span lang="en">get value at</span><span lang="th">ดึงค่าที่</span></a><a href="#b-pop-at"><span lang="en">get and remove value at</span><span lang="th">ดึงและลบค่าที่</span></a><a href="#b-pop-last"><span lang="en">get and remove last</span><span lang="th">ดึงและลบค่าสุดท้าย</span></a><a href="#b-pop-first"><span lang="en">get and remove first</span><span lang="th">ดึงและลบค่าแรก</span></a><a href="#b-random"><span lang="en">get random value</span><span lang="th">ดึงค่าสุ่ม</span></a></dd>
+  <dt><a href="#modify"><span lang="en">Change</span><span lang="th">แก้ไข</span></a></dt>
+  <dd><a href="#b-set-at"><span lang="en">set value at</span><span lang="th">กำหนดค่าที่</span></a><a href="#b-push"><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></a><a href="#b-remove-last"><span lang="en">remove last value</span><span lang="th">ลบค่าสุดท้าย</span></a><a href="#b-remove-first"><span lang="en">remove first value</span><span lang="th">ลบค่าแรก</span></a><a href="#b-insert-begin"><span lang="en">insert at beginning</span><span lang="th">แทรกที่ต้น</span></a><a href="#b-insert-at"><span lang="en">insert at</span><span lang="th">แทรกที่</span></a><a href="#b-remove-at"><span lang="en">remove value at</span><span lang="th">ลบค่าที่</span></a></dd>
+  <dt><a href="#operations"><span lang="en">Operations</span><span lang="th">การดำเนินการ</span></a></dt>
+  <dd><a href="#b-find-index"><span lang="en">find index of</span><span lang="th">หาตำแหน่งของ</span></a><a href="#b-reverse"><span lang="en">reverse</span><span lang="th">กลับลิสต์</span></a></dd>
+</dl>
+</nav>
+
+<h2 id="create-list"><span lang="en">Create a list first</span><span lang="th">สร้างลิสต์ก่อน</span></h2>
+<p lang="en">In a new project, the List category shows only a button, <b>Create list...</b>. Click it, type a name, and click OK. The blocks below then appear, ready to use with the new list.</p>
+<p lang="th">ในโปรเจกต์ใหม่ หมวดลิสต์จะมีแค่ปุ่ม <b>สร้างลิสต์...</b> ให้คลิกปุ่มนี้ พิมพ์ชื่อลิสต์ แล้วคลิก OK บล็อกด้านล่างก็จะขึ้นมาให้ใช้กับลิสต์ใหม่ได้เลย</p>
+<ul>
+  <li><span lang="en">A list is kept in an ordinary variable, so the new name shows in the Variables category too.</span><span lang="th">ลิสต์เก็บอยู่ในตัวแปรธรรมดา ชื่อใหม่นี้จึงไปขึ้นในหมวดตัวแปรด้วย</span></li>
+  <li><span lang="en">The blocks use the newest variable, even one made with "Create variable...". Click the name in a block to pick another one. The pictures below use a variable called "my variable".</span><span lang="th">บล็อกในหมวดนี้จะใช้ตัวแปรที่สร้างล่าสุด แม้จะสร้างจากปุ่ม "สร้างตัวแปร..." ก็ตาม ถ้าจะใช้ตัวแปรอื่น ให้คลิกที่ชื่อในบล็อกแล้วเลือกใหม่ บล็อกในภาพด้านล่างใช้ตัวแปรชื่อ "my variable"</span></li>
+</ul>
+
+<h2 id="create"><span lang="en">Make a list</span><span lang="th">สร้างลิสต์</span></h2>
+<div class="cards">
+  <a class="card" id="b-list-of" href="lists/make.html"><div class="pic"><img lang="en" src="img/blocks/b-variables_set-3-en.png" width="433" height="64" alt="set my variable to list of 0 0" loading="lazy"><img lang="th" src="img/blocks/b-variables_set-3-th.png" width="498" height="64" alt="กำหนดค่า my variable เป็น ลิสต์จาก 0 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set to list of</span><span lang="th">กำหนดค่าเป็น ลิสต์จาก</span></b><span lang="en">Makes a list of numbers and keeps it in the variable. The + and − buttons add or remove an item.</span><span lang="th">สร้างลิสต์ของตัวเลขแล้วเก็บไว้ในตัวแปร กดปุ่ม + หรือ − เพื่อเพิ่มหรือลดจำนวนค่า</span></div></a>
+  <a class="card" id="b-list-of-words" href="lists/make.html#make"><div class="pic"><img lang="en" src="img/blocks/b-variables_set-4-en.png" width="517" height="64" alt="set my variable to list of a b c" loading="lazy"><img lang="th" src="img/blocks/b-variables_set-4-th.png" width="582" height="64" alt="กำหนดค่า my variable เป็น ลิสต์จาก a b c" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">list of words</span><span lang="th">ลิสต์ของคำ</span></b><span lang="en">The same block, with texts instead of numbers.</span><span lang="th">บล็อกแบบเดียวกัน แต่เก็บข้อความแทนตัวเลข</span></div></a>
+  <a class="card" id="b-empty-list" href="lists/change.html"><div class="pic"><img lang="en" src="img/blocks/b-list_create_empty-en.png" width="132" height="48" alt="empty list" loading="lazy"><img lang="th" src="img/blocks/b-list_create_empty-th.png" width="117" height="48" alt="ลิสต์ว่าง" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">empty list</span><span lang="th">ลิสต์ว่าง</span></b><span lang="en">A list with nothing in it yet, to fill while the program runs. It goes in a set block.</span><span lang="th">ลิสต์ที่ยังไม่มีค่าอะไรเลย ไว้เติมค่าทีหลังระหว่างที่โปรแกรมทำงาน ใช้ใส่ในบล็อกกำหนดค่า</span></div></a>
+</div>
+
+<h2 id="read"><span lang="en">Read</span><span lang="th">อ่าน</span></h2>
+<div class="cards">
+  <a class="card" id="b-length" href="lists/make.html#get"><div class="pic"><img lang="en" src="img/blocks/b-list_length-en.png" width="243" height="56" alt="length of list my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_length-th.png" width="275" height="56" alt="ความยาวของลิสต์ my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">length of list</span><span lang="th">ความยาวของลิสต์</span></b><span lang="en">How many values the list holds.</span><span lang="th">บอกว่าในลิสต์มีกี่ค่า</span></div></a>
+  <a class="card" id="b-get-at" href="lists/make.html#get"><div class="pic"><img lang="en" src="img/blocks/b-list_get_at-en.png" width="280" height="56" alt="my variable get value at 0" loading="lazy"><img lang="th" src="img/blocks/b-list_get_at-th.png" width="245" height="56" alt="my variable ดึงค่าที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get value at</span><span lang="th">ดึงค่าที่</span></b><span lang="en">The value at a position. The first value is at 0.</span><span lang="th">ให้ค่าที่อยู่ในตำแหน่งที่กำหนด โดยค่าแรกอยู่ที่ตำแหน่ง 0</span></div></a>
+  <div class="card" id="b-pop-at"><div class="pic"><img lang="en" src="img/blocks/b-list_pop_at-en.png" width="368" height="56" alt="my variable get and remove value at 0" loading="lazy"><img lang="th" src="img/blocks/b-list_pop_at-th.png" width="292" height="56" alt="my variable ดึงและลบค่าที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get and remove value at</span><span lang="th">ดึงและลบค่าที่</span></b><span lang="en">Gives the value at a position and takes it out of the list.</span><span lang="th">ให้ค่าที่ตำแหน่งที่กำหนด แล้วเอาค่านั้นออกจากลิสต์</span></div></div>
+  <div class="card" id="b-pop-last"><div class="pic"><img lang="en" src="img/blocks/b-list_pop_last-en.png" width="376" height="56" alt="get and remove last value from my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_pop_last-th.png" width="314" height="56" alt="ดึงและลบค่าสุดท้ายจาก my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get and remove last value</span><span lang="th">ดึงและลบค่าสุดท้าย</span></b><span lang="en">Gives the last value and takes it out of the list.</span><span lang="th">ให้ค่าสุดท้าย แล้วเอาค่านั้นออกจากลิสต์</span></div></div>
+  <div class="card" id="b-pop-first"><div class="pic"><img lang="en" src="img/blocks/b-list_pop_first-en.png" width="377" height="56" alt="get and remove first value from my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_pop_first-th.png" width="292" height="56" alt="ดึงและลบค่าแรกจาก my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get and remove first value</span><span lang="th">ดึงและลบค่าแรก</span></b><span lang="en">Gives the first value and takes it out of the list.</span><span lang="th">ให้ค่าแรก แล้วเอาค่านั้นออกจากลิสต์</span></div></div>
+  <a class="card" id="b-random" href="lists/make.html#random"><div class="pic"><img lang="en" src="img/blocks/b-list_random-en.png" width="317" height="56" alt="get random value from my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_random-th.png" width="239" height="56" alt="ดึงค่าสุ่มจาก my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get random value</span><span lang="th">ดึงค่าสุ่ม</span></b><span lang="en">One value of the list, picked at random. The list stays as it is.</span><span lang="th">สุ่มหยิบค่ามาหนึ่งค่าจากลิสต์ ส่วนลิสต์ยังอยู่ครบเหมือนเดิม</span></div></a>
+</div>
+
+<h2 id="modify"><span lang="en">Change</span><span lang="th">แก้ไข</span></h2>
+<div class="cards">
+  <a class="card" id="b-set-at" href="lists/change.html#set"><div class="pic"><img lang="en" src="img/blocks/b-list_set_at-en.png" width="405" height="64" alt="my variable set value at 0 to" loading="lazy"><img lang="th" src="img/blocks/b-list_set_at-th.png" width="413" height="64" alt="my variable กำหนดค่าที่ 0 เป็น" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">set value at</span><span lang="th">กำหนดค่าที่</span></b><span lang="en">Puts a new value at a position, in place of the old one.</span><span lang="th">ใส่ค่าใหม่ลงในตำแหน่งที่กำหนดแทนค่าเดิม</span></div></a>
+  <a class="card" id="b-push" href="lists/change.html"><div class="pic"><img lang="en" src="img/blocks/b-list_push-en.png" width="376" height="64" alt="my variable add value to end" loading="lazy"><img lang="th" src="img/blocks/b-list_push-th.png" width="346" height="64" alt="my variable เพิ่มค่า ที่ท้าย" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">add value to end</span><span lang="th">เพิ่มค่าที่ท้าย</span></b><span lang="en">Adds a value after the last one. The list grows by one.</span><span lang="th">เพิ่มค่าต่อท้ายลิสต์ ลิสต์จึงยาวขึ้นหนึ่งค่า</span></div></a>
+  <div class="card" id="b-remove-last"><div class="pic"><img lang="en" src="img/blocks/b-list_remove_last-en.png" width="319" height="64" alt="remove last value from my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_remove_last-th.png" width="270" height="64" alt="ลบค่าสุดท้ายจาก my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">remove last value</span><span lang="th">ลบค่าสุดท้าย</span></b><span lang="en">Takes the last value out of the list.</span><span lang="th">เอาค่าสุดท้ายออกจากลิสต์</span></div></div>
+  <div class="card" id="b-remove-first"><div class="pic"><img lang="en" src="img/blocks/b-list_remove_first-en.png" width="320" height="64" alt="remove first value from my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_remove_first-th.png" width="248" height="64" alt="ลบค่าแรกจาก my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">remove first value</span><span lang="th">ลบค่าแรก</span></b><span lang="en">Takes the first value out of the list.</span><span lang="th">เอาค่าแรกออกจากลิสต์</span></div></div>
+  <div class="card" id="b-insert-begin"><div class="pic"><img lang="en" src="img/blocks/b-list_insert_begin-en.png" width="389" height="64" alt="my variable insert at beginning" loading="lazy"><img lang="th" src="img/blocks/b-list_insert_begin-th.png" width="332" height="64" alt="my variable แทรก ที่ต้น" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">insert at beginning</span><span lang="th">แทรกที่ต้น</span></b><span lang="en">Puts a value in front of the first one.</span><span lang="th">ใส่ค่าไว้หน้าค่าแรกสุด</span></div></div>
+  <div class="card" id="b-insert-at"><div class="pic"><img lang="en" src="img/blocks/b-list_insert_at-en.png" width="364" height="64" alt="my variable insert at 0" loading="lazy"><img lang="th" src="img/blocks/b-list_insert_at-th.png" width="360" height="64" alt="my variable แทรก ที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">insert at</span><span lang="th">แทรกที่</span></b><span lang="en">Puts a value at a position. The values from there on move one place along.</span><span lang="th">ใส่ค่าลงในตำแหน่งที่กำหนด ค่าเดิมตั้งแต่ตำแหน่งนั้นเป็นต้นไปจะขยับถอยไปหนึ่งตำแหน่ง</span></div></div>
+  <div class="card" id="b-remove-at"><div class="pic"><img lang="en" src="img/blocks/b-list_remove_at-en.png" width="359" height="64" alt="my variable remove value at 0" loading="lazy"><img lang="th" src="img/blocks/b-list_remove_at-th.png" width="295" height="64" alt="my variable ลบค่าที่ 0" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">remove value at</span><span lang="th">ลบค่าที่</span></b><span lang="en">Takes the value at a position out of the list.</span><span lang="th">เอาค่าที่ตำแหน่งที่กำหนดออกจากลิสต์</span></div></div>
+</div>
+
+<h2 id="operations"><span lang="en">Operations</span><span lang="th">การดำเนินการ</span></h2>
+<div class="cards">
+  <div class="card" id="b-find-index"><div class="pic"><img lang="en" src="img/blocks/b-list_find_index-en.png" width="292" height="56" alt="my variable find index of" loading="lazy"><img lang="th" src="img/blocks/b-list_find_index-th.png" width="308" height="56" alt="my variable หาตำแหน่งของ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">find index of</span><span lang="th">หาตำแหน่งของ</span></b><span lang="en">The position of a value in the list.</span><span lang="th">หาว่าค่าที่ต้องการอยู่ตำแหน่งไหนในลิสต์</span></div></div>
+  <div class="card" id="b-reverse"><div class="pic"><img lang="en" src="img/blocks/b-list_reverse-en.png" width="212" height="64" alt="reverse my variable" loading="lazy"><img lang="th" src="img/blocks/b-list_reverse-th.png" width="217" height="64" alt="กลับลิสต์ my variable" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">reverse</span><span lang="th">กลับลิสต์</span></b><span lang="en">Turns the list back to front: the last value becomes the first.</span><span lang="th">กลับลำดับของลิสต์จากหลังมาหน้า ค่าสุดท้ายจะขึ้นมาเป็นค่าแรก</span></div></div>
+</div>
+<p lang="en">The Text block <a href="text.html#modify">split</a> also makes a list, from the parts of a text.</p>
+<p lang="th">บล็อก <a href="text.html#modify">แยก</a> ในหมวด Text ก็สร้างลิสต์ได้เหมือนกัน โดยตัดข้อความออกเป็นส่วน ๆ แล้วเก็บเป็นลิสต์</p>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">The List blocks need a GoGo Board 7 with firmware 3 or newer.</span><span lang="th">บล็อกลิสต์ต้องใช้กับ GoGo Board 7 ที่มีเฟิร์มแวร์ 3 ขึ้นไป</span></li>
+  <li><span lang="en">Positions start at 0:the first value is at 0, the second at 1.</span><span lang="th">ตำแหน่งในลิสต์เริ่มนับจาก 0 ค่าแรกอยู่ที่ตำแหน่ง 0 ค่าที่สองอยู่ที่ตำแหน่ง 1</span></li>
+  <li><span lang="en">Make the list with a set block before the other blocks use it. Every variable starts as the number 0, not as a list.</span><span lang="th">ต้องสร้างลิสต์ด้วยบล็อกกำหนดค่าก่อน บล็อกอื่นจึงจะใช้ลิสต์นั้นได้ เพราะตัวแปรทุกตัวเริ่มต้นเป็นเลข 0 ยังไม่ได้เป็นลิสต์</span></li>
+  <li><span lang="en">A list can hold numbers and texts. Texts need English letters, because Thai text stops the program.</span><span lang="th">ลิสต์เก็บได้ทั้งตัวเลขและข้อความ แต่ข้อความต้องเป็นตัวอักษรภาษาอังกฤษ เพราะข้อความภาษาไทยจะทำให้โปรแกรมหยุด</span></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

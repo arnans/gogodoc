@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>new infrared? and get infrared · GoGo Board 7</title>
+<meta name="claude:search" content="Reading an infrared remote with the GoGo Board 7 in GoGo Code: new infrared? and get infrared, finding each button's number, switching an output from the remote, and common mistakes. English and Thai.">
+<meta name="description" content="Reading an infrared remote with the GoGo Board 7 in GoGo Code: new infrared? and get infrared, finding each button's number, switching an output from the remote, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#f4511e"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a><ul><li><a href="../ir/remote.html" aria-current="page"><span lang="en">reading a remote</span><span lang="th">อ่านค่าจากรีโมต</span></a></li></ul></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../ir.html"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a><span aria-hidden="true">›</span><span><span lang="en">new infrared? and get infrared</span><span lang="th">มีอินฟราเรดใหม่? และ ค่าอินฟราเรด</span></span></nav><h1><span lang="en">new infrared? and get infrared</span><span lang="th">มีอินฟราเรดใหม่? และ ค่าอินฟราเรด</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-input__output__storage_new_ir-en.png" width="172" height="48" alt="new infrared? block" loading="lazy"><img lang="th" src="../img/blocks/b-input__output__storage_new_ir-th.png" width="188" height="48" alt="บล็อก มีอินฟราเรดใหม่?" loading="lazy"></div>
+<p class="lead" lang="en">These two blocks read an infrared remote. "new infrared?" tells us that a button was pressed, and "get infrared" gives that button's number.</p>
+<p class="lead" lang="th">สองบล็อกนี้ใช้อ่านสัญญาณจากรีโมตอินฟราเรด "มีอินฟราเรดใหม่?" บอกว่ามีคนกดปุ่มบนรีโมตแล้ว ส่วน "ค่าอินฟราเรด" บอกว่าปุ่มที่กดเป็นปุ่มหมายเลขอะไร</p>
+<div class="pic"><img lang="en" src="../img/blocks/b-input__output__storage_get_ir-en.png" width="140" height="48" alt="get infrared block" loading="lazy"><img lang="th" src="../img/blocks/b-input__output__storage_get_ir-th.png" width="144" height="48" alt="บล็อก ค่าอินฟราเรด" loading="lazy"></div>
+
+<h2 id="value"><span lang="en">The values</span><span lang="th">ค่าที่ได้</span></h2>
+<dl class="vals">
+  <dt><span lang="en">new infrared?</span><span lang="th">มีอินฟราเรดใหม่?</span></dt>
+  <dd><span lang="en">True when a new signal has come in. Reading "get infrared" sets it back to false until the next signal.</span><span lang="th">เป็นจริงเมื่อมีสัญญาณใหม่เข้ามา และเมื่อโปรแกรมอ่าน "ค่าอินฟราเรด" แล้ว ค่านี้จะกลับเป็นเท็จจนกว่าจะมีสัญญาณครั้งถัดไป</span></dd>
+  <dt><span lang="en">get infrared</span><span lang="th">ค่าอินฟราเรด</span></dt>
+  <dd><span lang="en">The number of the last button pressed, from 0 to 255. Each remote has its own numbers.</span><span lang="th">ตัวเลขของปุ่มล่าสุดที่กด มีค่าตั้งแต่ 0 ถึง 255 รีโมตแต่ละตัวใช้ตัวเลขไม่เหมือนกัน</span></dd>
+  <dt><span lang="en">After half a second</span><span lang="th">เมื่อผ่านไปครึ่งวินาที</span></dt>
+  <dd><span lang="en">"get infrared" reads 0 again half a second after the last signal.</span><span lang="th">"ค่าอินฟราเรด" จะกลับเป็น 0 เมื่อผ่านไปครึ่งวินาทีหลังสัญญาณล่าสุด</span></dd>
+  <dt><span lang="en">Remotes</span><span lang="th">รีโมตที่ใช้ได้</span></dt>
+  <dd><span lang="en">NEC remotes only. Sony remotes do not work.</span><span lang="th">เฉพาะรีโมตแบบ NEC เท่านั้น ส่วนรีโมตของ Sony ใช้ไม่ได้</span></dd>
+  <dt><span lang="en">Code 149</span><span lang="th">รหัส 149</span></dt>
+  <dd><span lang="en">Kept for the board: it starts and stops the program, and our program never sees it.</span><span lang="th">สงวนไว้ให้บอร์ดใช้เริ่มและหยุดโปรแกรม โปรแกรมของเราจึงไม่เคยได้รับรหัสนี้</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-ir-codes-en.png" width="371" height="361" alt="to start, forever: if new infrared? do show number get infrared, beep" loading="lazy"><img lang="th" src="../img/blocks/ex-ir-codes-th.png" width="363" height="361" alt="กำหนด start วนซ้ำตลอด: ถ้า มีอินฟราเรดใหม่? ทำ แสดงตัวเลข ค่าอินฟราเรด ส่งเสียงบี๊บ" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Find the number of each button</span><span lang="th">หาตัวเลขของแต่ละปุ่ม</span></h3>
+    <p lang="en">Point the remote at the board and press a button. The board beeps and shows that button's number. Write down the numbers of the buttons we want to use: our program needs them.</p>
+    <p lang="th">หันรีโมตมาทางบอร์ดแล้วกดปุ่ม บอร์ดจะส่งเสียงบี๊บและแสดงตัวเลขของปุ่มนั้นบนหน้าจอ ให้จดตัวเลขของปุ่มที่เราอยากใช้ไว้ เพราะเราต้องนำตัวเลขเหล่านี้ไปใส่ในโปรแกรม</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-ir-onoff-en.png" width="450" height="601" alt="to start: talk to output 1; forever: if new infrared? do: set button to get infrared; if button = 69 do turn on; else if button = 70 do turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-ir-onoff-th.png" width="510" height="601" alt="กำหนด start: สั่งงานเอาต์พุต 1 วนซ้ำตลอด: ถ้า มีอินฟราเรดใหม่? ทำ: กำหนดค่า button เป็น ค่าอินฟราเรด ถ้า button = 69 ทำ ให้เปิด นอกเหนือจากนี้ ถ้า button = 70 ทำ ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Switch a light from the remote</span><span lang="th">เปิดปิดไฟด้วยรีโมต</span></h3>
+    <p lang="en">One button turns output 1 on and another turns it off. Put in the numbers we found with the first example, instead of 69 and 70.</p>
+    <p lang="th">ปุ่มหนึ่งใช้เปิดเอาต์พุต 1 และอีกปุ่มใช้ปิด ให้เปลี่ยนเลข 69 และ 70 ในตัวอย่างเป็นตัวเลขของปุ่มที่เราหาได้จากตัวอย่างแรก</p>
+    <p lang="en">The program keeps the number in a variable, <b>button</b>, as soon as it arrives. Both checks then use the same number, even after "get infrared" has gone back to 0.</p>
+    <p lang="th">โปรแกรมเก็บตัวเลขไว้ในตัวแปร <b>button</b> ทันทีที่ได้รับสัญญาณ เงื่อนไขทั้งสองข้อจึงตรวจจากตัวเลขเดียวกัน แม้ว่า "ค่าอินฟราเรด" จะกลับเป็น 0 ไปแล้วก็ตาม</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set button 0
+  output1,
+  forever
+  [
+    _if newir?
+    [
+      set button (ir ) 
+      _if ( button = 69 )
+      [
+        on
+      ]
+      _then ( button = 70 )
+      [
+        off
+      ]
+    ]
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">Nothing happens when we press the remote</span><span lang="th">กดรีโมตแล้วไม่มีอะไรเกิดขึ้น</span></h3>
+<p lang="en">The board understands NEC remotes only. Try the first example: if the board never beeps, the remote probably uses another kind of signal. Also point the remote at the receiver, below the screen on the left.</p>
+<p lang="th">บอร์ดอ่านได้เฉพาะรีโมตแบบ NEC ลองรันตัวอย่างแรกดูก่อน ถ้าบอร์ดไม่ส่งเสียงบี๊บเลย รีโมตตัวนั้นก็น่าจะใช้สัญญาณแบบอื่น และอย่าลืมหันรีโมตไปทางตัวรับอินฟราเรดที่อยู่ใต้หน้าจอทางซ้ายด้วย</p>
+<h3><span lang="en">The number is 0</span><span lang="th">ตัวเลขที่ได้เป็น 0</span></h3>
+<p lang="en">"get infrared" reads 0 half a second after the last signal. Read it right after "new infrared?" is true, or keep it in a variable as the second example does.</p>
+<p lang="th">"ค่าอินฟราเรด" จะกลับเป็น 0 เมื่อผ่านไปครึ่งวินาทีหลังสัญญาณล่าสุด เราจึงควรอ่านค่าทันทีหลังจาก "มีอินฟราเรดใหม่?" เป็นจริง หรือเก็บค่าไว้ในตัวแปรเหมือนในตัวอย่างที่สอง</p>
+<h3><span lang="en">One button starts and stops the program</span><span lang="th">มีปุ่มหนึ่งสั่งเริ่มและหยุดโปรแกรมเอง</span></h3>
+<p lang="en">That button sends code 149, which the board keeps for Run and Stop. Choose other buttons for our program.</p>
+<p lang="th">ปุ่มนั้นส่งรหัส 149 ซึ่งบอร์ดสงวนไว้ใช้สั่ง Run และ Stop ในโปรแกรมของเราจึงควรเลือกใช้ปุ่มอื่น</p>
+<h3><span lang="en">The action repeats while we hold the button</span><span lang="th">กดปุ่มค้างไว้แล้วคำสั่งทำงานซ้ำ</span></h3>
+<p lang="en">A remote sends the number again and again while a button is held down, so "new infrared?" keeps turning true. Press and let go for a single action.</p>
+<p lang="th">ถ้าเรากดปุ่มค้างไว้ รีโมตจะส่งตัวเลขซ้ำไปเรื่อย ๆ "มีอินฟราเรดใหม่?" จึงเป็นจริงซ้ำหลายครั้ง ถ้าอยากให้คำสั่งทำงานแค่ครั้งเดียว ก็กดแล้วปล่อยทันที</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li>
+  <li><a href="../sensing.html#board"><span lang="en">The board's built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></a></li>
+  <li><a href="../ir.html"><span lang="en">All IR Control blocks</span><span lang="th">บล็อกรีโมตคอนโทรลทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

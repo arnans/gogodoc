@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The board · GoGo Board 7</title>
+<meta name="claude:search" content="A tour of the GoGo Board 7 hardware: both sides of the board with every port, switch, button, LED and chip numbered and explained, in English and Thai.">
+<meta name="description" content="A tour of the GoGo Board 7 hardware: both sides of the board with every port, switch, button, LED and chip numbered and explained, in English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="hardware.html" style="--c:#7f0959" aria-current="page"><span lang="en">The board</span><span lang="th">บอร์ด</span></a><ul><li><a href="hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li><li><a href="hardware/power-usb.html"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li><li><a href="hardware/screen.html"><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></a></li><li><a href="hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li></ul></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">The board</span><span lang="th">บอร์ด</span></span></nav><p><span class="chip" style="--c:#7f0959"><i class="fa fa-microchip" aria-hidden="true"></i> <span lang="en">The board</span><span lang="th">บอร์ด</span></span></p>
+<h1><span lang="en">The GoGo Board 7</span><span lang="th">รู้จัก GoGo Board 7</span></h1>
+<p class="lead" lang="en">A tour of the board: what each port, switch and light is for, and where to find it. Hold the board face up, with the words “GoGo Board” the right way round, and follow the numbers.</p>
+<p class="lead" lang="th">มาดูกันว่าพอร์ต สวิทช์ และไฟแต่ละดวงบนบอร์ดมีไว้ทำอะไร และอยู่ตรงไหน ให้วางบอร์ดหงายขึ้น หันให้อ่านคำว่า “GoGo Board” ได้ไม่กลับหัว แล้วไล่ดูตามหมายเลขในภาพได้เลย</p>
+
+<h2 id="top"><span lang="en">The top</span><span lang="th">ด้านบนของบอร์ด</span></h2>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-top.webp" width="1400" height="1338" alt="Top of the GoGo Board 7 with its parts numbered">
+    <a class="mk" href="hardware/ports.html#inputs" style="left:54%;top:94%">1</a>
+    <a class="mk" href="hardware/ports.html#outputs" style="left:51%;top:3.5%">2</a>
+    <a class="mk" href="hardware/ports.html#servos" style="left:10.5%;top:25%">3</a>
+    <a class="mk" href="hardware/ports.html#tasmota" style="left:9.5%;top:64.6%">4</a>
+    <a class="mk" href="hardware/ports.html#tasmota" style="left:22%;top:86%">5</a>
+    <a class="mk" href="hardware/ports.html#addons" style="left:88%;top:76%">6</a>
+    <a class="mk" href="hardware/ports.html#chain" style="left:77.6%;top:7%">7</a>
+    <a class="mk" href="hardware/power-usb.html#switch" style="left:83%;top:21%">8</a>
+    <a class="mk" href="hardware/power-usb.html#usb" style="left:92.5%;top:32.5%">9</a>
+    <a class="mk" href="hardware/screen.html#screen" style="left:54.9%;top:50.4%">10</a>
+    <a class="mk" href="hardware/screen.html#joystick" style="left:84%;top:49.4%">11</a>
+    <a class="mk" href="hardware/screen.html#leds" style="left:52.5%;top:20%">12</a>
+    <a class="mk" href="sensing.html#board" style="left:60%;top:76%">13</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Sensor inputs 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></b><span lang="en">White, along the bottom (Inputs). Port 1 is on the left.</span><span lang="th">ขั้วต่อสีขาวเรียงอยู่ด้านล่างตรงป้าย Inputs โดยพอร์ต 1 อยู่ซ้ายสุด</span></div></li>
+    <li><div><b><span lang="en">Outputs 1 to 4</span><span lang="th">พอร์ตเอาต์พุต 1 ถึง 4</span></b><span lang="en">For DC motors and lights, along the top. Port 1 is on the right.</span><span lang="th">เรียงอยู่ด้านบน ใช้ต่อมอเตอร์ DC และไฟ โดยพอร์ต 1 อยู่ขวาสุด</span></div></li>
+    <li><div><b><span lang="en">Servos &amp; Relays 1 to 4</span><span lang="th">พอร์ตเซอร์โวและรีเลย์ 1 ถึง 4</span></b><span lang="en">The yellow connectors. Port 1 is at the top.</span><span lang="th">ขั้วต่อสีเหลือง โดยพอร์ต 1 อยู่บนสุด</span></div></li>
+    <li><div><b><span lang="en">Configurable 1 and 2</span><span lang="th">พอร์ต Configurable 1 และ 2</span></b><span lang="en">Green. They belong to the Tasmota co-processor.</span><span lang="th">ขั้วต่อสีเขียว เป็นพอร์ตของหน่วยประมวลผลร่วมที่รัน Tasmota</span></div></li>
+    <li><div><b>Multi</b><span lang="en">Purple: digital (I2C) sensors for the co-processor.</span><span lang="th">ขั้วต่อสีม่วง ใช้ต่อเซ็นเซอร์แบบดิจิทัล (I2C) เข้ากับหน่วยประมวลผลร่วม</span></div></li>
+    <li><div><b><span lang="en">Add-on 1 and 2</span><span lang="th">พอร์ต Add-on 1 และ 2</span></b><span lang="en">For add-on modules: Add-on 1 is I2C, Add-on 2 is UART.</span><span lang="th">ใช้ต่อโมดูลเสริม โดย Add-on 1 เป็นแบบ I2C ส่วน Add-on 2 เป็นแบบ UART</span></div></li>
+    <li><div><b><span lang="en">Output extension</span><span lang="th">พอร์ตต่อขยายเอาต์พุต</span></b><span lang="en">Next to the chain-link symbol, for extension boards.</span><span lang="th">อยู่ข้างสัญลักษณ์ข้อโซ่ ใช้ต่อบอร์ดขยายเพิ่ม</span></div></li>
+    <li><div><b><span lang="en">On/off switch</span><span lang="th">สวิทช์เปิดปิด</span></b><span lang="en">Above the USB-C port.</span><span lang="th">อยู่เหนือพอร์ต USB-C</span></div></li>
+    <li><div><b>USB-C</b><span lang="en">Power, and the connection to GoGo Code.</span><span lang="th">ใช้จ่ายไฟและเชื่อมต่อกับ GoGo Code</span></div></li>
+    <li><div><b><span lang="en">Colour screen</span><span lang="th">หน้าจอสี</span></b><span lang="en">1.8 inches. Shows the board's menus and what programs display.</span><span lang="th">ขนาด 1.8 นิ้ว แสดงเมนูของบอร์ดและสิ่งที่โปรแกรมสั่งให้แสดง</span></div></li>
+    <li><div><b><span lang="en">Joystick</span><span lang="th">จอยสติก</span></b><span lang="en">Five ways: up, down, left, right and press.</span><span lang="th">ใช้ได้ 5 แบบ คือ โยกขึ้น ลง ซ้าย ขวา และกดลงตรง ๆ</span></div></li>
+    <li><div><b><span lang="en">Run LEDs A, B, C</span><span lang="th">ไฟ A, B, C</span></b><span lang="en">Light up in turn while a program runs.</span><span lang="th">ติดสลับวนกันไปตลอดเวลาที่โปรแกรมรันอยู่</span></div></li>
+    <li><div><b><span lang="en">Built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></b><span lang="en">Light, proximity, motion, temperature, humidity, IR. <a href="sensing.html#board">Where each one is</a>.</span><span lang="th">แสง ระยะใกล้ การเคลื่อนไหว อุณหภูมิ ความชื้น และอินฟราเรด <a href="sensing.html#board">ดูตำแหน่งของแต่ละตัว</a></span></div></li>
+  </ol>
+</div>
+<div class="note">
+  <p lang="en">This drawing is revision 7C. On the real board, Add-on 1 (the lower connector) is <b>black</b> and Add-on 2 (the upper one) is <b>blue</b>: the drawing shows the two colours swapped. Next to every port there is a small coloured light that shows what the port is doing.</p>
+  <p lang="th">ภาพนี้วาดจากบอร์ดรุ่น 7C และสีของขั้วต่อ Add-on สองตัวในภาพสลับกันอยู่ บนบอร์ดจริง Add-on 1 (ขั้วต่อตัวล่าง) เป็น<b>สีดำ</b> ส่วน Add-on 2 (ตัวบน) เป็น<b>สีน้ำเงิน</b> นอกจากนี้ ข้างพอร์ตทุกพอร์ตยังมีไฟสีดวงเล็ก ๆ คอยบอกว่าพอร์ตนั้นกำลังทำอะไรอยู่</p>
+</div>
+
+<h2 id="bottom"><span lang="en">The underside</span><span lang="th">ด้านล่างของบอร์ด</span></h2>
+<p lang="en">Turn the board over and everything swaps sides: the main processor, which is under the right half of the screen, now shows on the left.</p>
+<p lang="th">พอพลิกบอร์ดคว่ำลง ทุกอย่างก็สลับซ้ายขวากันหมด อย่างหน่วยประมวลผลหลักที่อยู่ใต้หน้าจอฝั่งขวา ก็จะไปอยู่ทางซ้ายแทน</p>
+<div class="board">
+  <figure>
+    <img src="img/board/gogo7c-bottom.webp" width="1400" height="1314" alt="Underside of the GoGo Board 7 with its parts numbered">
+    <span class="mk" style="left:17%;top:49%">1</span>
+    <span class="mk" style="left:68%;top:49%">2</span>
+    <span class="mk" style="left:13.5%;top:19.7%">3</span>
+    <span class="mk" style="left:73%;top:93%">4</span>
+    <span class="mk" style="left:93%;top:52%">5</span>
+    <span class="mk" style="left:46%;top:46%">6</span>
+    <span class="mk" style="left:44%;top:5%">7</span>
+    <span class="mk" style="left:62%;top:29%">8</span>
+    <span class="mk" style="left:48%;top:66%">9</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Main processor (ESP32-S3)</span><span lang="th">หน่วยประมวลผลหลัก (ESP32-S3)</span></b><span lang="en">Runs the GoGo firmware and our program. 16 MB flash, 8 MB RAM.</span><span lang="th">รันเฟิร์มแวร์ GoGo และโปรแกรมของเรา มีหน่วยความจำแฟลช 16 MB และ RAM 8 MB</span></div></li>
+    <li><div><b><span lang="en">Co-processor (ESP32-C3)</span><span lang="th">หน่วยประมวลผลร่วม (ESP32-C3)</span></b><span lang="en">Runs Tasmota, for the Configurable and Multi ports.</span><span lang="th">รันโปรแกรม Tasmota เพื่อดูแลพอร์ต Configurable และ Multi</span></div></li>
+    <li><div><b><span lang="en">Boot button, main processor</span><span lang="th">ปุ่ม Boot ของหน่วยประมวลผลหลัก</span></b><span lang="en">Only for updating old firmware by hand.</span><span lang="th">ใช้เฉพาะตอนที่ต้องอัปเดตเฟิร์มแวร์รุ่นเก่าเองด้วยมือ</span></div></li>
+    <li><div><b><span lang="en">Boot button, co-processor</span><span lang="th">ปุ่ม Boot ของหน่วยประมวลผลร่วม</span></b><span lang="en">For updating the co-processor.</span><span lang="th">ใช้ตอนอัปเดตหน่วยประมวลผลร่วม</span></div></li>
+    <li><div><b><span lang="en">Co-processor USB-C</span><span lang="th">พอร์ต USB-C ของหน่วยประมวลผลร่วม</span></b><span lang="en">On the edge, for updating the co-processor. Programs go through the main USB-C.</span><span lang="th">อยู่ที่ขอบบอร์ด ใช้อัปเดตหน่วยประมวลผลร่วม ส่วนโปรแกรมของเราต้องส่งผ่านพอร์ต USB-C ตัวหลัก</span></div></li>
+    <li><div><b><span lang="en">Buzzer</span><span lang="th">ลำโพงบัซเซอร์</span></b><span lang="en">Makes the beeps.</span><span lang="th">ส่งเสียงบี๊บ</span></div></li>
+    <li><div><b><span lang="en">Motor drivers</span><span lang="th">วงจรขับมอเตอร์</span></b><span lang="en">One for each output port, about 1 A each.</span><span lang="th">มีพอร์ตเอาต์พุตละ 1 ตัว แต่ละตัวจ่ายกระแสได้ประมาณ 1 A</span></div></li>
+    <li><div><b><span lang="en">Current limiter</span><span lang="th">วงจรจำกัดกระแส</span></b><span lang="en">Protects the servo and relay ports.</span><span lang="th">ช่วยป้องกันพอร์ตเซอร์โวและรีเลย์</span></div></li>
+    <li><div><b><span lang="en">Expansion pins</span><span lang="th">ขาต่อขยาย</span></b><span lang="en">A pin header for extra hardware.</span><span lang="th">แถวขาสำหรับต่ออุปกรณ์เพิ่มเติม</span></div></li>
+  </ol>
+</div>
+
+<h2><span lang="en">Learn more</span><span lang="th">อ่านต่อ</span></h2>
+<div class="cards">
+  <a class="card" href="hardware/ports.html"><div class="txt"><b><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></b><span lang="en">What plugs in where, and which way round.</span><span lang="th">อุปกรณ์แต่ละอย่างเสียบพอร์ตไหน และต้องหันขั้วต่อด้านไหน</span></div></a>
+  <a class="card" href="hardware/power-usb.html"><div class="txt"><b><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></b><span lang="en">Switching on, enough power for motors, connecting, updating.</span><span lang="th">การเปิดบอร์ด การจ่ายไฟให้พอสำหรับมอเตอร์ การเชื่อมต่อ และการอัปเดต</span></div></a>
+  <a class="card" href="hardware/screen.html"><div class="txt"><b><span lang="en">Screen, joystick and lights</span><span lang="th">หน้าจอ จอยสติก และไฟ</span></b><span lang="en">The board's own menus, the Run LEDs and the port lights.</span><span lang="th">เมนูบนบอร์ด ไฟ A, B, C และไฟข้างพอร์ต</span></div></a>
+  <a class="card" href="hardware/revisions.html"><div class="txt"><b><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></b><span lang="en">7C to 7F, and which features need firmware 4.0.</span><span lang="th">บอร์ดรุ่น 7C ถึง 7F และความสามารถที่ต้องใช้เฟิร์มแวร์ 4.0</span></div></a>
+</div>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

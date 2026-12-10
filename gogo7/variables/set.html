@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>set variable to · GoGo Board 7</title>
+<meta name="claude:search" content="The set variable to block of GoGo Code for the GoGo Board 7, and the block that reads a variable back: numbers and text, the brightest light seen so far as an example drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The set variable to block of GoGo Code for the GoGo Board 7, and the block that reads a variable back: numbers and text, the brightest light seen so far as an example drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#a53a6f"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a><ul><li><a href="../variables/set.html" aria-current="page"><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></a></li><li><a href="../variables/change.html"><span lang="en">increase / decrease by</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ</span></a></li></ul></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../variables.html"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a><span aria-hidden="true">›</span><span><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></span></nav><h1><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-variables_set-en.png" width="252" height="64" alt="set my variable to 0 block" loading="lazy"><img lang="th" src="../img/blocks/b-variables_set-th.png" width="298" height="64" alt="บล็อก กำหนดค่า my variable เป็น 0" loading="lazy"></div>
+<p class="lead" lang="en">Puts a value into a variable. Whatever the variable held before is replaced.</p>
+<p class="lead" lang="th">บล็อกนี้ใส่ค่าลงในตัวแปร ค่าใหม่จะเข้าไปแทนที่ค่าเดิม ไม่ว่าเดิมตัวแปรจะเก็บอะไรไว้ก็ตาม</p>
+
+<h2><span lang="en">What we can put in</span><span lang="th">ค่าที่ใส่ได้</span></h2>
+<dl class="vals">
+  <dt><span lang="en">A number</span><span lang="th">ตัวเลข</span></dt>
+  <dd><span lang="en">Typed in, or from a block such as a sensor or a calculation.</span><span lang="th">พิมพ์ลงไปเอง หรือใช้ค่าจากบล็อกอื่น เช่น เซ็นเซอร์หรือการคำนวณ</span></dd>
+  <dt id="text"><span lang="en">A text</span><span lang="th">ข้อความ</span></dt>
+  <dd><span lang="en">The second set block in the category holds "hello". Use English letters, because Thai text stops the program.</span><span lang="th">บล็อกกำหนดค่าอันที่สองในหมวดนี้ใส่คำว่า "hello" ไว้ ข้อความต้องเป็นตัวอักษรภาษาอังกฤษ เพราะข้อความภาษาไทยทำให้โปรแกรมหยุด</span></dd>
+  <dt><span lang="en">A list</span><span lang="th">ลิสต์</span></dt>
+  <dd><span lang="en">See <a href="../lists.html">List</a>.</span><span lang="th">ดูได้ที่หน้า<a href="../lists.html">ลิสต์</a></span></dd>
+  <dt><span lang="en">Empty slot</span><span lang="th">ช่องว่าง</span></dt>
+  <dd><span lang="en">Sets the variable to 0.</span><span lang="th">ถ้าปล่อยช่องว่างไว้ ตัวแปรจะมีค่าเป็น 0</span></dd>
+</dl>
+<div class="pic"><img lang="en" src="../img/blocks/b-variables_set-2-en.png" width="284" height="64" alt="set my variable to hello block" loading="lazy"><img lang="th" src="../img/blocks/b-variables_set-2-th.png" width="330" height="64" alt="บล็อก กำหนดค่า my variable เป็น hello" loading="lazy"></div>
+
+<h2 id="read"><span lang="en">Reading the value back</span><span lang="th">การอ่านค่ากลับมาใช้</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/b-variables_get-en.png" width="134" height="48" alt="my variable block" loading="lazy"><img lang="th" src="../img/blocks/b-variables_get-th.png" width="134" height="48" alt="บล็อก my variable" loading="lazy"></div>
+<p lang="en">The round block with the variable's name gives the value the variable holds at that moment. Drop it into any slot that takes a value: show number, a comparison, a calculation, or another set block.</p>
+<p lang="th">บล็อกทรงมนที่มีชื่อตัวแปร จะให้ค่าที่ตัวแปรเก็บอยู่ตอนนั้น เรานำบล็อกนี้ไปใส่ในช่องที่รับค่าได้ทุกช่อง เช่น บล็อกแสดงตัวเลข บล็อกเปรียบเทียบ บล็อกคำนวณ หรือบล็อกกำหนดค่าอีกตัวหนึ่ง</p>
+
+<h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-variables-brightest-en.png" width="435" height="465" alt="to start: set brightest to 0; forever: if illuminance &gt; brightest, set brightest to illuminance; show number brightest; wait 500 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-variables-brightest-th.png" width="437" height="465" alt="กำหนด start: กำหนดค่า brightest เป็น 0 วนซ้ำตลอด: ถ้า illuminance &gt; brightest กำหนดค่า brightest เป็น illuminance แสดงตัวเลข brightest รอ 500 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Remember the brightest light</span><span lang="th">จำค่าแสงที่สว่างที่สุด</span></h3>
+    <p lang="en">The variable <b>brightest</b> starts at 0. Whenever the light is brighter than the value it holds, the program sets it to the new reading. The display always shows the brightest light seen since we pressed Run.</p>
+    <p lang="th">ตัวแปร <b>brightest</b> เริ่มต้นที่ 0 เมื่อไรที่แสงสว่างกว่าค่าที่ตัวแปรเก็บไว้ โปรแกรมก็จะเก็บค่าที่อ่านได้ใหม่ลงไปแทน หน้าจอจึงแสดงค่าแสงที่สว่างที่สุดตั้งแต่เรากดรัน อยู่เสมอ</p>
+    <p lang="en">Shine a torch at the board, then take it away: the number stays at the highest value.</p>
+    <p lang="th">ลองส่องไฟฉายไปที่บอร์ดแล้วเอาไฟฉายออก ตัวเลขบนหน้าจอก็ยังค้างอยู่ที่ค่าสูงสุด</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set brightest 0
+  set brightest (0) 
+  forever
+  [
+    _if ( (readboardsensor 1) &gt; brightest )
+    [
+      set brightest (readboardsensor 1) 
+    ]
+    show brightest
+    wait 500
+   ]
+end</code></pre></details>
+<p lang="en">In the code, the first line <code>set brightest 0</code> comes from the editor: it sets every variable we use to 0 when the program starts.</p>
+<p lang="th">ในโค้ด บรรทัดแรก <code>set brightest 0</code> เป็นบรรทัดที่ GoGo Code ใส่ให้เอง เพื่อตั้งค่าตัวแปรทุกตัวที่เราใช้ให้เป็น 0 ตอนโปรแกรมเริ่มทำงาน</p>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The value goes back to 0 after each run</span><span lang="th">ค่ากลับเป็น 0 ทุกครั้งที่สั่ง Run ใหม่</span></h3>
+<p lang="en">Every variable starts at 0 each time the program runs. The board does not keep a variable's value from one run to the next.</p>
+<p lang="th">ทุกครั้งที่โปรแกรมเริ่มทำงาน ตัวแปรทุกตัวจะเริ่มที่ 0 ใหม่ เพราะบอร์ดไม่ได้จำค่าในตัวแปรจากรอบก่อนไว้ให้</p>
+<h3><span lang="en">The set block is inside the loop</span><span lang="th">วางบล็อกกำหนดค่าไว้ในลูป</span></h3>
+<p lang="en">A "set … to 0" inside "forever" puts the value back to 0 on every round, so a count never grows. Put the starting value before the loop.</p>
+<p lang="th">ถ้าวางบล็อก "กำหนดค่า … เป็น 0" ไว้ในลูปวนซ้ำตลอด ค่าจะกลับเป็น 0 ทุกรอบ ตัวนับจึงไม่เพิ่มขึ้นเลย ให้วางบล็อกกำหนดค่าเริ่มต้นไว้ก่อนเข้าลูป</p>
+<h3><span lang="en">"I don't understand '1'" when we download</span><span lang="th">ดาวน์โหลดแล้วขึ้นว่า "I don't understand '1'"</span></h3>
+<p lang="en">A variable is named like n1. Names that start with n and a digit clash with the board's language, and so do names that start with message, talkto or getultrasonic. Rename the variable.</p>
+<p lang="th">สาเหตุคือมีตัวแปรที่ตั้งชื่อแบบ n1 ชื่อที่ขึ้นต้นด้วย n ตามด้วยตัวเลขจะไปชนกับคำในภาษาของบอร์ด ชื่อที่ขึ้นต้นด้วย message, talkto หรือ getultrasonic ก็เป็นแบบเดียวกัน ให้ตั้งชื่อตัวแปรใหม่</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>set my_variable 0</code> · <code>my_variable</code></p>
+  <p lang="en">Spaces in a name become <code>_</code>.</p>
+  <p lang="th">ช่องว่างในชื่อตัวแปรจะเปลี่ยนเป็น <code>_</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../variables/change.html"><span lang="en">increase / decrease by</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ</span></a></li>
+  <li><a href="../text/join.html"><span lang="en">join</span><span lang="th">ต่อข้อความ</span></a></li>
+  <li><a href="../variables.html"><span lang="en">All Variables blocks</span><span lang="th">บล็อกตัวแปรทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>when, every, run in background · GoGo Board 7</title>
+<meta name="claude:search" content="The Background blocks of GoGo Code for the GoGo Board 7: when, every, run in background and stop run in background. Why they sit loose and still run, two example programs and common mistakes. English and Thai.">
+<meta name="description" content="The Background blocks of GoGo Code for the GoGo Board 7: when, every, run in background and stop run in background. Why they sit loose and still run, two example programs and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#813aa5"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a><ul><li><a href="../advanced/cloud-services.html"><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></a></li><li><a href="../advanced/background.html" aria-current="page"><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></a></li><li><a href="../advanced/multi-configurable.html"><span lang="en">Multi & Configurable</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้</span></a></li><li><a href="../advanced/remote-sensor.html"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></a></li><li><a href="../advanced/vernier.html">Vernier</a></li><li><a href="../advanced/filter.html">Filter</a></li></ul></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../advanced.html">Advanced</a><span aria-hidden="true">›</span><span><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></span></nav><h1><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-background_when-en.png" width="168" height="129" alt="when ( ) do block" loading="lazy"><img lang="th" src="../img/blocks/b-background_when-th.png" width="168" height="129" alt="บล็อก when ( ) do" loading="lazy"></div>
+<p class="lead" lang="en">The Background blocks let the board do several things at once. Each one starts a background task that runs alongside "to start", so one part of our program can watch a button while another part blinks a light.</p>
+<p class="lead" lang="th">บล็อกในกลุ่ม Background ช่วยให้บอร์ดทำหลายอย่างไปพร้อมกันได้ บล็อกแต่ละตัวจะเริ่มงานเบื้องหลังขึ้นมาหนึ่งงาน ซึ่งทำไปพร้อม ๆ กับ "กำหนด start" โปรแกรมของเราจึงให้ส่วนหนึ่งคอยดูปุ่มกด ขณะที่อีกส่วนหนึ่งกะพริบไฟไปด้วยได้</p>
+
+<h2 id="loose"><span lang="en">They sit loose and still run</span><span lang="th">วางแยกไว้ก็ยังทำงาน</span></h2>
+<p lang="en">"when ( ) do", "every ( ) (ms) do" and "run in background" have no connector on top. We place them on their own on the workspace, not inside "to start". The editor moves their code to the beginning of "to start", so they start as soon as the program runs.</p>
+<p lang="th">บล็อก "when ( ) do", "every ( ) (ms) do" และ "run in background" ไม่มีรอยต่อด้านบน เราจึงวางบล็อกเหล่านี้แยกไว้บนพื้นที่ทำงาน ไม่ต้องใส่ไว้ใน "กำหนด start" เพราะ GoGo Code จะย้ายโค้ดของบล็อกเหล่านี้ไปไว้ตอนต้นของ "กำหนด start" ให้เอง บล็อกจึงเริ่มทำงานทันทีที่รันโปรแกรม</p>
+<p lang="en">This is special to these blocks. Any other stack left loose on the workspace is not part of the program and does not run.</p>
+<p lang="th">ข้อนี้ใช้ได้กับบล็อกกลุ่มนี้เท่านั้นนะ ถ้าเป็นบล็อกชุดอื่นที่วางแยกไว้บนพื้นที่ทำงาน บล็อกชุดนั้นจะไม่นับเป็นส่วนหนึ่งของโปรแกรม และจะไม่ทำงาน</p>
+
+<h2><span lang="en">The four blocks</span><span lang="th">บล็อกทั้งสี่ตัว</span></h2>
+<dl class="vals">
+  <dt id="when">when ( ) do</dt>
+  <dd><span lang="en">Keeps checking its condition. It runs its blocks once each time the condition changes from false to true, not again and again while it stays true. If the condition is already true when the program starts, it runs once right away. While its blocks run, the condition is not checked.</span><span lang="th">คอยตรวจเงื่อนไขอยู่ตลอด พอเงื่อนไขเปลี่ยนจากเท็จเป็นจริงเมื่อไร ก็จะทำงานตามบล็อกข้างในหนึ่งรอบ ถ้าเงื่อนไขยังเป็นจริงค้างอยู่ก็จะไม่ทำซ้ำ แต่ถ้าเงื่อนไขเป็นจริงอยู่แล้วตั้งแต่โปรแกรมเริ่ม บล็อกนี้ก็จะทำงานหนึ่งรอบทันที ส่วนระหว่างที่บล็อกข้างในกำลังทำงาน บอร์ดจะยังไม่ตรวจเงื่อนไข</span></dd>
+  <dt id="every">every ( ) (ms) do</dt>
+  <dd><span lang="en">Repeats its blocks for ever. After each round it waits for the time we set, so the real time between rounds is that time plus the time the blocks take.</span><span lang="th">ทำงานตามบล็อกข้างในซ้ำไปเรื่อย ๆ พอจบแต่ละรอบก็รอตามเวลาที่ตั้งไว้ ระยะห่างจริงระหว่างรอบจึงเท่ากับเวลาที่ตั้งไว้บวกกับเวลาที่บล็อกข้างในใช้ทำงาน</span></dd>
+  <dt id="run">run in background</dt>
+  <dd><span lang="en">Runs its blocks once, then the task ends. To repeat, put a "forever" inside it, or use "every ( ) (ms) do", which does exactly that.</span><span lang="th">ทำงานตามบล็อกข้างในหนึ่งครั้งแล้วจบงาน ถ้าอยากให้ทำซ้ำ ให้ใส่บล็อกวนซ้ำตลอดไว้ข้างใน หรือใช้ "every ( ) (ms) do" แทน เพราะบล็อกนั้นทำซ้ำให้อยู่แล้ว</span></dd>
+  <dt id="stop">stop run in background</dt>
+  <dd><span lang="en">Stops only the task it is in, so it belongs inside a "when", "every" or "run in background" block. No block can stop a different task. The Stop button stops everything.</span><span lang="th">หยุดเฉพาะงานที่บล็อกนี้อยู่ข้างใน เราจึงวางบล็อกนี้ไว้ในบล็อก "when", "every" หรือ "run in background" ส่วนการสั่งหยุดงานอื่นนั้นไม่มีบล็อกไหนทำได้ ถ้าอยากหยุดทุกอย่าง ให้กดปุ่มหยุด</span></dd>
+</dl>
+<p lang="en">All tasks share the same variables. They take turns, one instruction at a time, so a "wait" in one task does not pause the others.</p>
+<p lang="th">ทุกงานใช้ตัวแปรชุดเดียวกัน และผลัดกันทำงานทีละคำสั่ง ถ้างานหนึ่ง "รอ" อยู่ งานอื่นจึงไม่ต้องหยุดรอไปด้วย</p>
+<p lang="en">Up to 32 background tasks can run at the same time. A task that has ended frees its place for a new one.</p>
+<p lang="th">งานเบื้องหลังทำงานพร้อมกันได้ไม่เกิน 32 งาน และเมื่องานไหนจบแล้ว ที่ของงานนั้นก็จะว่างให้งานใหม่ใช้ได้</p>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-every-en.png" width="363" height="593" alt="to start, forever: show number sensor 1, wait 200 ms. Loose: every 1000 ms do: talk to output 1, turn on, wait 200 ms, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-every-th.png" width="369" height="593" alt="กำหนด start วนซ้ำตลอด: แสดงตัวเลข เซ็นเซอร์ 1 รอ 200 มิลลิวินาที และวางแยกไว้: every 1000 (ms) do: สั่งงานเอาต์พุต 1 ให้เปิด รอ 200 มิลลิวินาที ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Blink while showing a reading</span><span lang="th">กะพริบไฟไปพร้อมกับแสดงค่า</span></h3>
+    <p lang="en">"to start" shows the reading of sensor 1 five times a second. At the same time, "every" switches output 1 on for 200 ms in each round, so a light on output 1 blinks. Neither loop slows the other down.</p>
+    <p lang="th">"กำหนด start" แสดงค่าจากเซ็นเซอร์ 1 ประมาณวินาทีละ 5 ครั้ง ส่วนบล็อก "every" ก็เปิดเอาต์พุต 1 รอบละ 200 มิลลิวินาทีไปพร้อมกัน ไฟที่ต่อกับเอาต์พุต 1 จึงกะพริบ และลูปทั้งสองก็ไม่ทำให้กันและกันช้าลง</p>
+    <p lang="en">The round takes 1000 ms of waiting plus the 200 ms the light is on. Try 300 instead of 1000 and watch the light blink faster.</p>
+    <p lang="th">แต่ละรอบใช้เวลารอ 1000 มิลลิวินาที บวกกับอีก 200 มิลลิวินาทีที่ไฟเปิดอยู่ ลองเปลี่ยน 1000 เป็น 300 แล้วดูว่าไฟกะพริบเร็วขึ้นไหม</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+dobackground
+[
+	forever
+	[
+	  output1,
+  on
+  wait 200
+  off
+		wait 1000
+	]
+]
+  forever
+  [
+    show sensor1
+    wait 200
+   ]
+end</code></pre></details>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-when-en.png" width="363" height="425" alt="to start: talk to output 1, turn on. Loose: when switch 1 is pressed? do: talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-when-th.png" width="369" height="425" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้เปิด และวางแยกไว้: when สวิทช์ 1 ถูกกด? do: สั่งงานเอาต์พุต 1 ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A stop button for a motor</span><span lang="th">ปุ่มหยุดมอเตอร์</span></h3>
+    <p lang="en">"to start" turns on the motor on output 1 and ends at once. The program keeps running, because the "when" block never finishes, and the motor stays on. When the button on sensor port 1 is pressed, the "when" block turns the motor off.</p>
+    <p lang="th">"กำหนด start" เปิดมอเตอร์ที่เอาต์พุต 1 แล้วก็จบทันที แต่โปรแกรมยังทำงานต่อ เพราะบล็อก "when" ไม่มีวันจบ มอเตอร์จึงยังหมุนอยู่ เมื่อเรากดปุ่มที่พอร์ตเซ็นเซอร์ 1 บล็อก "when" ก็จะสั่งปิดมอเตอร์</p>
+    <p lang="en">We don't need a "forever" in "to start" to keep the program alive.</p>
+    <p lang="th">เราจึงไม่ต้องใส่บล็อกวนซ้ำตลอดไว้ใน "กำหนด start" เพื่อให้โปรแกรมทำงานต่อ</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">"run in background" runs only once</span><span lang="th">"run in background" ทำงานแค่ครั้งเดียว</span></h3>
+<div class="pic"><img lang="en" src="../img/blocks/ex-advanced-do-once-en.png" width="345" height="417" alt="to start: talk to output 1, turn on. Loose: run in background: beep, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-do-once-th.png" width="351" height="417" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้เปิด และวางแยกไว้: run in background: ส่งเสียงบี๊บ รอ 1000 มิลลิวินาที" loading="lazy"></div>
+<p lang="en">This program beeps once, not once a second. "run in background" runs its blocks one time. Put a "forever" inside it, or use "every (1000) (ms) do" instead.</p>
+<p lang="th">โปรแกรมนี้ส่งเสียงบี๊บแค่ครั้งเดียว ไม่ได้บี๊บทุกวินาที เพราะ "run in background" ทำงานตามบล็อกข้างในเพียงรอบเดียว ถ้าอยากให้บี๊บซ้ำ ให้ใส่บล็อกวนซ้ำตลอดไว้ข้างใน หรือใช้ "every (1000) (ms) do" แทน</p>
+<h3><span lang="en">The "when" block runs only once while the button is held</span><span lang="th">กดปุ่มค้างไว้ แต่บล็อก "when" ทำงานครั้งเดียว</span></h3>
+<p lang="en">This is how "when" works: it runs when the condition changes from false to true. To run again, the condition must go false and then true again, so let go of the button and press it again.</p>
+<p lang="th">บล็อก "when" ทำงานแบบนี้อยู่แล้ว คือทำงานตอนที่เงื่อนไขเปลี่ยนจากเท็จเป็นจริง ถ้าจะให้ทำงานอีกครั้ง เงื่อนไขต้องกลับเป็นเท็จก่อนแล้วจึงเป็นจริงใหม่ เราจึงต้องปล่อยปุ่มแล้วกดอีกครั้ง</p>
+<h3><span lang="en">The "when" block runs as soon as the program starts</span><span lang="th">บล็อก "when" ทำงานทันทีที่โปรแกรมเริ่ม</span></h3>
+<p lang="en">The condition was already true at the start, so the block runs once straight away. Check the sensor reading before we run the program.</p>
+<p lang="th">เป็นเพราะเงื่อนไขเป็นจริงอยู่แล้วตั้งแต่ตอนเริ่ม บล็อกจึงทำงานหนึ่งครั้งทันที ลองตรวจค่าเซ็นเซอร์ก่อนเริ่มโปรแกรมดูนะ</p>
+<h3><span lang="en">Two tasks mix up the motors</span><span lang="th">สองงานสั่งมอเตอร์สลับกันวุ่นวาย</span></h3>
+<p lang="en">All tasks share one choice of motor ports. A "talk to output" in one task changes the choice for every task, so the next "turn on" in another task may switch a different motor. Let one task look after the motors where we can.</p>
+<p lang="th">ทุกงานใช้พอร์ตมอเตอร์ที่เลือกไว้ชุดเดียวกัน ถ้างานหนึ่งใช้บล็อก "สั่งงานเอาต์พุต" เลือกพอร์ตใหม่ งานอื่นทุกงานก็จะเปลี่ยนไปใช้พอร์ตนั้นด้วย คำสั่ง "ให้เปิด" ในอีกงานหนึ่งจึงอาจไปเปิดมอเตอร์ผิดตัวได้ ถ้าทำได้ ให้งานเดียวดูแลมอเตอร์ทั้งหมด</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed: a one-time action inside a loop</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด: ทำครั้งเดียวภายในลูป</span></a></li>
+  <li><a href="../advanced/multi-configurable.html"><span lang="en">Multi &amp; Configurable: when new readings come in</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้: เมื่อมีค่าใหม่</span></a></li>
+  <li><a href="../advanced.html#background"><span lang="en">All Advanced blocks</span><span lang="th">บล็อก Advanced ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

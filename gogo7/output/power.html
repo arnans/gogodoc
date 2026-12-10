@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set power · GoGo Board 7</title>
+<meta name="claude:search" content="The Set power block of GoGo Code for the GoGo Board 7: the 0 to 100 range, why the power carries over between runs, two example programs drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The Set power block of GoGo Code for the GoGo Board 7: the 0 to 100 range, why the power carries over between runs, two example programs drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#f3a73c"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a><ul><li><a href="../output/talk-to-output.html"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a></li><li><a href="../output/turn-on-off.html"><span lang="en">turn on / turn off</span><span lang="th">ให้ เปิด / ให้ ปิด</span></a></li><li><a href="../output/turn-on-for.html"><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></a></li><li><a href="../output/power.html" aria-current="page"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a></li><li><a href="../output/direction.html"><span lang="en">direction</span><span lang="th">ทิศทาง</span></a></li></ul></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../output.html"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a><span aria-hidden="true">›</span><span><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></span></nav><h1><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-motor_action_power-en.png" width="175" height="64" alt="Set power 100 block" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_power-th.png" width="193" height="64" alt="บล็อก ตั้งค่าพลังงาน 100" loading="lazy"></div>
+<p class="lead" lang="en">Sets how strongly the chosen output ports drive their motors or lights, from 0 to 100 percent. A lower number makes a motor turn more slowly.</p>
+<p class="lead" lang="th">ใช้ตั้งว่าพอร์ตเอาต์พุตที่เลือกไว้จะจ่ายไฟให้มอเตอร์หรือไฟแรงแค่ไหน ตั้งได้ตั้งแต่ 0 ถึง 100 เปอร์เซ็นต์ ยิ่งตัวเลขน้อย มอเตอร์ก็ยิ่งหมุนช้า</p>
+
+<h2><span lang="en">The value</span><span lang="th">ค่าที่ใส่</span></h2>
+<dl class="vals">
+  <dt><span lang="en">Range</span><span lang="th">ช่วงค่า</span></dt>
+  <dd><span lang="en">0 to 100 (%). The number box only lets us type values in this range, and a number from a variable or a calculation is limited to 0 to 100.</span><span lang="th">0 ถึง 100 (%) ช่องตัวเลขในบล็อกให้พิมพ์ได้เฉพาะค่าในช่วงนี้ ส่วนตัวเลขที่ได้จากตัวแปรหรือการคำนวณ บอร์ดก็จะจำกัดให้อยู่ในช่วง 0 ถึง 100 เช่นกัน</span></dd>
+  <dt><span lang="en">At power-on</span><span lang="th">ตอนเปิดบอร์ด</span></dt>
+  <dd><span lang="en">100, full power.</span><span lang="th">เป็น 100 คือกำลังเต็ม</span></dd>
+  <dt><span lang="en">Between runs</span><span lang="th">เมื่อรันโปรแกรมใหม่</span></dt>
+  <dd><span lang="en">Not reset. The board keeps the last power that a program, the motor cards in GoGo Code or the board's Outputs screen set.</span><span lang="th">ค่าไม่รีเซ็ต บอร์ดยังใช้ค่าพลังงานที่ตั้งไว้ครั้งล่าสุด ไม่ว่าจะตั้งจากโปรแกรม จากการ์ดมอเตอร์ใน GoGo Code หรือจากหน้าจอ Outputs บนบอร์ด</span></dd>
+</dl>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-output-power-steps-en.png" width="345" height="537" alt="to start: talk to output 1, Set power 30, turn on, wait 2000 ms, Set power 60, wait 2000 ms, Set power 100, wait 2000 ms, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-output-power-steps-th.png" width="351" height="537" alt="กำหนด start: สั่งงานเอาต์พุต 1 ตั้งค่าพลังงาน 30 ให้เปิด รอ 2000 มิลลิวินาที ตั้งค่าพลังงาน 60 รอ 2000 มิลลิวินาที ตั้งค่าพลังงาน 100 รอ 2000 มิลลิวินาที ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Slow, medium, fast</span><span lang="th">ช้า กลาง เร็ว</span></h3>
+    <p lang="en">The motor runs at 30 % for two seconds, then 60 %, then full power, and then stops. The power changes while the motor is running, with no need to turn it off first.</p>
+    <p lang="th">มอเตอร์หมุนที่ 30 % อยู่ 2 วินาที ต่อด้วย 60 % แล้วจึงหมุนเต็มกำลังก่อนจะหยุด สังเกตว่าเราเปลี่ยนค่าพลังงานได้เลยระหว่างที่มอเตอร์หมุนอยู่ ไม่ต้องสั่งปิดก่อน</p>
+    <p lang="en">Try other numbers in place of 30 and 60, and find the slowest power that still turns the motor.</p>
+    <p lang="th">ลองเปลี่ยน 30 กับ 60 เป็นตัวเลขอื่น แล้วหาดูว่าค่าพลังงานต่ำสุดที่มอเตอร์ของเรายังหมุนได้คือเท่าไร</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-output-power-button-en.png" width="360" height="553" alt="to start: talk to output 1, Set power 30, turn on, forever: if switch 1 is pressed? Set power 100, else Set power 30" loading="lazy"><img lang="th" src="../img/blocks/ex-output-power-button-th.png" width="351" height="553" alt="กำหนด start: สั่งงานเอาต์พุต 1 ตั้งค่าพลังงาน 30 ให้เปิด วนซ้ำตลอด: ถ้า สวิทช์ 1 ถูกกด? ตั้งค่าพลังงาน 100 นอกเหนือจากนี้ ตั้งค่าพลังงาน 30" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A turbo button</span><span lang="th">ปุ่มเร่งความเร็ว</span></h3>
+    <p lang="en">The motor runs slowly at 30 %. While we hold the button on sensor port 1, it runs at full power, and it slows down again when we let go.</p>
+    <p lang="th">ปกติมอเตอร์จะหมุนช้า ๆ ที่ 30 % แต่ระหว่างที่เรากดปุ่มที่พอร์ตเซ็นเซอร์ 1 ค้างไว้ มอเตอร์จะหมุนเต็มกำลัง พอปล่อยปุ่มก็กลับไปหมุนช้าเหมือนเดิม</p>
+  </div>
+</div>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The motor is slow, and the program never changed the power</span><span lang="th">มอเตอร์หมุนช้า ทั้งที่โปรแกรมไม่ได้ตั้งค่าพลังงานเลย</span></h3>
+<p lang="en">The power carries over from an earlier program, the motor cards or the Outputs screen. Put "Set power" near the start of the program, after "talk to output".</p>
+<p lang="th">เป็นเพราะค่าพลังงานยังค้างมาจากโปรแกรมก่อนหน้า การ์ดมอเตอร์ หรือหน้าจอ Outputs เราจึงควรใส่ "ตั้งค่าพลังงาน" ไว้ตอนต้นโปรแกรม ต่อจาก "สั่งงานเอาต์พุต"</p>
+<h3><span lang="en">An old tutorial uses power 7</span><span lang="th">บทเรียนเก่าใช้ค่าพลังงาน 7</span></h3>
+<p lang="en">Old MIT GoGo tutorials use power 0 to 7. On the GoGo Board 7 those numbers give only a few percent. Use 0 to 100.</p>
+<p lang="th">บทเรียน GoGo รุ่นเก่าจาก MIT ใช้ค่าพลังงาน 0 ถึง 7 แต่บน GoGo Board 7 ตัวเลขเหล่านั้นให้กำลังแค่ไม่กี่เปอร์เซ็นต์ เราจึงต้องใช้ค่า 0 ถึง 100</p>
+<h3><span lang="en">All the motors are weak</span><span lang="th">มอเตอร์ทุกตัวหมุนแผ่ว</span></h3>
+<p lang="en">The board may not be getting enough power. A normal computer USB port cannot run several motors at full load. Use a strong USB charger or a power bank.</p>
+<p lang="th">บอร์ดอาจได้ไฟไม่พอ เพราะพอร์ต USB ของคอมพิวเตอร์ทั่วไปจ่ายไฟให้มอเตอร์หลายตัวทำงานเต็มกำลังไม่ไหว ให้เปลี่ยนไปใช้ที่ชาร์จ USB ที่จ่ายไฟได้แรง หรือพาวเวอร์แบงก์</p>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../output/direction.html"><span lang="en">turn Clockwise / reverse direction</span><span lang="th">หมุนตามเข็ม / กลับทิศ</span></a></li>
+  <li><a href="../output/talk-to-output.html"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a></li>
+  <li><a href="../output.html"><span lang="en">All Output blocks</span><span lang="th">บล็อกเอาต์พุตทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

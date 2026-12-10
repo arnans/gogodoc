@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>illuminance · GoGo Board 7</title>
+<meta name="claude:search" content="The illuminance block of GoGo Code for the GoGo Board 7: the light level in lux from the built-in light sensor, where the sensor is on the board, typical values, and two example programs drawn as blocks. English and Thai.">
+<meta name="description" content="The illuminance block of GoGo Code for the GoGo Board 7: the light level in lux from the built-in light sensor, where the sensor is on the board, typical values, and two example programs drawn as blocks. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#db3f8d"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><ul><li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../sensing/switch-pressed.html"><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></a></li><li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li><li><a href="../sensing/illuminance.html" aria-current="page">illuminance</a></li></ul></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sensing.html"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><span aria-hidden="true">›</span><span>illuminance</span></nav><h1>illuminance <span lang="th" style="font-size:.6em;color:var(--soft)">ความสว่าง</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/illuminance-en.png" width="113" height="48" alt="illuminance block" loading="lazy"><img lang="th" src="../img/blocks/illuminance-th.png" width="113" height="48" alt="บล็อก illuminance" loading="lazy"></div>
+<p class="lead" lang="en">Reports how bright the light is at the board's built-in light sensor, in lux.</p>
+<p class="lead" lang="th">บอกว่าแสงที่เซ็นเซอร์แสงบนบอร์ดวัดได้สว่างแค่ไหน มีหน่วยเป็นลักซ์ (lux)</p>
+
+<h2><span lang="en">The value</span><span lang="th">ค่าที่ได้</span></h2>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the light sensor marked below the screen">
+    <span class="mk" style="left:68%;top:75.2%" aria-hidden="true"><i class="fa fa-sun-o"></i></span>
+  </figure>
+  <div>
+    <dl class="vals">
+      <dt><span lang="en">Unit</span><span lang="th">หน่วย</span></dt>
+      <dd><span lang="en">lux, a whole number</span><span lang="th">ลักซ์ เป็นจำนวนเต็ม</span></dd>
+      <dt><span lang="en">Range</span><span lang="th">ช่วงค่า</span></dt>
+      <dd><span lang="en">0 to 65,535</span><span lang="th">0 ถึง 65,535</span></dd>
+      <dt><span lang="en">Sensor</span><span lang="th">เซ็นเซอร์</span></dt>
+      <dd><span lang="en">Below the screen, by the sun symbol. The same chip gives the proximity reading.</span><span lang="th">อยู่ใต้หน้าจอ ตรงข้าง ๆ สัญลักษณ์รูปดวงอาทิตย์ ชิปตัวเดียวกันนี้ให้ค่า proximity ด้วย</span></dd>
+    </dl>
+    <h3><span lang="en">Typical light levels</span><span lang="th">ความสว่างที่พบได้ทั่วไป</span></h3>
+    <div class="scroll"><table>
+      <tr><td><span lang="en">Dark room</span><span lang="th">ห้องมืด</span></td><td><span lang="en">under 10 lux</span><span lang="th">ต่ำกว่า 10 ลักซ์</span></td></tr>
+      <tr><td><span lang="en">Classroom</span><span lang="th">ห้องเรียน</span></td><td><span lang="en">about 300 to 500 lux</span><span lang="th">ประมาณ 300 ถึง 500 ลักซ์</span></td></tr>
+      <tr><td><span lang="en">Outdoors, cloudy</span><span lang="th">กลางแจ้งตอนฟ้าครึ้ม</span></td><td><span lang="en">about 1,000 to 10,000 lux</span><span lang="th">ประมาณ 1,000 ถึง 10,000 ลักซ์</span></td></tr>
+      <tr><td><span lang="en">Direct sunlight</span><span lang="th">แดดส่องตรง</span></td><td><span lang="en">30,000 lux or more</span><span lang="th">30,000 ลักซ์ขึ้นไป</span></td></tr>
+    </table></div>
+    <p style="font-size:14px;color:var(--soft)"><span lang="en">Common values, not measured on this board.</span><span lang="th">เป็นค่าทั่วไป ไม่ได้วัดด้วยบอร์ดนี้</span></p>
+  </div>
+</div>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-light-show-en.png" width="310" height="281" alt="to start, forever: show number illuminance, wait 500 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-light-show-th.png" width="296" height="281" alt="กำหนด start วนซ้ำตลอด: แสดงตัวเลข illuminance รอ 500 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Show the light level</span><span lang="th">แสดงความสว่าง</span></h3>
+    <p lang="en">The display shows the light level twice a second. Cup a hand over the board, or shine a torch on it, and watch the number.</p>
+    <p lang="th">หน้าจอแสดงค่าความสว่างวินาทีละ 2 ครั้ง ลองใช้มือป้องบอร์ดไว้ หรือส่องไฟฉายไปที่บอร์ด แล้วดูว่าตัวเลขเปลี่ยนไปอย่างไร</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-light-dark-en.png" width="369" height="369" alt="to start, forever: if illuminance &lt; 10, beep; wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-light-dark-th.png" width="371" height="369" alt="กำหนด start วนซ้ำตลอด: ถ้า illuminance &lt; 10 ส่งเสียงบี๊บ รอ 1000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Beep in the dark</span><span lang="th">ส่งเสียงเมื่อมืด</span></h3>
+    <p lang="en">Once a second, the board beeps if the light is below 10 lux, about as dark as a room with the lights off. Change 10 to suit the place.</p>
+    <p lang="th">บอร์ดจะตรวจความสว่างทุก 1 วินาที ถ้าต่ำกว่า 10 ลักซ์ ซึ่งมืดพอ ๆ กับห้องที่ปิดไฟ ก็จะส่งเสียงบี๊บ เราปรับเลข 10 ให้เหมาะกับสถานที่ที่ใช้งานได้</p>
+  </div>
+</div>
+
+<h2><span lang="en">Good to know</span><span lang="th">ควรรู้</span></h2>
+<ul>
+  <li><span lang="en">In low light, the board's own screen can affect the reading.</span><span lang="th">ในที่แสงน้อย แสงจากหน้าจอของบอร์ดเองอาจทำให้ค่าเปลี่ยนไปได้</span></li>
+  <li><span lang="en">Revision 7F boards (from March 2026) use a different light sensor, the LTR-568. They need recent firmware.</span><span lang="th">บอร์ดรุ่น 7F (ตั้งแต่เดือนมีนาคม 2026) ใช้เซ็นเซอร์แสงอีกรุ่นหนึ่งคือ LTR-568 และต้องใช้เฟิร์มแวร์รุ่นใหม่</span></li>
+</ul>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>(readboardsensor 1)</code></p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../sensing.html#built-in"><span lang="en">Other built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ดตัวอื่น</span></a></li>
+  <li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li>
+  <li><a href="../sensing.html"><span lang="en">All Sensing blocks</span><span lang="th">บล็อกเซ็นเซอร์ทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

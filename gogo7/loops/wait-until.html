@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wait until · GoGo Board 7</title>
+<meta name="claude:search" content="The wait until block of GoGo Code for the GoGo Board 7: pausing until a condition is true, a press-to-start program and one beep per press, drawn as blocks, and common mistakes. English and Thai.">
+<meta name="description" content="The wait until block of GoGo Code for the GoGo Board 7: pausing until a condition is true, a press-to-start program and one beep per press, drawn as blocks, and common mistakes. English and Thai.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#3aa56f"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><ul><li><a href="../loops/forever.html"><span lang="en">forever</span><span lang="th">วนซ้ำตลอด</span></a></li><li><a href="../loops/repeat.html"><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></a></li><li><a href="../loops/wait-until.html" aria-current="page"><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></a></li><li><a href="../loops/while.html"><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง ออกจากการวนซ้ำ</span></a></li></ul></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../loops.html"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><span aria-hidden="true">›</span><span><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></span></nav><h1><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></h1>
+<div class="pic big"><img lang="en" src="../img/blocks/b-control_waituntil-en.png" width="142" height="64" alt="wait until ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-control_waituntil-th.png" width="141" height="64" alt="บล็อก รอจนกว่า ( )" loading="lazy"></div>
+<p class="lead" lang="en">Pauses the program at this block until the condition in its slot is true, checking it again and again. Then the program goes on.</p>
+<p class="lead" lang="th">พักโปรแกรมไว้ที่บล็อกนี้ แล้วตรวจเงื่อนไขในช่องซ้ำไปเรื่อย ๆ พอเงื่อนไขเป็นจริง โปรแกรมจึงทำงานต่อ</p>
+
+<h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-loops-wait-start-en.png" width="356" height="393" alt="to start: show text READY; wait until switch 1 is pressed?; talk to output 1; turn on; wait 2 seconds; turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-loops-wait-start-th.png" width="351" height="393" alt="กำหนด start: แสดงตัวหนังสือ READY รอจนกว่า สวิทช์ 1 ถูกกด? สั่งงานเอาต์พุต 1 ให้เปิด รอ 2 วินาที ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Press to start</span><span lang="th">กดปุ่มเพื่อเริ่ม</span></h3>
+    <p lang="en">After Run, the display shows READY and the program waits. When we press the button on port 1, output 1 runs for two seconds. This gives us time to put a robot down before it moves.</p>
+    <p lang="th">หลังกดรัน หน้าจอจะขึ้นคำว่า READY แล้วโปรแกรมก็รออยู่ตรงนั้น พอเรากดปุ่มที่พอร์ต 1 เอาต์พุต 1 จึงทำงานสองวินาที แบบนี้เราจะมีเวลาวางหุ่นยนต์ลงก่อนที่หุ่นยนต์จะเริ่มเคลื่อนที่</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-loops-wait-press-en.png" width="449" height="337" alt="to start, forever: wait until switch 1 is pressed?; beep; wait until not (switch 1 is pressed?)" loading="lazy"><img lang="th" src="../img/blocks/ex-loops-wait-press-th.png" width="405" height="337" alt="กำหนด start วนซ้ำตลอด: รอจนกว่า สวิทช์ 1 ถูกกด? ส่งเสียงบี๊บ รอจนกว่า ไม่ (สวิทช์ 1 ถูกกด?)" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">One beep for each press</span><span lang="th">กดหนึ่งครั้ง ดังหนึ่งครั้ง</span></h3>
+    <p lang="en">The first "wait until" waits for the press. After the beep, the second one waits until the button is let go, so holding the button does not beep again.</p>
+    <p lang="th">บล็อก “รอจนกว่า” บล็อกแรกรอให้เรากดปุ่ม พอส่งเสียงบี๊บแล้ว บล็อกที่สองก็รอจนกว่าเราจะปล่อยปุ่ม ถึงจะกดค้างไว้ เสียงก็ไม่ดังซ้ำ</p>
+    <p lang="en">Try removing the second "wait until" and holding the button down.</p>
+    <p lang="th">ลองเอาบล็อก “รอจนกว่า” บล็อกที่สองออก แล้วกดปุ่มค้างไว้ดูนะ</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  forever
+  [
+    waituntil [ sensor1 &gt; 500 ]
+    beep
+    waituntil [ not (sensor1 &gt; 500) ]
+   ]
+end</code></pre></details>
+
+<h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
+<h3><span lang="en">The rest of the program stops while it waits</span><span lang="th">ส่วนอื่นของโปรแกรมหยุดไปด้วยระหว่างรอ</span></h3>
+<p lang="en">That is how it works: nothing below "wait until" runs until the condition is true, and other checks in the same loop wait too. To watch two things at once, use "if" blocks in a <a href="../loops/forever.html">forever</a> loop instead.</p>
+<p lang="th">เป็นเรื่องปกติ เพราะบล็อกนี้ทำงานแบบนี้ บล็อกที่อยู่ใต้ “รอจนกว่า” จะยังไม่ทำงานจนกว่าเงื่อนไขจะเป็นจริง การตรวจอย่างอื่นในลูปเดียวกันก็ต้องรอไปด้วย ถ้าอยากคอยดูสองอย่างพร้อมกัน ให้ใช้บล็อก “ถ้า” ในลูป<a href="../loops/forever.html">วนซ้ำตลอด</a>แทน</p>
+<h3><span lang="en">The download fails with "I don't understand ']'"</span><span lang="th">ดาวน์โหลดไม่ผ่าน และขึ้นข้อความ “I don't understand ']'”</span></h3>
+<p lang="en">The slot of "wait until" is empty. Put a condition in it.</p>
+<p lang="th">ช่องเงื่อนไขของบล็อก “รอจนกว่า” ยังว่างอยู่ ให้ใส่เงื่อนไขลงไป</p>
+
+<details class="code">
+  <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
+  <p><code>waituntil [ sensor1 &gt; 500 ]</code></p>
+  <p lang="en">If we type code by hand, the square brackets are needed: <code>waituntil sensor1 &lt; 500</code> fails.</p>
+  <p lang="th">ถ้าเราพิมพ์โค้ดเอง ต้องใส่วงเล็บเหลี่ยมด้วย ถ้าเขียนแค่ <code>waituntil sensor1 &lt; 500</code> จะคอมไพล์ไม่ผ่าน</p>
+</details>
+
+<h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../logic/becomes-true.html"><span lang="en">if becomes true do one time</span><span lang="th">ถ้า กลายเป็นจริง ทำ ครั้งเดียว</span></a></li>
+  <li><a href="../loops/while.html"><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง และออกจากการวนซ้ำ</span></a></li>
+  <li><a href="../loops.html"><span lang="en">All Loops blocks</span><span lang="th">บล็อกการวนซ้ำทั้งหมด</span></a></li>
+</ul>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>
