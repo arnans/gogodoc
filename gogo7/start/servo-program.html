@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming servos · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 11 of the GoGo Board 7 Starter guide: programming a servo on the servo/relay ports in GoGo Code, moving it to an angle from 0 to 180 degrees, waving it with repeat, and turning it a little at a time.">
+<meta name="description" content="Chapter 11 of the GoGo Board 7 Starter guide: programming a servo on the servo/relay ports in GoGo Code, moving it to an angle from 0 to 180 degrees, waving it with repeat, and turning it a little at a time.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html" aria-current="page"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Programming servos</span><span lang="th">เขียนโปรแกรมสั่งเซอร์โว</span></span></nav><h1><span lang="en">Programming servos</span><span lang="th">เขียนโปรแกรมสั่งเซอร์โว</span></h1>
+<p class="lead" lang="en">A DC motor spins. A servo moves its arm to a position and holds it there. So programming a servo usually means telling it which angle to go to. In this chapter we move a servo from one angle to another, make it wave, and turn it a step at a time.</p>
+<p class="lead" lang="th">มอเตอร์ DC หมุนไปเรื่อย ๆ แต่เซอร์โวจะหมุนแขนไปที่ตำแหน่งหนึ่งแล้วค้างไว้ตรงนั้น เวลาเขียนโปรแกรมสั่งเซอร์โว ส่วนใหญ่เราจึงบอกแค่ว่าจะให้แขนไปอยู่ที่มุมไหน ในบทนี้เราจะสั่งเซอร์โวให้หมุนจากมุมหนึ่งไปอีกมุมหนึ่ง ให้โบกไปมา และให้หมุนไปทีละขั้น</p>
+
+<h2><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and a USB-C cable, connected to GoGo Code.</span><span lang="th">GoGo Board 7 และสาย USB-C ที่เชื่อมต่อกับ GoGo Code แล้ว</span></li>
+  <li><span lang="en">A servo plugged into servo/relay port 1, as in <a href="../start/outputs.html">chapter 4</a>.</span><span lang="th">เซอร์โวหนึ่งตัวเสียบไว้ที่พอร์ตเซอร์โว/รีเลย์ 1 ตามที่ทำไว้ใน<a href="../start/outputs.html">บทที่ 4</a></span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/servo.webp" width="815" height="900" alt="A small blue servo motor with a brown, red and orange lead and a 3-pin plug" loading="lazy"></div><figcaption><span lang="en">Servo motor with a 3-pin plug</span><span lang="th">เซอร์โวมอเตอร์ที่มีปลั๊ก 3 ขา</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/servo-adapter.webp" width="324" height="276" alt="Drawing of the adapter: three pins on one end, a Grove socket on the other" loading="lazy"></div><figcaption><span lang="en">Grove to 3-pin Servo adapter</span><span lang="th">ตัวแปลง Grove to 3-pin Servo</span></figcaption></figure>
+</div>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with servo/relay port 1 marked">
+    <a class="mk" href="../hardware/ports.html#servos" style="left:24%;top:12%">1</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Servo/relay port 1</span><span lang="th">พอร์ตเซอร์โว/รีเลย์ 1</span></b><span lang="en">The yellow connectors marked Servos &amp; Relays. Port 1 is at the top.</span><span lang="th">ช่องเสียบสีเหลืองที่เขียนว่า Servos &amp; Relays พอร์ต 1 อยู่บนสุด</span></div></li>
+  </ol>
+</div>
+<p lang="en">First move the servo from the Servo/Relay card in GoGo Code, or from the board's Servo Motors screen. This checks the wiring, and it shows us which angles point the arm where we want.</p>
+<p lang="th">ก่อนเขียนโปรแกรม ให้ลองสั่งเซอร์โวจากการ์ดเซอร์โว/รีเลย์ใน GoGo Code หรือจากหน้าจอ Servo Motors บนบอร์ดดูก่อน จะได้รู้ว่าต่อสายถูกหรือเปล่า และได้ดูไปด้วยว่าต้องใช้มุมเท่าไร แขนถึงจะชี้ไปทางที่เราอยากได้</p>
+
+<h2 id="angle"><span lang="en">The angle</span><span lang="th">มุมของเซอร์โว</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-servorelay_servo_set_angle-en.png" width="268" height="64" alt="set servo angle 90 degrees block" loading="lazy"><img lang="th" src="../img/blocks/b-servorelay_servo_set_angle-th.png" width="223" height="64" alt="บล็อก ตั้งมุมเซอร์โว 90 องศา" loading="lazy"></div>
+  <div>
+    <p lang="en"><b>set servo angle</b> turns the servo's arm to an angle from 0 to 180 degrees. 90 is the middle, and 0 and 180 are the two ends. Like the motor blocks, it acts on the ports chosen before it, here with <b>talk to servo/relay</b>.</p>
+    <p lang="th"><b>ตั้งมุมเซอร์โว</b> สั่งให้แขนเซอร์โวหมุนไปที่มุมที่กำหนด ได้ตั้งแต่ 0 ถึง 180 องศา โดย 90 องศาคือตรงกลาง ส่วน 0 กับ 180 องศาคือปลายสุดสองข้าง บล็อกนี้ก็เหมือนบล็อกมอเตอร์ คือจะสั่งงานพอร์ตที่เลือกไว้ก่อนหน้า แต่คราวนี้เลือกพอร์ตด้วยบล็อก <b>สั่งงานพอร์ทเซอร์โว/รีเลย์</b></p>
+  </div>
+</div>
+
+<h2 id="two"><span lang="en">One angle, wait, then another</span><span lang="th">หมุนไปมุมหนึ่ง รอ แล้วหมุนไปอีกมุม</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-servo-program-1-en.png" width="373" height="345" alt="to start: talk to servo/relay 1, set servo angle 30 degrees, wait 1 second, set servo angle 150 degrees, wait 1 second" loading="lazy"><img lang="th" src="../img/blocks/ex-start-servo-program-1-th.png" width="415" height="345" alt="กำหนด start: สั่งงานพอร์ทเซอร์โว/รีเลย์ 1 ตั้งมุมเซอร์โว 30 องศา รอ 1 วินาที ตั้งมุมเซอร์โว 150 องศา รอ 1 วินาที" loading="lazy"></div>
+  <div>
+    <p lang="en">Build this from the <b>Servo/Relay</b> and <b>Time</b> categories, download and run it. The arm turns to 30 degrees, waits a second, then turns to 150 degrees.</p>
+    <p lang="th">ต่อบล็อกให้เหมือนรูปนี้ โดยใช้บล็อกจากหมวด<b>เซอร์โว/รีเลย์</b> และหมวด<b>เวลา</b> แล้วดาวน์โหลดและรันดู แขนเซอร์โวจะหมุนไปที่ 30 องศา รอ 1 วินาที แล้วหมุนไปที่ 150 องศา</p>
+    <ol>
+      <li><span lang="en"><b>talk to servo/relay</b> with box 1 ticked chooses servo/relay port 1.</span><span lang="th"><b>สั่งงานพอร์ทเซอร์โว/รีเลย์</b> ที่ติ๊กช่อง 1 ไว้ จะเลือกพอร์ตเซอร์โว/รีเลย์ 1</span></li>
+      <li><span lang="en"><b>set servo angle 30</b> sends the arm to 30 degrees.</span><span lang="th"><b>ตั้งมุมเซอร์โว 30 องศา</b> สั่งให้แขนหมุนไปที่ 30 องศา</span></li>
+      <li><span lang="en"><b>wait 1 second(s)</b> gives the arm time to get there.</span><span lang="th"><b>รอ 1 วินาที</b> เผื่อเวลาให้แขนเซอร์โวหมุนไปถึงมุมนั้น</span></li>
+      <li><span lang="en"><b>set servo angle 150</b> sends it to the other side.</span><span lang="th"><b>ตั้งมุมเซอร์โว 150 องศา</b> สั่งให้แขนหมุนไปอีกฝั่ง</span></li>
+    </ol>
+    <p lang="en">Why the last wait? When the program ends, the board stops sending the servo its signal and the arm goes limp. The last wait keeps the program running long enough for the arm to reach 150.</p>
+    <p lang="th">แล้วทำไมต้องมีบล็อกรอปิดท้ายด้วย ก็เพราะพอโปรแกรมจบ บอร์ดจะหยุดส่งสัญญาณไปที่เซอร์โว แขนก็จะหลวมไม่มีแรงยึด บล็อกรอบล็อกสุดท้ายจึงช่วยให้โปรแกรมทำงานต่ออีกนานพอที่แขนจะหมุนไปถึง 150 องศา</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  relay1,
+  seta 30
+  wait ( 1 * 1000 ) 
+  seta 150
+  wait ( 1 * 1000 ) 
+end</code></pre></details>
+
+<h2 id="wave"><span lang="en">Wave five times</span><span lang="th">โบกห้าครั้ง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-servo-program-2-en.png" width="373" height="425" alt="to start: talk to servo/relay 1, repeat 5 times: set servo angle 45 degrees, wait 500 ms, set servo angle 135 degrees, wait 500 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-servo-program-2-th.png" width="415" height="425" alt="กำหนด start: สั่งงานพอร์ทเซอร์โว/รีเลย์ 1 ทำซ้ำ 5 ครั้ง: ตั้งมุมเซอร์โว 45 องศา รอ 500 มิลลิวินาที ตั้งมุมเซอร์โว 135 องศา รอ 500 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <p lang="en">With "repeat" from <a href="../start/first-program.html">chapter 8</a>, the arm swings between 45 and 135 degrees five times, every half second, then the program ends.</p>
+    <p lang="th">พอใช้บล็อกทำซ้ำจาก<a href="../start/first-program.html">บทที่ 8</a> แขนเซอร์โวก็จะโบกไปมาระหว่าง 45 กับ 135 องศา 5 รอบ เปลี่ยนมุมทุกครึ่งวินาที แล้วโปรแกรมก็จบ</p>
+    <p lang="en">If the wait is too short, the arm may not have time to arrive before it is sent back. Try 200 ms and watch.</p>
+    <p lang="th">ถ้าเวลารอสั้นเกินไป แขนอาจหมุนไปไม่ทันถึงมุมที่สั่ง โปรแกรมก็สั่งให้หมุนกลับเสียแล้ว ลองเปลี่ยนเป็น 200 มิลลิวินาทีแล้วสังเกตดู</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  relay1,
+  repeat 5
+  [
+    seta 45
+    wait 500
+    seta 135
+    wait 500
+   ]
+end</code></pre></details>
+
+<h2 id="steps"><span lang="en">A little at a time</span><span lang="th">หมุนทีละนิด</span></h2>
+<div class="cards">
+  <a class="card" href="../servo/servo-angle.html#turn"><div class="pic"><img lang="en" src="../img/blocks/b-servo_lt-en.png" width="191" height="64" alt="servo left turn 10 degrees" loading="lazy"><img lang="th" src="../img/blocks/b-servo_lt-th.png" width="265" height="64" alt="หมุนหัวเซอร์โวไปทางซ้าย 10 องศา" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo left turn</span><span lang="th">หมุนหัวเซอร์โวไปทางซ้าย</span></b><span lang="en">Adds to the angle: 90 becomes 100.</span><span lang="th">เพิ่มมุมจากเดิม เช่น จาก 90 เป็น 100</span></div></a>
+  <a class="card" href="../servo/servo-angle.html#turn"><div class="pic"><img lang="en" src="../img/blocks/b-servo_rt-en.png" width="200" height="64" alt="servo right turn 10 degrees" loading="lazy"><img lang="th" src="../img/blocks/b-servo_rt-th.png" width="262" height="64" alt="หมุนหัวเซอร์โวไปทางขวา 10 องศา" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">servo right turn</span><span lang="th">หมุนหัวเซอร์โวไปทางขวา</span></b><span lang="en">Takes away from the angle: 90 becomes 80.</span><span lang="th">ลดมุมจากเดิม เช่น จาก 90 เป็น 80</span></div></a>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-servo-program-3-en.png" width="373" height="425" alt="to start: talk to servo/relay 1, set servo angle 0 degrees, wait 1 second, repeat 6 times: servo left turn 30 degrees, wait 500 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-servo-program-3-th.png" width="415" height="425" alt="กำหนด start: สั่งงานพอร์ทเซอร์โว/รีเลย์ 1 ตั้งมุมเซอร์โว 0 องศา รอ 1 วินาที ทำซ้ำ 6 ครั้ง: หมุนหัวเซอร์โวไปทางซ้าย 30 องศา รอ 500 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <p lang="en">The arm starts at 0 degrees. Six times, it turns 30 degrees further and waits, so it goes 30, 60, 90 and so on until it reaches 180. It moves like the hand of a clock.</p>
+    <p lang="th">แขนเซอร์โวเริ่มที่ 0 องศา จากนั้นจะหมุนเพิ่มครั้งละ 30 องศาแล้วหยุดรอ ทำแบบนี้ 6 รอบ มุมจึงเปลี่ยนเป็น 30, 60, 90 ไปเรื่อย ๆ จนถึง 180 องศา ดูคล้ายเข็มนาฬิกาที่ขยับไปทีละช่อง</p>
+    <p lang="en">The angle never goes past 180 or below 0, so extra turns at an end do nothing.</p>
+    <p lang="th">มุมจะไม่เกิน 180 และไม่ต่ำกว่า 0 ถ้าแขนไปถึงปลายสุดแล้ว สั่งหมุนต่อก็ไม่มีอะไรเปลี่ยน</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  relay1,
+  seta 0
+  wait ( 1 * 1000 ) 
+  repeat 6
+  [
+    lt 30
+    wait 500
+   ]
+end</code></pre></details>
+
+<div class="note"><p lang="en"><b>Look after the servo.</b> Before fixing an arm or a part to the servo, find the angles it can reach without hitting anything, using the Servo/Relay card. Then use only those angles in the program.</p><p lang="th"><b>ดูแลเซอร์โวด้วยนะ</b> ก่อนจะติดแขนหรือชิ้นส่วนอะไรเข้ากับเซอร์โว ให้ใช้การ์ดเซอร์โว/รีเลย์หาดูก่อนว่ามุมไหนบ้างที่ชิ้นส่วนนั้นหมุนไปได้โดยไม่ชนอะไร แล้วในโปรแกรมก็ใช้แค่มุมเหล่านั้น</p></div>
+
+<h2><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make the servo go to 0, 90 and 180 degrees, one second at each.</span><span lang="th">ให้เซอร์โวหมุนไปที่ 0 องศา 90 องศา และ 180 องศา โดยค้างไว้มุมละ 1 วินาที</span></li>
+  <li><span lang="en">Change the steps program to go back down from 180 to 0 with "servo right turn".</span><span lang="th">แก้โปรแกรมหมุนทีละขั้นให้หมุนกลับจาก 180 ลงมาที่ 0 ด้วยบล็อก "หมุนหัวเซอร์โวไปทางขวา"</span></li>
+  <li><span lang="en">Put the wave in a procedure called <b>wave</b> (see <a href="../start/procedures.html">chapter 9</a>), and run it twice with a beep in between.</span><span lang="th">ย้ายบล็อกที่ใช้โบกไปไว้ในโพรซีเยอร์ชื่อ <b>wave</b> (ดู<a href="../start/procedures.html">บทที่ 9</a>) แล้วเรียกใช้สองครั้ง โดยมีเสียงบี๊บคั่นกลาง</span></li>
+</ul>
+
+<h2><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../servo/servo-angle.html"><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></a></li>
+  <li><a href="../servo/talk-to-servo-relay.html"><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></a></li>
+  <li><a href="../servo.html"><span lang="en">All Servo/Relay blocks</span><span lang="th">บล็อกเซอร์โว/รีเลย์ทั้งหมด</span></a></li>
+  <li><a href="../editor/cards.html#servo-relay"><span lang="en">The Servo/Relay card</span><span lang="th">การ์ดเซอร์โว/รีเลย์</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/decisions.html"><span lang="en">Next: 12. Making decisions: if, forever and wait until ›</span><span lang="th">บทต่อไป: 12. ให้โปรแกรมตัดสินใจ: ถ้า วนซ้ำตลอด และรอจนกว่า ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

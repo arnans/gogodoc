@@ -25,7 +25,7 @@
   </nav>
 </header>
 <div class="doc" style="--cat:#f4511e"><nav class="side" aria-label="Contents">
-<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a><ul><li><a href="../ir/remote.html" aria-current="page"><span lang="en">reading a remote</span><span lang="th">อ่านค่าจากรีโมต</span></a></li></ul></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../ir.html"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a><span aria-hidden="true">›</span><span><span lang="en">new infrared? and get infrared</span><span lang="th">มีอินฟราเรดใหม่? และ ค่าอินฟราเรด</span></span></nav><h1><span lang="en">new infrared? and get infrared</span><span lang="th">มีอินฟราเรดใหม่? และ ค่าอินฟราเรด</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-input__output__storage_new_ir-en.png" width="172" height="48" alt="new infrared? block" loading="lazy"><img lang="th" src="../img/blocks/b-input__output__storage_new_ir-th.png" width="188" height="48" alt="บล็อก มีอินฟราเรดใหม่?" loading="lazy"></div>
 <p class="lead" lang="en">These two blocks read an infrared remote. "new infrared?" tells us that a button was pressed, and "get infrared" gives that button's number.</p>
@@ -56,11 +56,11 @@
   </div>
 </div>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-ir-onoff-en.png" width="450" height="601" alt="to start: talk to output 1; forever: if new infrared? do: set button to get infrared; if button = 69 do turn on; else if button = 70 do turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-ir-onoff-th.png" width="510" height="601" alt="กำหนด start: สั่งงานเอาต์พุต 1 วนซ้ำตลอด: ถ้า มีอินฟราเรดใหม่? ทำ: กำหนดค่า button เป็น ค่าอินฟราเรด ถ้า button = 69 ทำ ให้เปิด นอกเหนือจากนี้ ถ้า button = 70 ทำ ให้ปิด" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-ir-onoff-en.png" width="442" height="601" alt="to start: talk to output 1; forever: if new infrared? do: set button to get infrared; if button = (first button's number) do turn on; else if button = (second button's number) do turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-ir-onoff-th.png" width="502" height="601" alt="กำหนด start: สั่งงานเอาต์พุต 1 วนซ้ำตลอด: ถ้า มีอินฟราเรดใหม่? ทำ: กำหนดค่า button เป็น ค่าอินฟราเรด ถ้า button = (ตัวเลขของปุ่มแรก) ทำ ให้เปิด นอกเหนือจากนี้ ถ้า button = (ตัวเลขของปุ่มที่สอง) ทำ ให้ปิด" loading="lazy"></div>
   <div>
     <h3><span lang="en">Switch a light from the remote</span><span lang="th">เปิดปิดไฟด้วยรีโมต</span></h3>
-    <p lang="en">One button turns output 1 on and another turns it off. Put in the numbers we found with the first example, instead of 69 and 70.</p>
-    <p lang="th">ปุ่มหนึ่งใช้เปิดเอาต์พุต 1 และอีกปุ่มใช้ปิด ให้เปลี่ยนเลข 69 และ 70 ในตัวอย่างเป็นตัวเลขของปุ่มที่เราหาได้จากตัวอย่างแรก</p>
+    <p lang="en">One button turns output 1 on and another turns it off. The two empty slots are for our own buttons: every remote sends its own numbers, so press the buttons with the first example and type in the numbers it shows.</p>
+    <p lang="th">ปุ่มหนึ่งใช้เปิดเอาต์พุต 1 และอีกปุ่มใช้ปิด ช่องว่างสองช่องนี้มีไว้ใส่ตัวเลขของปุ่มบนรีโมตของเราเอง เพราะรีโมตแต่ละตัวส่งตัวเลขไม่เหมือนกัน ให้ลองกดปุ่มกับตัวอย่างแรกก่อน แล้วนำตัวเลขที่ขึ้นมาใส่ในช่อง</p>
     <p lang="en">The program keeps the number in a variable, <b>button</b>, as soon as it arrives. Both checks then use the same number, even after "get infrared" has gone back to 0.</p>
     <p lang="th">โปรแกรมเก็บตัวเลขไว้ในตัวแปร <b>button</b> ทันทีที่ได้รับสัญญาณ เงื่อนไขทั้งสองข้อจึงตรวจจากตัวเลขเดียวกัน แม้ว่า "ค่าอินฟราเรด" จะกลับเป็น 0 ไปแล้วก็ตาม</p>
   </div>
@@ -73,11 +73,11 @@ set button 0
     _if newir?
     [
       set button (ir ) 
-      _if ( button = 69 )
+      _if ( button =  )
       [
         on
       ]
-      _then ( button = 70 )
+      _then ( button =  )
       [
         off
       ]
@@ -107,7 +107,7 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
   <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
   <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>

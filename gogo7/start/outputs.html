@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motors and output ports · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 4 of the GoGo Board 7 starter guide: the two kinds of motor, where they plug in, and how to run a DC motor from the Output card and turn a servo from the Servo/Relay card, with no program.">
+<meta name="description" content="Chapter 4 of the GoGo Board 7 starter guide: the two kinds of motor, where they plug in, and how to run a DC motor from the Output card and turn a servo from the Servo/Relay card, with no program.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html" aria-current="page"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Motors and output ports</span><span lang="th">มอเตอร์และพอร์ตเอาต์พุต</span></span></nav><h1><span lang="en">4. Motors and output ports</span><span lang="th">4. มอเตอร์และพอร์ตเอาต์พุต</span></h1>
+<p class="lead" lang="en">Output ports make things happen: a wheel turns, an arm lifts, a light comes on. In this chapter we plug in a DC motor and a servo and drive them straight from GoGo Code's Cards. Once we know how they behave, programming them in chapters 10 and 11 is much easier.</p>
+<p class="lead" lang="th">พอร์ตเอาต์พุตคือส่วนที่สั่งให้อุปกรณ์ทำงานจริง เช่น ให้ล้อหมุน ให้แขนยกขึ้น หรือให้ไฟติด ในบทนี้เราจะเสียบมอเตอร์ DC กับเซอร์โวมอเตอร์ แล้วสั่งงานจากการ์ดใน GoGo Code ได้เลยตรง ๆ พอเรารู้แล้วว่ามอเตอร์แต่ละแบบทำงานอย่างไร การเขียนโปรแกรมสั่งมอเตอร์ในบทที่ 10 และ 11 ก็จะง่ายขึ้นมาก</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and its USB-C cable, connected to GoGo Code.</span><span lang="th">บอร์ด GoGo Board 7 กับสาย USB-C ที่เชื่อมต่อกับ GoGo Code ไว้แล้ว</span></li>
+  <li><span lang="en">A small DC motor with a two-pin plug. A wheel or a paper flag on its shaft makes the turning easy to see.</span><span lang="th">มอเตอร์ DC ขนาดเล็กที่มีปลั๊กแบบ 2 ขา ถ้าติดล้อหรือธงกระดาษไว้ที่แกนมอเตอร์ด้วย ก็จะเห็นได้ชัดขึ้นว่ามอเตอร์หมุน</span></li>
+  <li><span lang="en">A hobby servo motor that runs on 5 V. If its plug has three pins, use the Grove to 3-pin Servo adapter from the GoGo Sensor Set 7C.</span><span lang="th">เซอร์โวมอเตอร์แบบที่ใช้ไฟ 5 V ถ้าปลั๊กของเซอร์โวเป็นแบบ 3 ขา ให้ใช้ตัวแปลง Grove to 3-pin Servo จากชุด GoGo Sensor Set 7C</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/dc-motors.webp" width="468" height="468" alt="Two yellow DC gear motors with two-pin leads, and two wheels" loading="lazy"></div><figcaption><span lang="en">DC motors with wheels</span><span lang="th">มอเตอร์ DC พร้อมล้อ</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/servo.webp" width="815" height="900" alt="A small blue servo motor with a brown, red and orange lead and a 3-pin plug" loading="lazy"></div><figcaption><span lang="en">Servo motor with a 3-pin plug</span><span lang="th">เซอร์โวมอเตอร์ที่มีปลั๊ก 3 ขา</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/servo-adapter.webp" width="324" height="276" alt="Drawing of the adapter: three pins on one end, a Grove socket on the other" loading="lazy"></div><figcaption><span lang="en">Grove to 3-pin Servo adapter</span><span lang="th">ตัวแปลง Grove to 3-pin Servo</span></figcaption></figure>
+</div>
+
+<h2 id="types"><span lang="en">Two kinds of motor</span><span lang="th">มอเตอร์สองแบบ</span></h2>
+<dl class="vals">
+  <dt><span lang="en">DC motor</span><span lang="th">มอเตอร์ DC</span></dt>
+  <dd><span lang="en">The simplest kind. Give it power and it keeps spinning until we turn it off. We choose its direction and how strongly it runs. Good for wheels, fans and propellers.</span><span lang="th">เป็นมอเตอร์แบบที่ง่ายที่สุด พอจ่ายไฟให้ มอเตอร์ก็จะหมุนไปเรื่อย ๆ จนกว่าเราจะสั่งปิด เราเลือกได้ว่าจะให้หมุนไปทางไหนและแรงแค่ไหน เหมาะกับล้อ พัดลม และใบพัด</span></dd>
+  <dt><span lang="en">Servo motor</span><span lang="th">เซอร์โวมอเตอร์</span></dt>
+  <dd><span lang="en">A servo doesn't spin round and round. It turns its arm to an angle we choose, from 0 to 180 degrees, and holds it there. Good for arms, gates, pointers and steering.</span><span lang="th">เซอร์โวไม่ได้หมุนรอบไปเรื่อย ๆ แต่จะหมุนแขนไปที่มุมที่เราเลือก แล้วค้างอยู่ที่มุมนั้น โดยเลือกมุมได้ตั้งแต่ 0 ถึง 180 องศา เหมาะกับแขนกล ประตูกั้น เข็มชี้ และระบบเลี้ยวของรถ</span></dd>
+</dl>
+<p lang="en">Each kind has its own ports on the GoGo Board 7, so we can use DC motors and servos at the same time without them getting in each other's way.</p>
+<p lang="th">GoGo Board 7 มีพอร์ตแยกไว้ให้มอเตอร์แต่ละแบบ เราจึงใช้มอเตอร์ DC กับเซอร์โวพร้อมกันได้ โดยไม่ต้องกลัวว่าจะไปกวนกัน</p>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with output port 1 and servo port 1 numbered">
+    <a class="mk" href="#dc" style="left:66.5%;top:5%" aria-label="1">1</a>
+    <a class="mk" href="#servo" style="left:24%;top:12%" aria-label="2">2</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Output port 1</span><span lang="th">พอร์ตเอาต์พุต 1</span></b><span lang="en">DC motors and lights. The four outputs along the top are numbered 4, 3, 2, 1 from left to right, so port 1 is on the right.</span><span lang="th">ใช้กับมอเตอร์ DC และไฟ พอร์ตเอาต์พุตทั้ง 4 พอร์ตที่ขอบบนเรียงหมายเลขจากซ้ายไปขวาเป็น 4, 3, 2, 1 พอร์ต 1 จึงอยู่ขวาสุด</span></div></li>
+    <li><div><b><span lang="en">Servo port 1</span><span lang="th">พอร์ตเซอร์โว 1</span></b><span lang="en">The top yellow port marked Servos &amp; Relays. Ports 2, 3 and 4 follow below it.</span><span lang="th">พอร์ตสีเหลืองตัวบนสุดที่มีคำว่า Servos &amp; Relays กำกับไว้ ส่วนพอร์ต 2, 3 และ 4 เรียงต่อลงมาข้างล่าง</span></div></li>
+  </ol>
+</div>
+
+<h2 id="dc"><span lang="en">Try a DC motor</span><span lang="th">ลองสั่งมอเตอร์ DC</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-output-en.png" width="331" alt="Output card: ports 1 to 4, the five round buttons, and the Motor Power slider"><img class="ui" lang="th" src="../img/editor/card-output-th.png" width="331" alt="การ์ดเอาต์พุต: พอร์ต 1 ถึง 4 ปุ่มกลม 5 ปุ่ม และแถบระดับพลังงาน"></figure>
+  <ol>
+    <li><span lang="en">Plug the motor into <b>output port 1</b>.</span><span lang="th">เสียบมอเตอร์เข้าที่<b>พอร์ตเอาต์พุต 1</b></span></li>
+    <li><span lang="en">Find the <b>Output</b> card in GoGo Code.</span><span lang="th">หา<b>การ์ดเอาต์พุต</b>ใน GoGo Code ให้เจอ</span></li>
+    <li><span lang="en">Click port <b>1</b> on the card to select it. Its arrow changes from grey to a colour. Nothing moves yet: selecting a port only chooses it.</span><span lang="th">คลิกที่พอร์ต <b>1</b> บนการ์ดเพื่อเลือกพอร์ตนี้ ลูกศรของพอร์ตจะเปลี่ยนจากสีเทากลายเป็นมีสี ตอนนี้ยังไม่มีอะไรขยับนะ เพราะการเลือกพอร์ตเป็นแค่การบอกว่าจะสั่งพอร์ตไหน</span></li>
+    <li><span lang="en">Press the first round button, <b>Turn on</b>. The motor spins, the port on the card turns yellow, and the light next to the port on the board comes on.</span><span lang="th">กดปุ่มกลมปุ่มแรก คือปุ่ม <b>สั่งเปิด</b> แล้วมอเตอร์จะเริ่มหมุน พอร์ตบนการ์ดจะกลายเป็นสีเหลือง และไฟข้างพอร์ตบนบอร์ดก็จะติดขึ้นมาด้วย</span></li>
+    <li><span lang="en">Press the yellow buttons to change direction: <b>Turn counter-clockwise</b>, <b>Reverse direction</b>, and the last one, turn clockwise. Watch the motor, the arrow on the card and the light on the board.</span><span lang="th">ลองกดปุ่มสีเหลืองเพื่อเปลี่ยนทิศทางการหมุน ได้แก่ ปุ่ม <b>หมุนทวนเข็ม</b> ปุ่ม <b>กลับทิศ</b> และปุ่มสุดท้ายที่สั่งให้หมุนตามเข็ม กดแต่ละปุ่มแล้วก็สังเกตมอเตอร์ ลูกศรบนการ์ด และไฟบนบอร์ดไปด้วย</span></li>
+    <li><span lang="en">Move the <b>Motor Power</b> slider down. The motor slows. We can also type a number from 0 to 100 and press the lightning button (<b>Set Power</b>).</span><span lang="th">เลื่อนแถบ <b>ระดับพลังงาน</b> ลงมา มอเตอร์ก็จะหมุนช้าลง หรือจะพิมพ์ตัวเลขตั้งแต่ 0 ถึง 100 แล้วกดปุ่มรูปสายฟ้า (<b>ตั้งค่าพลังงาน</b>) ก็ได้</span></li>
+    <li><span lang="en">Press the second button, <b>Turn off</b>.</span><span lang="th">สุดท้ายก็กดปุ่มที่สอง คือปุ่ม <b>สั่งปิด</b></span></li>
+  </ol>
+</div>
+
+<h3 id="card"><span lang="en">What the Output card tells us</span><span lang="th">การ์ดเอาต์พุตบอกอะไรเราบ้าง</span></h3>
+<ul>
+  <li><span lang="en"><b>A coloured arrow means the port is selected.</b> A grey arrow means it is not. The buttons act only on the selected ports, so we can select ports 1 and 2 together and turn both on with one press.</span><span lang="th"><b>ลูกศรมีสีแปลว่าเราเลือกพอร์ตนั้นไว้</b> ส่วนลูกศรสีเทาแปลว่ายังไม่ได้เลือก ปุ่มต่าง ๆ จะสั่งงานแค่พอร์ตที่เลือกไว้เท่านั้น เราจึงเลือกพอร์ต 1 กับ 2 ไว้พร้อมกัน แล้วกดปุ่มครั้งเดียวเปิดทั้งสองพอร์ตได้</span></li>
+  <li><span lang="en"><b>Selecting a port does not turn it on, and unselecting it does not turn it off.</b> A port we unselect while it runs keeps running. Select it again and press Turn off.</span><span lang="th"><b>เลือกพอร์ตไม่ได้แปลว่าเปิดพอร์ต และเลิกเลือกก็ไม่ได้แปลว่าปิดพอร์ต</b> ถ้าเราเลิกเลือกพอร์ตที่กำลังหมุนอยู่ มอเตอร์ก็จะหมุนต่อไป ถ้าจะปิด ต้องเลือกพอร์ตนั้นใหม่อีกครั้ง แล้วกดสั่งปิด</span></li>
+  <li><span lang="en"><b>Yellow means on.</b> A port that is running shows as a yellow circle.</span><span lang="th"><b>สีเหลืองแปลว่าเปิดอยู่</b> พอร์ตที่กำลังทำงานอยู่จะขึ้นเป็นวงกลมสีเหลือง</span></li>
+  <li><span lang="en"><b>The arrow's colour is the direction:</b> green for clockwise, red for counter-clockwise. The light next to the port on the board uses the same colours. Which way the motor really turns also depends on which way its plug went in.</span><span lang="th"><b>สีของลูกศรบอกทิศทาง</b> สีเขียวคือหมุนตามเข็มนาฬิกา ส่วนสีแดงคือหมุนทวนเข็มนาฬิกา ไฟข้างพอร์ตบนบอร์ดก็ใช้สีเดียวกันนี้ แต่มอเตอร์จะหมุนไปทางไหนจริง ๆ ก็ขึ้นอยู่กับว่าเราเสียบปลั๊กหันด้านไหนด้วย</span></li>
+  <li><span lang="en"><b>Power goes from 0 to 100 %.</b> 100 is full power and 0 is no power at all. The bar and number under each port show its power.</span><span lang="th"><b>กำลังมีค่าตั้งแต่ 0 ถึง 100 %</b> โดย 100 คือกำลังเต็มที่ ส่วน 0 คือไม่จ่ายกำลังเลย ใต้พอร์ตแต่ละพอร์ตจะมีแถบและตัวเลขบอกว่าพอร์ตนั้นตั้งกำลังไว้เท่าไร</span></li>
+</ul>
+<div class="note">
+  <p lang="en"><b>The board remembers.</b> The ports we select, their power and their direction stay set on the board, and our programs start from the same settings. That is why, in <a href="../start/motor-program.html">chapter 10</a>, every motor program begins by choosing its ports.</p>
+  <p lang="th"><b>บอร์ดจำค่าไว้</b> พอร์ตที่เราเลือก กำลัง และทิศทาง จะยังค้างอยู่ในบอร์ด พอโปรแกรมของเราเริ่มทำงาน ก็จะเริ่มจากค่าชุดเดียวกันนี้ด้วย เพราะอย่างนี้ ใน<a href="../start/motor-program.html">บทที่ 10</a> โปรแกรมสั่งมอเตอร์ทุกโปรแกรมจึงเริ่มด้วยการเลือกพอร์ตก่อนเสมอ</p>
+</div>
+<p lang="en">Output ports can switch lights too. The LED modules from the Sensor Set plug into an output port: try one, and lower the power to dim it. If it stays dark, press Reverse direction, because an LED lights in one direction only.</p>
+<p lang="th">พอร์ตเอาต์พุตยังใช้เปิดปิดไฟได้ด้วย โมดูล LED ในชุด Sensor Set เสียบเข้าพอร์ตเอาต์พุตได้เลย ลองเสียบดูแล้วลดกำลังลง ไฟก็จะหรี่ลง ถ้าไฟไม่ติด ให้กดกลับทิศ เพราะ LED จะติดแค่ทิศทางเดียว</p>
+
+<h2 id="servo"><span lang="en">Try a servo</span><span lang="th">ลองสั่งเซอร์โว</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-servo_relay-en.png" width="331" alt="Servo/Relay card: ports 1 to 4 set as Servo, the Servo and Relay tabs, and the Servo Angle slider at 90"><img class="ui" lang="th" src="../img/editor/card-servo_relay-th.png" width="331" alt="การ์ดเซอร์โว/รีเลย์: พอร์ต 1 ถึง 4 เป็นเซอร์โว แท็บเซอร์โวและรีเลย์ และแถบมุมเซอร์โวที่ 90"></figure>
+  <ol>
+    <li><span lang="en">Plug the servo into <b>servo port 1</b>, the top yellow port.</span><span lang="th">เสียบเซอร์โวเข้าที่<b>พอร์ตเซอร์โว 1</b> คือพอร์ตสีเหลืองตัวบนสุด</span></li>
+    <li><span lang="en">Find the <b>Servo/Relay</b> card. Check that the <b>Servo</b> tab is chosen.</span><span lang="th">หา<b>การ์ดเซอร์โว/รีเลย์</b> แล้วดูว่าเลือกแท็บ<b>เซอร์โว</b>ไว้อยู่หรือเปล่า</span></li>
+    <li><span lang="en">Click port <b>1</b> on the card to select it. A coloured ring appears round it.</span><span lang="th">คลิกที่พอร์ต <b>1</b> บนการ์ดเพื่อเลือกพอร์ตนี้ พอเลือกแล้วจะมีวงแหวนสีขึ้นรอบพอร์ต</span></li>
+    <li><span lang="en">Move the <b>Servo Angle</b> slider. The servo arm follows. We can also type an angle from 0 to 180 and press the arrow button (<b>Set Angle</b>).</span><span lang="th">เลื่อนแถบ <b>มุมเซอร์โว</b> แล้วแขนเซอร์โวก็จะหมุนตาม หรือจะพิมพ์มุมตั้งแต่ 0 ถึง 180 แล้วกดปุ่มลูกศร (<b>ตั้งมุมเซอร์โว</b>) ก็ได้</span></li>
+  </ol>
+</div>
+<p lang="en">Under each port, a small arrow turns with the angle, and the number is the angle in degrees. 90 is halfway between the two ends.</p>
+<p lang="th">ใต้พอร์ตแต่ละพอร์ตมีลูกศรเล็ก ๆ ที่หมุนตามมุม และมีตัวเลขบอกมุมเป็นองศา มุม 90 องศาคือตรงกลางพอดีระหว่างปลายทั้งสองข้าง</p>
+<div class="note">
+  <p lang="en"><b>A 3-pin servo plug fits the adapter either way round.</b> The adapter's pins are marked −, + and S. Put the dark wire (brown or black) on −, the middle wire (usually red) on +, and the signal wire (orange, yellow or white) on S. Wire colours differ between brands. If the servo doesn't move, check this first.</p>
+  <p lang="th"><b>ปลั๊กเซอร์โวแบบ 3 ขาเสียบเข้ากับตัวแปลงได้ทั้งสองทาง</b> ขาของตัวแปลงมีเครื่องหมาย −, + และ S กำกับไว้ ให้สายสีเข้ม (สีน้ำตาลหรือสีดำ) อยู่ที่ − สายเส้นกลาง (ส่วนใหญ่เป็นสีแดง) อยู่ที่ + และสายสัญญาณ (สีส้ม สีเหลือง หรือสีขาว) อยู่ที่ S เซอร์โวแต่ละยี่ห้อใช้สีสายไม่เหมือนกัน ถ้าเซอร์โวไม่ขยับ ให้ตรวจเรื่องนี้ก่อนเลย</p>
+</div>
+<p lang="en">The same yellow ports can also switch relays: the <b>Relay</b> tab has on and off buttons for them. A port works as a servo or as a relay, one at a time. See <a href="../servo/relay.html">relays</a> in the reference.</p>
+<p lang="th">พอร์ตสีเหลืองชุดเดียวกันนี้ยังใช้สั่งเปิดปิดรีเลย์ได้ด้วย ในแท็บ<b>รีเลย์</b>จะมีปุ่มเปิดและปิดไว้ให้ แต่พอร์ตหนึ่งจะเป็นเซอร์โวหรือรีเลย์ได้ทีละอย่างเท่านั้น ดูเพิ่มเติมได้ที่หน้า<a href="../servo/relay.html">รีเลย์</a>ในคู่มืออ้างอิง</p>
+
+<h2 id="try-this"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make the motor turn counter-clockwise at half power. Which button and which number did we use?</span><span lang="th">ลองให้มอเตอร์หมุนทวนเข็มนาฬิกาด้วยกำลังครึ่งเดียว เราต้องกดปุ่มไหน และใส่ตัวเลขเท่าไร</span></li>
+  <li><span lang="en">Move the servo back and forth between 45 and 135 degrees, like a windscreen wiper. In <a href="../start/servo-program.html">chapter 11</a> a program does this for us.</span><span lang="th">ลองหมุนเซอร์โวไปมาระหว่าง 45 กับ 135 องศา เหมือนที่ปัดน้ำฝนรถยนต์ แล้วใน<a href="../start/servo-program.html">บทที่ 11</a> เราจะให้โปรแกรมทำแบบนี้แทนเรา</span></li>
+  <li><span lang="en">Plug a second motor into output port 2. Select both ports and turn them on together, then make them turn in opposite directions.</span><span lang="th">เสียบมอเตอร์ตัวที่สองเข้าที่พอร์ตเอาต์พุต 2 แล้วเลือกทั้งสองพอร์ต สั่งเปิดพร้อมกัน จากนั้นลองให้มอเตอร์สองตัวหมุนคนละทาง</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul class="see">
+  <li><a href="../editor/cards.html#output"><span lang="en">The Output and Servo/Relay cards</span><span lang="th">การ์ดเอาต์พุตและการ์ดเซอร์โว/รีเลย์</span></a></li>
+  <li><a href="../output.html"><span lang="en">Output blocks</span><span lang="th">บล็อกหมวดเอาต์พุต</span></a></li>
+  <li><a href="../servo.html"><span lang="en">Servo/Relay blocks</span><span lang="th">บล็อกหมวดเซอร์โว/รีเลย์</span></a></li>
+  <li><a href="../hardware/ports.html#outputs"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/power.html"><span lang="en">Next: 5. Power and port limits ›</span><span lang="th">บทต่อไป: 5. ไฟเลี้ยงและขีดจำกัดของพอร์ต ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

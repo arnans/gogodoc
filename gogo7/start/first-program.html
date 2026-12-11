@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our first program · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 8 of the GoGo Board 7 Starter guide: building a first block program in GoGo Code that beeps ten times, downloading it to the board, running it from the editor or from the board, and running it without the computer.">
+<meta name="description" content="Chapter 8 of the GoGo Board 7 Starter guide: building a first block program in GoGo Code that beeps ten times, downloading it to the board, running it from the editor or from the board, and running it without the computer.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html" aria-current="page"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Our first program</span><span lang="th">โปรแกรมแรกของเรา</span></span></nav><h1><span lang="en">Our first program</span><span lang="th">โปรแกรมแรกของเรา</span></h1>
+<p class="lead" lang="en">So far we have told the board what to do from the Cards and the board's own screens. Now we write a program: a list of things for the board to do by itself. Our first one is short. It makes the board beep ten times. Along the way we learn the four steps we use for every program: build, download, run, and check.</p>
+<p class="lead" lang="th">ที่ผ่านมาเราสั่งบอร์ดผ่านการ์ดและหน้าจอบนบอร์ดมาตลอด คราวนี้เราจะลองเขียนโปรแกรมกันบ้าง โปรแกรมก็คือรายการงานที่เราเขียนไว้ให้บอร์ดทำเอง โปรแกรมแรกของเราสั้นมาก แค่ให้บอร์ดส่งเสียงบี๊บ 10 ครั้ง แต่ระหว่างทางเราจะได้รู้จัก 4 ขั้นตอนที่ต้องทำกับทุกโปรแกรม ได้แก่ ต่อบล็อก ดาวน์โหลด รัน และดูผล</p>
+
+<h2><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and a USB-C cable.</span><span lang="th">GoGo Board 7 และสาย USB-C</span></li>
+  <li><span lang="en">A computer with a web browser and an internet connection, because Download needs the internet.</span><span lang="th">คอมพิวเตอร์ที่มีเว็บเบราว์เซอร์และต่ออินเทอร์เน็ตอยู่ เพราะการดาวน์โหลดโปรแกรมลงบอร์ดต้องใช้อินเทอร์เน็ต</span></li>
+  <li><span lang="en">The board connected to GoGo Code, as in <a href="../start/connect.html">chapter 2</a>.</span><span lang="th">บอร์ดที่เชื่อมต่อกับ GoGo Code แล้ว ตามที่ทำไว้ใน<a href="../start/connect.html">บทที่ 2</a></span></li>
+</ul>
+
+<h2 id="program"><span lang="en">The program</span><span lang="th">โปรแกรมที่เราจะสร้าง</span></h2>
+<div class="pic big"><img lang="en" src="../img/blocks/ex-start-first-program-1-en.png" width="212" height="281" alt="to start: repeat 10 times: beep, wait 200 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-first-program-1-th.png" width="247" height="281" alt="กำหนด start: ทำซ้ำ 10 ครั้ง: ส่งเสียงบี๊บ รอ 200 มิลลิวินาที" loading="lazy"></div>
+<p lang="en">Read it from the top. Everything inside <b>to start</b> is our program. <b>repeat 10 time(s)</b> runs the blocks inside it ten times. Each time round, the board plays one <b>beep</b>, then <b>wait</b>s 200 milliseconds (a fifth of a second) before the next beep. Without the wait, the beeps would run into each other and we couldn't count them.</p>
+<p lang="th">ลองอ่านไล่จากบนลงล่างดู บล็อกทั้งหมดที่อยู่ใน <b>กำหนด start</b> ก็คือโปรแกรมของเรา บล็อก <b>ทำซ้ำ 10 ครั้ง</b> จะสั่งให้บล็อกที่อยู่ข้างในทำงานซ้ำ 10 รอบ แต่ละรอบบอร์ดจะ<b>ส่งเสียงบี๊บ</b>หนึ่งครั้ง แล้ว<b>รอ</b> 200 มิลลิวินาที (หนึ่งในห้าวินาที) ก่อนจะบี๊บครั้งต่อไป ถ้าไม่มีบล็อกรอ เสียงบี๊บจะติดกันจนนับไม่ได้</p>
+<div class="note"><p lang="en">1000 milliseconds (ms) make one second. The number slots take whole numbers, so for a short wait we use the "wait … ms" block rather than "wait … second(s)".</p><p lang="th">1000 มิลลิวินาทีเท่ากับ 1 วินาที ช่องตัวเลขในบล็อกใส่ได้แค่จำนวนเต็ม เวลาอยากรอสั้น ๆ เราจึงใช้บล็อก "รอ … มิลลิวินาที" แทนบล็อก "รอ … วินาที"</p></div>
+
+<h2 id="build"><span lang="en">Build it</span><span lang="th">ต่อบล็อก</span></h2>
+<h3><span lang="en">1. Start a new project</span><span lang="th">1. เริ่มโปรเจกต์ใหม่</span></h3>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/toolbox-en.png" width="234" alt="The list of block categories in GoGo Code"><img class="ui" lang="th" src="../img/editor/toolbox-th.png" width="234" alt="รายชื่อหมวดบล็อกใน GoGo Code"></figure>
+  <div>
+    <p lang="en">Open <a href="https://code.gogoboard.org">code.gogoboard.org</a> with the board plugged in and switched on. A new project already has one block on the workspace: <b>to start</b>. Our blocks go inside it, because only blocks attached to "to start" run.</p>
+    <p lang="th">เสียบสายและเปิดสวิทช์บอร์ดไว้ แล้วเปิด <a href="https://code.gogoboard.org">code.gogoboard.org</a> โปรเจกต์ใหม่จะมีบล็อก <b>กำหนด start</b> วางรออยู่บนพื้นที่ทำงานแล้วหนึ่งบล็อก เราต้องต่อบล็อกไว้ข้างในบล็อกนี้ เพราะบอร์ดจะทำงานตามบล็อกที่ต่ออยู่กับ "กำหนด start" เท่านั้น</p>
+    <p lang="en">The list of block categories is on the left of the workspace. Each step below takes one block from a category.</p>
+    <p lang="th">รายชื่อหมวดบล็อกอยู่ทางซ้ายของพื้นที่ทำงาน ในขั้นต่อ ๆ ไป เราจะไปหยิบบล็อกจากหมวดต่าง ๆ มาขั้นละหนึ่งบล็อก</p>
+  </div>
+</div>
+
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-control_repeat-en.png" width="175" height="120" alt="repeat 10 times block" loading="lazy"><img lang="th" src="../img/blocks/b-control_repeat-th.png" width="168" height="120" alt="บล็อก ทำซ้ำ 10 ครั้ง" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">2. Add "repeat"</span><span lang="th">2. ใส่บล็อก "ทำซ้ำ"</span></h3>
+    <p lang="en">Click the <b>Loops</b> category. Drag <b>repeat 10 time(s)</b> into "to start" until it snaps into place. It already says 10, which is what we want.</p>
+    <p lang="th">คลิกหมวด <b>การวนซ้ำ</b> แล้วลากบล็อก <b>ทำซ้ำ 10 ครั้ง</b> ไปวางใน "กำหนด start" จนบล็อกดูดติดเข้าที่ บล็อกนี้ตั้งเลขไว้ที่ 10 อยู่แล้ว ตรงกับที่เราอยากได้พอดี</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-action_beep-en.png" width="82" height="64" alt="beep block" loading="lazy"><img lang="th" src="../img/blocks/b-action_beep-th.png" width="116" height="64" alt="บล็อก ส่งเสียงบี๊บ" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">3. Add "beep"</span><span lang="th">3. ใส่บล็อก "ส่งเสียงบี๊บ"</span></h3>
+    <p lang="en">Open <b>Sound</b> (or <b>Common Blocks</b>) and drag <b>beep</b> into the "do" gap of "repeat".</p>
+    <p lang="th">เปิดหมวด <b>เสียง</b> (หรือหมวด <b>ทั่วไป</b> ก็ได้) แล้วลากบล็อก <b>ส่งเสียงบี๊บ</b> ไปใส่ในช่อง "ทำ" ของบล็อกทำซ้ำ</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-action_wait_ms-en.png" width="162" height="64" alt="wait 100 ms block" loading="lazy"><img lang="th" src="../img/blocks/b-action_wait_ms-th.png" width="195" height="64" alt="บล็อก รอ 100 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">4. Add "wait" and change the number</span><span lang="th">4. ใส่บล็อก "รอ" แล้วแก้ตัวเลข</span></h3>
+    <p lang="en">Open <b>Time</b> and drag <b>wait 100 ms</b> under "beep", still inside "repeat". Click the 100 and type 200. Our blocks should now look like the picture above.</p>
+    <p lang="th">เปิดหมวด <b>เวลา</b> แล้วลากบล็อก <b>รอ 100 มิลลิวินาที</b> ไปต่อใต้บล็อกส่งเสียงบี๊บ โดยให้ยังอยู่ในบล็อกทำซ้ำ จากนั้นคลิกที่เลข 100 แล้วพิมพ์ 200 แทน ถึงตอนนี้บล็อกของเราก็ควรมีหน้าตาเหมือนรูปโปรแกรมด้านบนแล้ว</p>
+  </div>
+</div>
+<p lang="en">Curious what the board will get? Press <b>Logo Code</b> in the bottom bar to see the same program as text, and <b>Blocks</b> to come back.</p>
+<p lang="th">ถ้าอยากรู้ว่าบอร์ดจะได้รับอะไรไป ลองกด <b>Logo Code</b> ที่แถบด้านล่างดู จะเห็นโปรแกรมเดียวกันนี้ในรูปข้อความ พอดูเสร็จก็กด <b>Blocks</b> เพื่อกลับมาที่บล็อก</p>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  repeat 10
+  [
+    beep
+    wait 200
+   ]
+end</code></pre></details>
+
+<h2 id="download"><span lang="en">Download it</span><span lang="th">ดาวน์โหลดลงบอร์ด</span></h2>
+<img class="ui" lang="en" src="../img/editor/footer-en.png" alt="The GoGo Code bottom bar: board, connection, Beep, then Run, Stop and Download on the right">
+<img class="ui" lang="th" src="../img/editor/footer-th.png" alt="แถบด้านล่างของ GoGo Code: บอร์ด การเชื่อมต่อ ปุ่มบี๊บ และปุ่มรัน หยุด ดาวน์โหลดทางขวา">
+<h3><span lang="en">5. Press Download</span><span lang="th">5. กดปุ่มดาวน์โหลด</span></h3>
+<p lang="en">Press the red <b>Download</b> button at the bottom right. GoGo Code checks our blocks, turns them into code for the board, and writes the program onto the board. When it has finished, a <b>Download success</b> message appears.</p>
+<p lang="th">กดปุ่ม <b>ดาวน์โหลด</b> สีแดงที่มุมขวาล่าง แล้ว GoGo Code จะตรวจบล็อกของเรา แปลงเป็นโค้ดสำหรับบอร์ด แล้วเขียนโปรแกรมลงไปในบอร์ดให้ พอเสร็จแล้วจะมีข้อความ <b>Download success</b> ขึ้นมา</p>
+<p lang="en">If something is wrong, for example a block with an empty slot, GoGo Code shows a message instead and nothing goes onto the board. Fix the block and press Download again. If the message says the board is not connected, check the cable and the switch, as in <a href="../start/connect.html">chapter 2</a>.</p>
+<p lang="th">ถ้ามีอะไรผิดพลาด เช่น มีบล็อกที่ยังเว้นช่องว่างไว้ GoGo Code จะแสดงข้อความเตือนแทน และจะไม่ส่งอะไรลงบอร์ดเลย ให้แก้บล็อกนั้นแล้วกดดาวน์โหลดใหม่ ถ้าข้อความบอกว่าบอร์ดไม่ได้เชื่อมต่ออยู่ ให้ตรวจสายและสวิทช์ตามที่ทำไว้ใน<a href="../start/connect.html">บทที่ 2</a></p>
+
+<h2 id="run"><span lang="en">Run it</span><span lang="th">รันโปรแกรม</span></h2>
+<h3><span lang="en">6. Press Run</span><span lang="th">6. กดปุ่มรัน</span></h3>
+<p lang="en">Downloading puts the program on the board but does not start it. To start it, press the green <b>Run</b> triangle in the bottom bar. The red square next to it is <b>Stop</b>.</p>
+<p lang="th">ตอนดาวน์โหลด GoGo Code แค่ส่งโปรแกรมลงไปเก็บไว้ในบอร์ด ยังไม่ได้สั่งให้โปรแกรมเริ่มทำงาน จะให้เริ่มทำงานต้องกดปุ่ม<b>รัน</b>รูปสามเหลี่ยมสีเขียวที่แถบด้านล่าง ส่วนปุ่มสี่เหลี่ยมสีแดงที่อยู่ข้าง ๆ คือปุ่ม<b>หยุด</b></p>
+<p lang="en">We can also start it from the board itself. Push the joystick up or down until the <b>Run Program</b> screen appears, then choose Run.</p>
+<p lang="th">เราสั่งรันจากตัวบอร์ดเองก็ได้เหมือนกัน แค่โยกจอยสติกขึ้นหรือลงจนเจอหน้าจอ <b>Run Program</b> แล้วเลือก Run</p>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the Run LEDs, the screen and the joystick marked">
+    <a class="mk" href="../hardware/screen.html#leds" style="left:52.5%;top:20%">1</a>
+    <a class="mk" href="../hardware/screen.html#menus" style="left:54.9%;top:50.4%">2</a>
+    <a class="mk" href="../hardware/screen.html#joystick" style="left:84%;top:49.4%">3</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Run LEDs A, B, C</span><span lang="th">ไฟ A, B, C</span></b><span lang="en">Run one after another while the program runs</span><span lang="th">ติดสลับกันเป็นไฟวิ่งระหว่างที่โปรแกรมทำงาน</span></div></li>
+    <li><div><b><span lang="en">Screen</span><span lang="th">หน้าจอ</span></b><span lang="en">Shows the Run Program screen</span><span lang="th">แสดงหน้าจอ Run Program</span></div></li>
+    <li><div><b><span lang="en">Joystick</span><span lang="th">จอยสติก</span></b><span lang="en">Move between screens and choose Run</span><span lang="th">ใช้เลื่อนไปหน้าจออื่นและเลือก Run</span></div></li>
+  </ol>
+</div>
+
+<h3><span lang="en">7. Check what happens</span><span lang="th">7. ดูผลที่ได้</span></h3>
+<p lang="en">The board beeps ten times, quickly, and stops. While the program runs, the three Run LEDs above the screen, A, B and C, light one after another like a running light. When the tenth beep is done, the program has nothing left to do, so it ends and the lights stop.</p>
+<p lang="th">บอร์ดจะส่งเสียงบี๊บถี่ ๆ 10 ครั้งแล้วเงียบไป ระหว่างที่โปรแกรมทำงาน ไฟ A, B และ C เหนือหน้าจอจะติดสลับกันเหมือนไฟวิ่ง พอบี๊บครบ 10 ครั้ง โปรแกรมก็ไม่มีอะไรให้ทำต่อแล้ว จึงจบการทำงาน ไฟก็หยุดวิ่งไปด้วย</p>
+<p lang="en">No beeps? Count the blocks: "beep" and "wait" must both be inside "repeat", and "repeat" must be inside "to start". Then download again.</p>
+<p lang="th">ถ้าไม่ได้ยินเสียงบี๊บ ให้ตรวจดูว่าบล็อกส่งเสียงบี๊บกับบล็อกรออยู่ในบล็อกทำซ้ำทั้งคู่หรือเปล่า และบล็อกทำซ้ำอยู่ใน "กำหนด start" หรือยัง แก้แล้วอย่าลืมดาวน์โหลดใหม่</p>
+<div class="note"><p lang="en"><b>Change the blocks, download again.</b> Run starts the program that is on the board, not the blocks we see on the screen. After every change, press Download before Run. The small arrow next to Download can switch it to <b>Download &amp; Run</b>, which does both in one press.</p><p lang="th"><b>แก้บล็อกแล้วต้องดาวน์โหลดใหม่</b> ปุ่มรันจะสั่งให้โปรแกรมที่อยู่ในบอร์ดทำงาน ไม่ใช่บล็อกที่เราเห็นบนหน้าจอ เพราะฉะนั้นแก้บล็อกทุกครั้ง ต้องกดดาวน์โหลดก่อนแล้วค่อยกดรัน ถ้ากดลูกศรเล็ก ๆ ข้างปุ่มดาวน์โหลด จะเปลี่ยนปุ่มนี้เป็น <b>ดาวน์โหลด &amp; รัน</b> ได้ กดครั้งเดียวก็ได้ทั้งดาวน์โหลดและรันเลย</p></div>
+
+<h2 id="stays"><span lang="en">The program stays on the board</span><span lang="th">โปรแกรมยังอยู่ในบอร์ด</span></h2>
+<p lang="en">Unplug the cable. The program is still on the board, even when the board is switched off, until we download a different one. Power the board from a USB charger or a power bank, switch it on, and start the program from the Run Program screen. The board doesn't need the computer any more. This is what lets us build robots and gadgets that move around on their own.</p>
+<p lang="th">ลองถอดสายออกดู โปรแกรมก็ยังอยู่ในบอร์ด ถึงจะปิดบอร์ดไปแล้วก็ยังอยู่ จนกว่าเราจะดาวน์โหลดโปรแกรมอื่นลงไปแทน ทีนี้ลองต่อบอร์ดกับหัวชาร์จ USB หรือพาวเวอร์แบงก์ เปิดสวิทช์ แล้วสั่งรันจากหน้าจอ Run Program บอร์ดก็จะทำงานได้เองโดยไม่ต้องพึ่งคอมพิวเตอร์อีกแล้ว ด้วยเหตุนี้เราจึงเอาบอร์ดไปสร้างหุ่นยนต์หรือสิ่งประดิษฐ์ที่เคลื่อนที่ไปไหนมาไหนเองได้</p>
+<p lang="en">To make the program start by itself whenever the board is switched on, we can rename "to start" to <b>autorun</b>. <a href="../start/procedures.html#autorun">Chapter 9</a> shows how.</p>
+<p lang="th">ถ้าอยากให้โปรแกรมเริ่มทำงานเองทุกครั้งที่เปิดบอร์ด ก็เปลี่ยนชื่อ "กำหนด start" เป็น <b>autorun</b> ได้ ดูวิธีทำได้ใน<a href="../start/procedures.html#autorun">บทที่ 9</a></p>
+
+<h2><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make the board beep 3 times instead of 10. Remember to download again.</span><span lang="th">ให้บอร์ดบี๊บแค่ 3 ครั้งแทน 10 ครั้ง แล้วอย่าลืมดาวน์โหลดใหม่นะ</span></li>
+  <li><span lang="en">Change the wait to 1000 ms. How long does the program take now?</span><span lang="th">เปลี่ยนเวลารอเป็น 1000 มิลลิวินาที ตอนนี้โปรแกรมใช้เวลานานเท่าไรกว่าจะจบ</span></li>
+  <li><span lang="en">Run the program with the computer unplugged, from the Run Program screen.</span><span lang="th">ถอดสายคอมพิวเตอร์ออก แล้วลองสั่งรันจากหน้าจอ Run Program บนบอร์ด</span></li>
+</ul>
+
+<h2><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../editor/connect-run.html"><span lang="en">Connecting and running</span><span lang="th">การเชื่อมต่อและการรันโปรแกรม</span></a></li>
+  <li><a href="../editor/blocks-area.html"><span lang="en">Blocks and workspace</span><span lang="th">บล็อกและพื้นที่ทำงาน</span></a></li>
+  <li><a href="../loops/repeat.html"><span lang="en">repeat</span><span lang="th">ทำซ้ำ</span></a></li>
+  <li><a href="../sound/beep.html"><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></a></li>
+  <li><a href="../hardware/screen.html#menus"><span lang="en">The board's own screens</span><span lang="th">หน้าจอเมนูบนบอร์ด</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/procedures.html"><span lang="en">Next: 9. Procedures ›</span><span lang="th">บทต่อไป: 9. โพรซีเยอร์ ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

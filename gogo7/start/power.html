@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power and port limits · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 5 of the GoGo Board 7 starter guide: what the motor, servo and sensor ports can drive, where the board's power comes from, how to tell when the motors need more power, and how to run the board away from the computer.">
+<meta name="description" content="Chapter 5 of the GoGo Board 7 starter guide: what the motor, servo and sensor ports can drive, where the board's power comes from, how to tell when the motors need more power, and how to run the board away from the computer.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html" aria-current="page"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Power and port limits</span><span lang="th">ไฟเลี้ยงและขีดจำกัดของพอร์ต</span></span></nav><h1><span lang="en">5. Power and port limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัดของพอร์ต</span></h1>
+<p class="lead" lang="en">Most of the time we don't need to think about power at all. But when several motors run at once, or the board goes off on a robot without the computer, it helps to know what each port can drive and where the power comes from.</p>
+<p class="lead" lang="th">ส่วนใหญ่แล้วเราไม่ต้องคิดเรื่องไฟเลี้ยงเลย แต่ถ้ามีมอเตอร์หลายตัวทำงานพร้อมกัน หรือต้องเอาบอร์ดไปติดบนหุ่นยนต์โดยไม่ต่อคอมพิวเตอร์ ก็ควรรู้ไว้ว่าแต่ละพอร์ตขับอุปกรณ์อะไรได้แค่ไหน และบอร์ดได้ไฟมาจากไหน</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7, its USB-C cable, and the motors from <a href="../start/outputs.html">chapter 4</a>.</span><span lang="th">บอร์ด GoGo Board 7 สาย USB-C และมอเตอร์จาก<a href="../start/outputs.html">บทที่ 4</a></span></li>
+  <li><span lang="en">For the last part: a USB phone charger or a power bank.</span><span lang="th">หัวชาร์จโทรศัพท์แบบ USB หรือพาวเวอร์แบงก์ สำหรับช่วงท้ายของบท</span></li>
+</ul>
+
+<h2 id="ports"><span lang="en">What the ports can drive</span><span lang="th">แต่ละพอร์ตใช้กับอะไรได้แค่ไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the output ports, servo ports, sensor ports, switch and USB-C port numbered">
+    <a class="mk" href="#outputs" style="left:51%;top:3.5%" aria-label="1">1</a>
+    <a class="mk" href="#servos" style="left:10.5%;top:25%" aria-label="2">2</a>
+    <a class="mk" href="#sensors" style="left:54%;top:94%" aria-label="3">3</a>
+    <a class="mk" href="#usb" style="left:83%;top:21%" aria-label="4">4</a>
+    <a class="mk" href="#usb" style="left:92.5%;top:32.5%" aria-label="5">5</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Outputs 1 to 4</span><span lang="th">พอร์ตเอาต์พุต 1 ถึง 4</span></b><span lang="en">DC motors and lights</span><span lang="th">มอเตอร์ DC และไฟ</span></div></li>
+    <li><div><b><span lang="en">Servos &amp; Relays 1 to 4</span><span lang="th">พอร์ตเซอร์โวและรีเลย์ 1 ถึง 4</span></b><span lang="en">Servos and relays</span><span lang="th">เซอร์โวและรีเลย์</span></div></li>
+    <li><div><b><span lang="en">Sensor inputs 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></b><span lang="en">Sensors and switches</span><span lang="th">เซ็นเซอร์และสวิทช์</span></div></li>
+    <li><div><b><span lang="en">On/off switch</span><span lang="th">สวิทช์เปิดปิด</span></b><span lang="en">Switches the whole board</span><span lang="th">เปิดปิดทั้งบอร์ด</span></div></li>
+    <li><div><b>USB-C</b><span lang="en">Where all the power comes in</span><span lang="th">ไฟเลี้ยงทั้งหมดเข้ามาทางนี้</span></div></li>
+  </ol>
+</div>
+
+<h3 id="outputs"><span lang="en">Output ports, for DC motors</span><span lang="th">พอร์ตเอาต์พุต สำหรับมอเตอร์ DC</span></h3>
+<ul>
+  <li><span lang="en">Up to four DC motors can run at the same time. Each port has its own motor driver.</span><span lang="th">ใช้มอเตอร์ DC ได้พร้อมกันสูงสุด 4 ตัว เพราะแต่ละพอร์ตมีวงจรขับมอเตอร์เป็นของตัวเอง</span></li>
+  <li><span lang="en">Each port has its own power and direction, so one motor can run slowly while another runs fast the other way.</span><span lang="th">แต่ละพอร์ตตั้งกำลังและทิศทางแยกกันได้ มอเตอร์ตัวหนึ่งจึงหมุนช้า ๆ ได้ ในขณะที่อีกตัวหมุนเร็ว ๆ สวนไปอีกทาง</span></li>
+  <li><span lang="en">Power goes from 0 (off) to 100 (full power).</span><span lang="th">กำลังมีค่าตั้งแต่ 0 (ไม่จ่ายกำลัง) ถึง 100 (กำลังเต็มที่)</span></li>
+  <li><span lang="en">The light next to each port shows that it is on, and its colour shows the direction: green for clockwise, red for counter-clockwise.</span><span lang="th">ไฟข้างพอร์ตจะติดเมื่อพอร์ตนั้นเปิดอยู่ และสีของไฟบอกทิศทาง สีเขียวคือหมุนตามเข็มนาฬิกา ส่วนสีแดงคือหมุนทวนเข็มนาฬิกา</span></li>
+  <li><span lang="en">Keep each port at or below <b>about 1 A</b>. For short peaks the driver can give up to 1.8 A at 5 V.</span><span lang="th">แต่ละพอร์ตควรใช้กระแสไม่เกิน<b>ประมาณ 1 A</b> ถึงวงจรขับมอเตอร์จะจ่ายได้สูงสุด 1.8 A ที่ 5 V ก็จริง แต่ก็จ่ายได้แค่ช่วงสั้น ๆ</span></li>
+  <li><span lang="en">The drivers protect themselves against too much current and against overheating.</span><span lang="th">วงจรขับมอเตอร์มีระบบป้องกันตัวเอง ทั้งตอนกระแสไหลมากเกินไปและตอนร้อนเกินไป</span></li>
+</ul>
+
+<h3 id="servos"><span lang="en">Servo and relay ports</span><span lang="th">พอร์ตเซอร์โวและรีเลย์</span></h3>
+<ul>
+  <li><span lang="en">Up to four servos or relays at the same time, each one set on its own.</span><span lang="th">ใช้เซอร์โวหรือรีเลย์ได้พร้อมกันสูงสุด 4 ตัว และสั่งแต่ละตัวแยกกันได้</span></li>
+  <li><span lang="en">The ports give <b>5 V</b>, so use servos made for 5 V.</span><span lang="th">พอร์ตกลุ่มนี้จ่ายไฟ <b>5 V</b> เราจึงควรใช้เซอร์โวที่ออกแบบมาให้ใช้ไฟ 5 V</span></li>
+  <li><span lang="en">Current limiting and protection against voltage spikes keep the board safe.</span><span lang="th">บอร์ดมีวงจรจำกัดกระแสและวงจรป้องกันไฟกระชาก คอยกันไม่ให้บอร์ดเสียหาย</span></li>
+</ul>
+
+<h3 id="sensors"><span lang="en">Sensor ports</span><span lang="th">พอร์ตเซ็นเซอร์</span></h3>
+<ul>
+  <li><span lang="en">Each sensor port powers its sensor with 5 V and reads a signal from 0 to 5 V as a number from 0 to 1023, about 200 for each volt.</span><span lang="th">พอร์ตเซ็นเซอร์แต่ละพอร์ตจ่ายไฟ 5 V ให้เซ็นเซอร์ แล้วอ่านสัญญาณตั้งแต่ 0 ถึง 5 V ออกมาเป็นตัวเลขตั้งแต่ 0 ถึง 1023 หรือประมาณโวลต์ละ 200</span></li>
+</ul>
+
+<h2 id="usb"><span lang="en">Where the power comes from</span><span lang="th">บอร์ดได้ไฟมาจากไหน</span></h2>
+<p lang="en">Everything on the board, the motors included, runs on the power that comes in through the <b>USB-C port</b> on the upper-right edge. The on/off switch directly above it switches the whole board. The same cable also carries our programs from GoGo Code.</p>
+<p lang="th">ทุกอย่างบนบอร์ด รวมทั้งมอเตอร์ด้วย ใช้ไฟที่เข้ามาทาง<b>พอร์ต USB-C</b> ตรงขอบขวาด้านบน สวิทช์เปิดปิดที่อยู่เหนือพอร์ตนี้พอดีใช้เปิดปิดทั้งบอร์ด และสายเส้นเดียวกันนี้ก็ใช้ส่งโปรแกรมจาก GoGo Code ลงบอร์ดด้วย</p>
+<p lang="en">A normal USB port on a computer can't run all four motor ports at full load. Let's see what happens when the power runs short:</p>
+<p lang="th">พอร์ต USB ทั่วไปบนคอมพิวเตอร์จ่ายไฟไม่พอให้มอเตอร์ทั้ง 4 พอร์ตทำงานเต็มกำลังพร้อมกัน ลองมาดูกันว่าถ้าไฟไม่พอ จะเกิดอะไรขึ้นบ้าง</p>
+<ol>
+  <li><span lang="en">Plug two or more motors into the output ports.</span><span lang="th">เสียบมอเตอร์ตั้งแต่ 2 ตัวขึ้นไปเข้าที่พอร์ตเอาต์พุต</span></li>
+  <li><span lang="en">On the Output card, select all their ports, set the power to 100 and press Turn on.</span><span lang="th">ที่การ์ดเอาต์พุต ให้เลือกพอร์ตของมอเตอร์ทุกตัว ตั้งกำลังเป็น 100 แล้วกดสั่งเปิด</span></li>
+  <li><span lang="en">Watch the motors and the board's screen. These are the signs of too little power:</span><span lang="th">แล้วสังเกตมอเตอร์กับหน้าจอบอร์ดดู ถ้าไฟไม่พอ จะเห็นอาการอย่างใดอย่างหนึ่งต่อไปนี้</span>
+    <ul>
+      <li><span lang="en">the motors turn weakly,</span><span lang="th">มอเตอร์หมุนไม่ค่อยมีแรง</span></li>
+      <li><span lang="en">the screen dims when a motor starts,</span><span lang="th">หน้าจอหรี่ลงตอนมอเตอร์เริ่มหมุน</span></li>
+      <li><span lang="en">the board restarts when the motors start.</span><span lang="th">บอร์ดรีสตาร์ตเองตอนมอเตอร์เริ่มหมุน</span></li>
+    </ul>
+  </li>
+  <li><span lang="en">Press Turn off.</span><span lang="th">เสร็จแล้วกดสั่งปิด</span></li>
+</ol>
+<p lang="en">If we see any of these signs, give the board more power: plug it into a strong USB charger or a power bank instead of the computer. Or run fewer motors at the same time.</p>
+<p lang="th">ถ้าเจออาการไหนก็ตามในนี้ ก็ต้องจ่ายไฟให้บอร์ดมากขึ้น โดยเปลี่ยนจากคอมพิวเตอร์ไปเสียบหัวชาร์จ USB ที่จ่ายไฟได้แรง ๆ หรือพาวเวอร์แบงก์แทน หรือไม่ก็ลดจำนวนมอเตอร์ที่ทำงานพร้อมกันลง</p>
+
+<h2 id="away"><span lang="en">Away from the computer</span><span lang="th">ใช้บอร์ดโดยไม่ต่อคอมพิวเตอร์</span></h2>
+<p lang="en">A robot can't drag a computer around. Once our program is on the board, it stays there even when the board is switched off, so we can unplug the computer and power the board from a charger or a power bank. The board's own screens still work, and so does our program. <a href="../start/first-program.html">Chapter 8</a> shows how to run a program this way.</p>
+<p lang="th">หุ่นยนต์คงลากคอมพิวเตอร์ไปด้วยไม่ได้ แต่พอส่งโปรแกรมลงบอร์ดแล้ว โปรแกรมจะอยู่ในบอร์ดต่อไปแม้จะปิดสวิทช์ไปแล้วก็ตาม เราจึงถอดสายจากคอมพิวเตอร์ แล้วเสียบบอร์ดเข้ากับหัวชาร์จหรือพาวเวอร์แบงก์แทนได้ หน้าจอต่าง ๆ บนบอร์ดก็ยังใช้ได้ตามปกติ และโปรแกรมของเราก็ยังทำงานได้เหมือนเดิม ส่วนวิธีรันโปรแกรมแบบนี้ เราจะได้เรียนใน<a href="../start/first-program.html">บทที่ 8</a></p>
+
+<h2 id="try-this"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Plug the board into a power bank and switch it on. Use the joystick to reach the board's <b>Outputs</b> screen and turn a motor on from there, with no computer at all. <a href="../start/screen.html">Chapter 6</a> explains the screens.</span><span lang="th">เสียบบอร์ดเข้ากับพาวเวอร์แบงก์แล้วเปิดสวิทช์ จากนั้นใช้จอยสติกเลื่อนไปที่หน้าจอ <b>Outputs</b> ของบอร์ด แล้วสั่งเปิดมอเตอร์จากหน้าจอนั้นเลย ไม่ต้องใช้คอมพิวเตอร์สักนิด เรื่องหน้าจอต่าง ๆ ของบอร์ดอ่านได้ใน<a href="../start/screen.html">บทที่ 6</a></span></li>
+  <li><span lang="en">Repeat the test above with the power bank. Do the motors turn more strongly than on the computer's USB port?</span><span lang="th">ลองทดสอบแบบเดียวกับข้างบนอีกรอบ แต่คราวนี้ใช้พาวเวอร์แบงก์ มอเตอร์หมุนแรงกว่าตอนเสียบกับพอร์ต USB ของคอมพิวเตอร์ไหม</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul class="see">
+  <li><a href="../hardware/power-usb.html"><span lang="en">Power, USB and firmware</span><span lang="th">ไฟเลี้ยง USB และเฟิร์มแวร์</span></a></li>
+  <li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li>
+  <li><a href="../hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/screen.html"><span lang="en">Next: 6. The board's screen ›</span><span lang="th">บทต่อไป: 6. หน้าจอบนบอร์ด ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

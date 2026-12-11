@@ -25,17 +25,17 @@
   </nav>
 </header>
 <div class="doc" style="--cat:#933aa5"><nav class="side" aria-label="Contents">
-<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><ul><li><a href="../procedures/start.html"><span lang="en">to start</span><span lang="th">กำหนด start</span></a></li><li><a href="../procedures/make.html"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li><li><a href="../procedures/return.html" aria-current="page"><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></a></li><li><a href="../procedures/define.html"><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></a></li></ul></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../procedures.html"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><span aria-hidden="true">›</span><span><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></span></nav><h1><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-procedures_defreturn-en.png" width="208" height="149" alt="to do something return block" loading="lazy"><img lang="th" src="../img/blocks/b-procedures_defreturn-th.png" width="242" height="149" alt="บล็อก กำหนด do something คืนค่า" loading="lazy"></div>
 <p class="lead" lang="en">Makes a procedure that gives back a value. Its round block then works like a sensor or a math block: put it in any slot that takes a value.</p>
-<p class="lead" lang="th">ใช้สร้างกระบวนการที่ส่งค่ากลับมาให้ บล็อกทรงมนของกระบวนการนี้จึงใช้ได้เหมือนบล็อกเซ็นเซอร์หรือบล็อกคำนวณ คือใส่ลงในช่องไหนก็ได้ที่รับค่า</p>
+<p class="lead" lang="th">ใช้สร้างโพรซีเยอร์ที่ส่งค่ากลับมาให้ บล็อกทรงมนของโพรซีเยอร์นี้จึงใช้ได้เหมือนบล็อกเซ็นเซอร์หรือบล็อกคำนวณ คือใส่ลงในช่องไหนก็ได้ที่รับค่า</p>
 
 <h2><span lang="en">How it works</span><span lang="th">บล็อกนี้ทำงานอย่างไร</span></h2>
 <ul>
-  <li><span lang="en">Blocks inside the procedure run first, from top to bottom.</span><span lang="th">บล็อกที่อยู่ข้างในกระบวนการจะทำงานก่อน ไล่จากบนลงล่าง</span></li>
+  <li><span lang="en">Blocks inside the procedure run first, from top to bottom.</span><span lang="th">บล็อกที่อยู่ข้างในโพรซีเยอร์จะทำงานก่อน ไล่จากบนลงล่าง</span></li>
   <li><span lang="en">Then the value in the <b>return</b> slot is worked out and handed back to the block that asked for it.</span><span lang="th">จากนั้นโปรแกรมจึงคำนวณค่าในช่อง<b>คืนค่า</b> แล้วส่งค่านั้นกลับไปให้บล็อกที่เรียกใช้</span></li>
-  <li><span lang="en">After we name the procedure, its round block appears in the Procedures category. Inputs are added with the gear, as for <a href="../procedures/make.html#inputs">to do something</a>.</span><span lang="th">พอตั้งชื่อกระบวนการแล้ว ในหมวดกระบวนการจะมีบล็อกทรงมนที่มีชื่อนั้นเพิ่มขึ้นมา ส่วนค่านำเข้าก็เพิ่มได้ด้วยปุ่มรูปเฟือง แบบเดียวกับ<a href="../procedures/make.html#inputs">กำหนด ทำอะไรบางอย่าง</a></span></li>
+  <li><span lang="en">After we name the procedure, its round block appears in the Procedures category. Inputs are added with the gear, as for <a href="../procedures/make.html#inputs">to do something</a>.</span><span lang="th">พอตั้งชื่อโพรซีเยอร์แล้ว ในหมวดกระบวนการจะมีบล็อกทรงมนที่มีชื่อนั้นเพิ่มขึ้นมา ส่วนค่านำเข้าก็เพิ่มได้ด้วยปุ่มรูปเฟือง แบบเดียวกับ<a href="../procedures/make.html#inputs">กำหนด ทำอะไรบางอย่าง</a></span></li>
 </ul>
 
 <h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
@@ -44,7 +44,7 @@
   <div>
     <h3><span lang="en">The average of two sensors</span><span lang="th">ค่าเฉลี่ยของเซ็นเซอร์สองตัว</span></h3>
     <p lang="en">The procedure <b>average</b> adds the readings of sensor ports 1 and 2 and divides by 2. The main program shows the result twice a second, using the round <b>average</b> block like any other value.</p>
-    <p lang="th">กระบวนการ <b>average</b> นำค่าจากพอร์ตเซ็นเซอร์ 1 และ 2 มาบวกกันแล้วหารด้วย 2 ส่วนโปรแกรมหลักก็แสดงผลบนหน้าจอวินาทีละ 2 ครั้ง โดยใช้บล็อกทรงมน <b>average</b> เหมือนกับค่าอื่น ๆ</p>
+    <p lang="th">โพรซีเยอร์ <b>average</b> นำค่าจากพอร์ตเซ็นเซอร์ 1 และ 2 มาบวกกันแล้วหารด้วย 2 ส่วนโปรแกรมหลักก็แสดงผลบนหน้าจอวินาทีละ 2 ครั้ง โดยใช้บล็อกทรงมน <b>average</b> เหมือนกับค่าอื่น ๆ</p>
     <p lang="en">Now we can use average anywhere: in an "if", in a comparison, or in "set variable to".</p>
     <p lang="th">จากนี้เราก็ใช้ average ได้ทุกที่ ไม่ว่าจะในบล็อก "ถ้า" ในบล็อกเปรียบเทียบ หรือในบล็อก "กำหนดค่า … เป็น"</p>
   </div>
@@ -65,12 +65,12 @@ to average
 <h2 id="ifreturn"><span lang="en">Giving back early: if … return</span><span lang="th">คืนค่าก่อนจบ: บล็อก ถ้า … คืนค่า</span></h2>
 <div class="pic"><img lang="en" src="../img/blocks/b-procedures_ifreturn-en.png" width="218" height="64" alt="if return block" loading="lazy"><img lang="th" src="../img/blocks/b-procedures_ifreturn-th.png" width="214" height="64" alt="บล็อก ถ้า คืนค่า" loading="lazy"></div>
 <p lang="en">This block goes inside a procedure. If its condition is true, the procedure ends at once and gives back the value in its <b>return</b> slot. If not, the blocks after it run as usual. With it, a procedure can give back different values in different cases.</p>
-<p lang="th">บล็อกนี้ใช้ในกระบวนการ ถ้าเงื่อนไขเป็นจริง กระบวนการจะจบทันทีแล้วส่งค่าในช่อง<b>คืนค่า</b>กลับไป แต่ถ้าไม่จริง บล็อกที่อยู่ถัดไปก็ทำงานต่อตามปกติ เราจึงใช้บล็อกนี้ให้กระบวนการส่งค่ากลับต่างกันตามเงื่อนไขได้</p>
+<p lang="th">บล็อกนี้ใช้ในโพรซีเยอร์ ถ้าเงื่อนไขเป็นจริง โพรซีเยอร์จะจบทันทีแล้วส่งค่าในช่อง<b>คืนค่า</b>กลับไป แต่ถ้าไม่จริง บล็อกที่อยู่ถัดไปก็ทำงานต่อตามปกติ เราจึงใช้บล็อกนี้ให้โพรซีเยอร์ส่งค่ากลับต่างกันตามเงื่อนไขได้</p>
 
 <h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
 <h3><span lang="en">The return slot is empty</span><span lang="th">ช่องคืนค่าว่างอยู่</span></h3>
 <p lang="en">With nothing in <b>return</b>, the procedure gives back no value. Always fill the slot.</p>
-<p lang="th">ถ้าไม่ได้ใส่อะไรในช่อง<b>คืนค่า</b> กระบวนการก็ไม่มีค่าอะไรส่งกลับมา เราจึงต้องใส่ค่าในช่องนี้ทุกครั้ง</p>
+<p lang="th">ถ้าไม่ได้ใส่อะไรในช่อง<b>คืนค่า</b> โพรซีเยอร์ก็ไม่มีค่าอะไรส่งกลับมา เราจึงต้องใส่ค่าในช่องนี้ทุกครั้ง</p>
 
 <details class="code">
   <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
@@ -83,11 +83,11 @@ to average
 <ul class="see">
   <li><a href="../procedures/make.html"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li>
   <li><a href="../procedures/define.html"><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></a></li>
-  <li><a href="../procedures.html"><span lang="en">All Procedures blocks</span><span lang="th">บล็อกกระบวนการทั้งหมด</span></a></li>
+  <li><a href="../procedures.html"><span lang="en">All Procedures blocks</span><span lang="th">บล็อกทั้งหมดในหมวดกระบวนการ</span></a></li>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
   <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
   <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>

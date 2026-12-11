@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming the screen · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 13 of the GoGo Board 7 starter guide: showing text and numbers on the board's screen from a program, with a label and a sensor reading shown one after the other.">
+<meta name="description" content="Chapter 13 of the GoGo Board 7 starter guide: showing text and numbers on the board's screen from a program, with a label and a sensor reading shown one after the other.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html" aria-current="page"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Programming the screen</span><span lang="th">เขียนโปรแกรมแสดงผลบนหน้าจอ</span></span></nav><h1><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></h1>
+<p class="lead" lang="en">The board's screen lets our program talk back to us. It can show a word, a sensor reading or a count. In this chapter we show a short label and then a sensor's value, one after the other, again and again.</p>
+<p class="lead" lang="th">หน้าจอบนบอร์ดทำให้โปรแกรมบอกอะไรเรากลับมาได้ เช่น แสดงคำ ค่าที่อ่านได้จากเซ็นเซอร์ หรือตัวเลขที่นับไว้ ในบทนี้เราจะให้หน้าจอแสดงคำสั้น ๆ แล้วตามด้วยค่าของเซ็นเซอร์ สลับกันไปเรื่อย ๆ</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7 and a USB-C cable, with GoGo Code open and the board connected.</span><span lang="th">GoGo Board 7 และสาย USB-C โดยเปิด GoGo Code ไว้และเชื่อมต่อบอร์ดแล้ว</span></li>
+  <li><span lang="en">Any sensor on sensor port 1, such as a button or a light sensor (<a href="../start/sensors.html">chapter 3</a>).</span><span lang="th">เซ็นเซอร์อะไรก็ได้ต่อไว้ที่พอร์ตเซ็นเซอร์ 1 เช่น ปุ่มกดหรือเซ็นเซอร์แสง (<a href="../start/sensors.html">บทที่ 3</a>)</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/push-button.webp" width="738" height="719" alt="A button module with a large black key and a Grove socket" loading="lazy"></div><figcaption><span lang="en">Button</span><span lang="th">ปุ่มกด</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/light-sensor.webp" width="732" height="724" alt="The purple Luminosity light sensor module with a Grove socket" loading="lazy"></div><figcaption><span lang="en">Light sensor</span><span lang="th">เซ็นเซอร์แสง</span></figcaption></figure>
+</div>
+
+<h2 id="blocks"><span lang="en">Two blocks for the screen</span><span lang="th">บล็อกหน้าจอสองบล็อก</span></h2>
+<p lang="en">The <b>Built-in Display</b> category has one block for words and one for numbers.</p>
+<p lang="th">หมวด<b>หน้าจอ</b>มีบล็อกแสดงคำหนึ่งบล็อก กับบล็อกแสดงตัวเลขอีกหนึ่งบล็อก</p>
+<div class="cards">
+  <a class="card" href="../display/show-text.html"><div class="pic"><img lang="en" src="../img/blocks/b-display_text-en.png" width="192" height="64" alt="show text &amp;quot; text &amp;quot;" loading="lazy"><img lang="th" src="../img/blocks/b-display_text-th.png" width="227" height="64" alt="แสดงตัวหนังสือ &amp;quot; text &amp;quot;" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></b><span lang="en">Shows the words we type into the block. Use English letters and numbers: the board cannot show Thai letters.</span><span lang="th">แสดงคำที่เราพิมพ์ลงในบล็อก ให้ใช้ตัวอักษรภาษาอังกฤษและตัวเลข เพราะบอร์ดแสดงตัวอักษรภาษาไทยไม่ได้</span></div></a>
+  <a class="card" href="../display/show-number.html"><div class="pic"><img lang="en" src="../img/blocks/b-display_number-en.png" width="195" height="64" alt="show number 10" loading="lazy"><img lang="th" src="../img/blocks/b-display_number-th.png" width="179" height="64" alt="แสดงตัวเลข 10" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></b><span lang="en">Shows a number, a sensor reading, a variable or a calculation, with one decimal place: 5 shows as 5.0.</span><span lang="th">แสดงตัวเลข จะเป็นตัวเลขธรรมดา ค่าจากเซ็นเซอร์ ตัวแปร หรือผลการคำนวณก็ได้ โดยจะแสดงทศนิยมหนึ่งตำแหน่ง เช่น 5 จะขึ้นเป็น 5.0</span></div></a>
+</div>
+
+<h2 id="build"><span lang="en">Build the program</span><span lang="th">ต่อบล็อกกัน</span></h2>
+<ol>
+  <li><span lang="en">In a new project, put "forever" (<b>Loops</b>) inside "to start".</span><span lang="th">ในโปรเจกต์ใหม่ ลากบล็อก “วนซ้ำตลอด” (หมวด<b>การวนซ้ำ</b>) มาใส่ในบล็อก “กำหนด start”</span></li>
+  <li><span lang="en">Put "show text" inside "forever". Click the text in the block and type <b>S1</b>, short for "sensor 1".</span><span lang="th">ลากบล็อก “แสดงตัวหนังสือ” มาใส่ในบล็อก “วนซ้ำตลอด” แล้วคลิกที่ข้อความในบล็อก พิมพ์ <b>S1</b> ลงไป (ย่อมาจาก sensor 1)</span></li>
+  <li><span lang="en">Add "wait 1 second(s)" from <b>Time</b>, so we have time to read the label.</span><span lang="th">ต่อบล็อก “รอ 1 วินาที” จากหมวด<b>เวลา</b> เราจะได้มีเวลาอ่านคำนั้นทัน</span></li>
+  <li><span lang="en">Add "show number", then drop "sensor 1" from <b>Sensing</b> into its slot, over the 10.</span><span lang="th">ต่อบล็อก “แสดงตัวเลข” แล้วลากบล็อก “เซ็นเซอร์ 1” จากหมวด<b>เซ็นเซอร์</b>มาวางทับเลข 10 ในช่องของบล็อก</span></li>
+  <li><span lang="en">Add one more "wait 1 second(s)".</span><span lang="th">ต่อบล็อก “รอ 1 วินาที” อีกหนึ่งบล็อก</span></li>
+</ol>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-screen-program-1-en.png" width="349" height="377" alt="to start, forever: show text S1; wait 1 second; show number sensor 1; wait 1 second" loading="lazy"><img lang="th" src="../img/blocks/ex-start-screen-program-1-th.png" width="345" height="377" alt="กำหนด start วนซ้ำตลอด: แสดงตัวหนังสือ S1 รอ 1 วินาที แสดงตัวเลข เซ็นเซอร์ 1 รอ 1 วินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A label, then the reading</span><span lang="th">บอกชื่อก่อน แล้วจึงแสดงค่า</span></h3>
+    <p lang="en">Download and Run. The screen shows S1 for one second, then the value of sensor 1, such as 0.0 or 1023.0, for one second, and starts again.</p>
+    <p lang="th">ดาวน์โหลดแล้วกดรัน หน้าจอจะขึ้นคำว่า S1 หนึ่งวินาที ตามด้วยค่าของเซ็นเซอร์ 1 เช่น 0.0 หรือ 1023.0 อีกหนึ่งวินาที แล้วก็วนกลับไปเริ่มใหม่</p>
+    <p lang="en">Press the button or cover the sensor while the number is showing. Each round shows the reading at that moment.</p>
+    <p lang="th">ลองกดปุ่มหรือเอามือบังเซ็นเซอร์ดูตอนที่ตัวเลขขึ้นอยู่ แต่ละรอบหน้าจอจะแสดงค่าที่อ่านได้ ณ ตอนนั้น</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  forever
+  [
+    show &quot;S1&quot;
+    wait ( 1 * 1000 ) 
+    show sensor1
+    wait ( 1 * 1000 ) 
+   ]
+end</code></pre></details>
+<p lang="en">In the code, both blocks become <code>show</code>: text goes in quotes, a number does not. "wait 1 second(s)" becomes <code>wait ( 1 * 1000 )</code>, because the board counts waits in milliseconds.</p>
+<p lang="th">ในโค้ด บล็อกทั้งสองเขียนเป็นคำสั่ง <code>show</code> เหมือนกัน ต่างกันตรงที่ข้อความจะอยู่ในเครื่องหมายคำพูด ส่วนตัวเลขไม่มี และบล็อก “รอ 1 วินาที” เขียนเป็น <code>wait ( 1 * 1000 )</code> เพราะบอร์ดนับเวลารอเป็นมิลลิวินาที</p>
+
+<div class="note"><p lang="en"><b>Nothing on the screen?</b> A program shows things only on the board's <b>Home</b> screen. If the board is on another screen, such as Inputs, use the joystick to go back to Home (<a href="../hardware/screen.html">the board's own screens</a>).</p><p lang="th"><b>หน้าจอไม่แสดงอะไรเลยใช่ไหม</b> โปรแกรมจะแสดงผลได้เฉพาะที่หน้า <b>Home</b> ของบอร์ดเท่านั้น ถ้าตอนนี้บอร์ดเปิดหน้าอื่นอยู่ เช่น หน้า Inputs ให้โยกจอยสติกกลับมาที่หน้า Home ก่อน (<a href="../hardware/screen.html">หน้าจอเมนูบนบอร์ด</a>)</p></div>
+<p lang="en">The <b>Built-in Display</b> card in GoGo Code shows what is on the board's screen right now, so we can also watch it from the computer (<a href="../editor/cards.html#display">Cards</a>).</p>
+<p lang="th">การ์ด<b>หน้าจอ</b>ใน GoGo Code จะแสดงให้เห็นว่าตอนนี้หน้าจอบอร์ดขึ้นอะไรอยู่ เราจึงดูจากคอมพิวเตอร์ได้ด้วย (<a href="../editor/cards.html#display">การ์ด</a>)</p>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make the program faster: show each one for half a second. The number slots take whole numbers only, so use "wait 500 ms" from <b>Time</b> instead of "wait 1 second(s)".</span><span lang="th">ลองทำให้โปรแกรมเร็วขึ้น โดยให้แสดงแต่ละอย่างแค่ครึ่งวินาที แต่ช่องตัวเลขของบล็อกรอใส่ได้แค่จำนวนเต็ม เราจึงต้องใช้บล็อก “รอ 500 มิลลิวินาที” จากหมวด<b>เวลา</b> แทนบล็อก “รอ 1 วินาที”</span></li>
+  <li><span lang="en">Plug a second sensor into port 2, and show S2 and its value after sensor 1's.</span><span lang="th">เสียบเซ็นเซอร์อีกตัวที่พอร์ต 2 แล้วให้หน้าจอแสดง S2 กับค่าของเซ็นเซอร์ตัวนี้ต่อจากค่าของเซ็นเซอร์ 1</span></li>
+  <li><span lang="en">Show the board's own temperature: put "temperature (°C)" from <b>Sensing</b> into "show number", with the label TEMP.</span><span lang="th">ลองแสดงอุณหภูมิของตัวบอร์ดเอง โดยเอาบล็อก “temperature (°C)” จากหมวด<b>เซ็นเซอร์</b>มาใส่ในบล็อก “แสดงตัวเลข” แล้วใช้คำว่า TEMP เป็นชื่อกำกับ</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../display/show-text.html"><span lang="en">show text</span><span lang="th">แสดงตัวหนังสือ</span></a></li>
+  <li><a href="../display/show-number.html"><span lang="en">show number</span><span lang="th">แสดงตัวเลข</span></a></li>
+  <li><a href="../display.html"><span lang="en">All Built-in Display blocks, including pictures</span><span lang="th">บล็อกหน้าจอทั้งหมด รวมถึงการแสดงรูปภาพ</span></a></li>
+  <li><a href="../hardware/screen.html"><span lang="en">The screen and the board's own screens</span><span lang="th">หน้าจอและหน้าจอเมนูบนบอร์ด</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/variables.html"><span lang="en">Next: 14. Variables: a press counter ›</span><span lang="th">บทต่อไป: 14. ตัวแปร: นับจำนวนครั้งที่กดปุ่ม ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

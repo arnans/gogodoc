@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming DC motors · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 10 of the GoGo Board 7 Starter guide: programming a DC motor on the output ports in GoGo Code, with talk to output, turn on and off, turn on for, power, direction, and checking whether a motor is on.">
+<meta name="description" content="Chapter 10 of the GoGo Board 7 Starter guide: programming a DC motor on the output ports in GoGo Code, with talk to output, turn on and off, turn on for, power, direction, and checking whether a motor is on.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html" aria-current="page"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Programming DC motors</span><span lang="th">เขียนโปรแกรมสั่งมอเตอร์ DC</span></span></nav><h1><span lang="en">Programming DC motors</span><span lang="th">เขียนโปรแกรมสั่งมอเตอร์ DC</span></h1>
+<p class="lead" lang="en">In <a href="../start/outputs.html">chapter 4</a> we switched a motor on and off from the Output card. Now our program does it. We start by running a motor for one second, then learn to choose ports, set the power and the direction, and check whether a motor is on.</p>
+<p class="lead" lang="th">ใน<a href="../start/outputs.html">บทที่ 4</a> เราเปิดปิดมอเตอร์จากการ์ดเอาต์พุตมาแล้ว คราวนี้เราจะให้โปรแกรมสั่งเอง เริ่มจากให้มอเตอร์หมุน 1 วินาที แล้วค่อยมาดูวิธีเลือกพอร์ต ตั้งกำลังและทิศทางการหมุน และตรวจดูว่ามอเตอร์กำลังทำงานอยู่หรือเปล่า</p>
+
+<h2><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and a USB-C cable, connected to GoGo Code.</span><span lang="th">GoGo Board 7 และสาย USB-C ที่เชื่อมต่อกับ GoGo Code แล้ว</span></li>
+  <li><span lang="en">A DC motor plugged into output port 1. A second motor on port 2 for one of the examples.</span><span lang="th">มอเตอร์ DC หนึ่งตัวเสียบไว้ที่พอร์ตเอาต์พุต 1 และมีตัวอย่างหนึ่งในบทนี้ที่ใช้มอเตอร์ตัวที่สองด้วย ให้เสียบไว้ที่พอร์ต 2</span></li>
+  <li><span lang="en">For two motors, a strong USB charger or a power bank is better than a computer's USB port. See <a href="../start/power.html">chapter 5</a>.</span><span lang="th">ถ้าใช้มอเตอร์สองตัว ต่อบอร์ดกับหัวชาร์จ USB ที่จ่ายไฟได้แรง ๆ หรือพาวเวอร์แบงก์ จะดีกว่าต่อกับพอร์ต USB ของคอมพิวเตอร์ ดูเพิ่มเติมได้ใน<a href="../start/power.html">บทที่ 5</a></span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/dc-motors.webp" width="468" height="468" alt="Two yellow DC gear motors with two-pin leads, and two wheels" loading="lazy"></div><figcaption><span lang="en">DC motors with wheels</span><span lang="th">มอเตอร์ DC พร้อมล้อ</span></figcaption></figure>
+</div>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with output port 1 marked">
+    <a class="mk" href="../hardware/ports.html#outputs" style="left:66.5%;top:5%">1</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Output port 1</span><span lang="th">พอร์ตเอาต์พุต 1</span></b><span lang="en">The output ports are numbered 4, 3, 2, 1 from left to right, so port 1 is on the right.</span><span lang="th">พอร์ตเอาต์พุตเรียงหมายเลขจากซ้ายไปขวาเป็น 4, 3, 2, 1 พอร์ต 1 จึงอยู่ทางขวาสุด</span></div></li>
+  </ol>
+</div>
+<p lang="en">Before writing the program, switch the motor on from the Output card or the board's Outputs screen. If it turns, the wiring is right, and any problem later is in the program.</p>
+<p lang="th">ก่อนเขียนโปรแกรม ให้ลองเปิดมอเตอร์จากการ์ดเอาต์พุตหรือหน้าจอ Outputs บนบอร์ดดูก่อน ถ้ามอเตอร์หมุน แปลว่าต่อสายถูกแล้ว ถ้าหลังจากนี้เกิดปัญหาอะไร ก็จะรู้ว่าปัญหาอยู่ที่โปรแกรม</p>
+
+<h2 id="first"><span lang="en">On for one second, then beep</span><span lang="th">หมุน 1 วินาทีแล้วส่งเสียงบี๊บ</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-motor-program-1-en.png" width="345" height="345" alt="to start: talk to output 1, turn on, wait 1 second, turn off, beep" loading="lazy"><img lang="th" src="../img/blocks/ex-start-motor-program-1-th.png" width="351" height="345" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้ เปิด รอ 1 วินาที ให้ ปิด ส่งเสียงบี๊บ" loading="lazy"></div>
+  <div>
+    <p lang="en">Build this program from the <b>Output</b>, <b>Time</b> and <b>Sound</b> categories, download it and run it. The motor turns for one second and stops, then the board beeps.</p>
+    <p lang="th">ต่อบล็อกให้เหมือนรูปนี้ โดยใช้บล็อกจากหมวด<b>เอาต์พุต</b> หมวด<b>เวลา</b> และหมวด<b>เสียง</b> แล้วดาวน์โหลดและรันดู มอเตอร์จะหมุน 1 วินาทีแล้วหยุด จากนั้นบอร์ดจะส่งเสียงบี๊บ</p>
+    <ol>
+      <li><span lang="en"><b>talk to output</b> with box 1 ticked chooses port 1. The blocks after it control that port.</span><span lang="th"><b>สั่งงานเอาต์พุต</b> ที่ติ๊กช่อง 1 ไว้ จะเลือกพอร์ต 1 บล็อกที่ต่อตามมาจึงสั่งงานพอร์ตนี้</span></li>
+      <li><span lang="en"><b>turn on</b> starts the motor. It keeps turning until something turns it off.</span><span lang="th"><b>ให้ เปิด</b> สั่งให้มอเตอร์เริ่มหมุน แล้วมอเตอร์จะหมุนไปเรื่อย ๆ จนกว่าจะมีบล็อกสั่งปิด</span></li>
+      <li><span lang="en"><b>wait 1 second(s)</b> lets it turn for a second.</span><span lang="th"><b>รอ 1 วินาที</b> ปล่อยให้มอเตอร์หมุนไป 1 วินาที</span></li>
+      <li><span lang="en"><b>turn off</b> stops it, and <b>beep</b> tells us the job is done.</span><span lang="th"><b>ให้ ปิด</b> สั่งให้มอเตอร์หยุด แล้ว<b>ส่งเสียงบี๊บ</b>ก็บอกให้เรารู้ว่างานเสร็จแล้ว</span></li>
+    </ol>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  output1,
+  on
+  wait ( 1 * 1000 ) 
+  off
+  beep
+end</code></pre></details>
+
+<h3 id="onfor"><span lang="en">A shorter way: turn on for</span><span lang="th">วิธีที่สั้นกว่า: เปิดเป็นเวลา</span></h3>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-motor-program-2-en.png" width="345" height="249" alt="to start: talk to output 1, turn on for 1000 ms, beep" loading="lazy"><img lang="th" src="../img/blocks/ex-start-motor-program-2-th.png" width="351" height="249" alt="กำหนด start: สั่งงานเอาต์พุต 1 เปิดเป็นเวลา 1000 มิลลิวินาที ส่งเสียงบี๊บ" loading="lazy"></div>
+  <div>
+    <p lang="en"><b>turn on for 1000 ms</b> does the same three steps in one block: on, wait, off. The time is in milliseconds, so 1000 is one second. The program waits for the motor to finish before it beeps.</p>
+    <p lang="th"><b>เปิดเป็นเวลา 1000 มิลลิวินาที</b> ทำสามขั้นเดิมได้ในบล็อกเดียว คือ เปิด รอ แล้วปิด เวลาในบล็อกนี้มีหน่วยเป็นมิลลิวินาที 1000 จึงเท่ากับ 1 วินาที โปรแกรมจะรอให้มอเตอร์หมุนจนครบเวลาก่อน แล้วจึงส่งเสียงบี๊บ</p>
+  </div>
+</div>
+<div class="note"><p lang="en"><b>When the program ends, the motors stop.</b> The board turns all the motors off when the last block has run. So a program that only says "turn on" stops the motor again almost at once. To keep a motor running, keep the program running, for example with a wait or a loop.</p><p lang="th"><b>เมื่อโปรแกรมจบ มอเตอร์ก็หยุด</b> พอบล็อกสุดท้ายทำงานเสร็จ บอร์ดจะปิดมอเตอร์ทุกตัว ถ้าโปรแกรมมีแค่ "ให้ เปิด" มอเตอร์ก็จะหยุดอีกแทบจะทันที ถ้าอยากให้มอเตอร์หมุนต่อไป ก็ต้องให้โปรแกรมทำงานต่อไปด้วย เช่น ใส่บล็อกรอหรือใช้ลูป</p></div>
+
+<h2 id="ports"><span lang="en">Choosing the ports</span><span lang="th">เลือกพอร์ต</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-action_output-en.png" width="329" height="64" alt="talk to output block with boxes 1 2 3 4" loading="lazy"><img lang="th" src="../img/blocks/b-action_output-th.png" width="335" height="64" alt="บล็อก สั่งงานเอาต์พุต ช่อง 1 2 3 4" loading="lazy"></div>
+  <div>
+    <p lang="en">Before any motor block can act, we choose its ports with <b>talk to output</b>. Tick one box or several. Every motor block after it acts on all the ticked ports together, until the next "talk to output" chooses again. Tick at least one box, or the download fails.</p>
+    <p lang="th">ก่อนจะสั่งมอเตอร์ได้ เราต้องเลือกพอร์ตด้วยบล็อก <b>สั่งงานเอาต์พุต</b> ก่อน จะติ๊กช่องเดียวหรือหลายช่องก็ได้ บล็อกมอเตอร์ทุกบล็อกที่ต่อตามมาจะสั่งงานทุกพอร์ตที่ติ๊กไว้พร้อมกัน จนกว่าจะมีบล็อก "สั่งงานเอาต์พุต" อันใหม่มาเลือกพอร์ตอีกครั้ง อย่าลืมติ๊กอย่างน้อยหนึ่งช่องด้วย ไม่อย่างนั้นจะดาวน์โหลดไม่ผ่าน</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-motor-program-3-en.png" width="345" height="297" alt="to start: talk to output 1 and 2, turn on, wait 2 seconds, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-start-motor-program-3-th.png" width="351" height="297" alt="กำหนด start: สั่งงานเอาต์พุต 1 และ 2 ให้ เปิด รอ 2 วินาที ให้ ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Two motors at once</span><span lang="th">มอเตอร์สองตัวพร้อมกัน</span></h3>
+    <p lang="en">Boxes 1 and 2 are ticked, so "turn on" starts both motors, and "turn off" stops both.</p>
+    <p lang="th">โปรแกรมนี้ติ๊กช่อง 1 และ 2 ไว้ "ให้ เปิด" จึงสั่งมอเตอร์ทั้งสองตัวให้หมุน และ "ให้ ปิด" ก็สั่งให้หยุดทั้งคู่</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  output12,
+  on
+  wait ( 2 * 1000 ) 
+  off
+end</code></pre></details>
+
+<h2 id="actions"><span lang="en">What we can tell a motor</span><span lang="th">คำสั่งที่ใช้กับมอเตอร์</span></h2>
+<p lang="en">These blocks are in the <b>Output</b> category. Each one acts on the ports chosen by the last "talk to output".</p>
+<p lang="th">บล็อกเหล่านี้อยู่ในหมวด<b>เอาต์พุต</b> แต่ละบล็อกจะสั่งงานพอร์ตที่บล็อก "สั่งงานเอาต์พุต" อันล่าสุดเลือกไว้</p>
+<div class="cards">
+  <a class="card" href="../output/turn-on-off.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_turn-en.png" width="136" height="64" alt="turn on" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_turn-th.png" width="134" height="64" alt="ให้ เปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn on</span><span lang="th">ให้ เปิด</span></b><span lang="en">Starts the motor. It stays on until turned off.</span><span lang="th">สั่งให้มอเตอร์หมุน และจะหมุนค้างไว้จนกว่าจะสั่งปิด</span></div></a>
+  <a class="card" href="../output/turn-on-off.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_turn-2-en.png" width="136" height="64" alt="turn off" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_turn-2-th.png" width="128" height="64" alt="ให้ ปิด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></b><span lang="en">Stops the motor.</span><span lang="th">สั่งให้มอเตอร์หยุด</span></div></a>
+  <a class="card" href="../output/turn-on-for.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_onfor_ms-en.png" width="206" height="64" alt="turn on for 100 ms" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_onfor_ms-th.png" width="260" height="64" alt="เปิดเป็นเวลา 100 มิลลิวินาที" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></b><span lang="en">On for a time, then off. The program waits meanwhile.</span><span lang="th">เปิดตามเวลาที่กำหนดแล้วปิดเอง ระหว่างนั้นโปรแกรมจะรอ</span></div></a>
+  <a class="card" href="../output/power.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_power-en.png" width="175" height="64" alt="Set power 100" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_power-th.png" width="193" height="64" alt="ตั้งค่าพลังงาน 100" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></b><span lang="en">How strongly the motor runs, from 0 (off) to 100 (full power).</span><span lang="th">กำหนดว่าจะให้มอเตอร์หมุนแรงแค่ไหน ตั้งแต่ 0 (ไม่หมุน) ถึง 100 (แรงสุด)</span></div></a>
+  <a class="card" href="../output/direction.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_thisway-en.png" width="191" height="64" alt="turn Clockwise" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_thisway-th.png" width="182" height="64" alt="หมุนตามเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Clockwise</span><span lang="th">หมุนตามเข็ม</span></b><span lang="en">Sets the direction to clockwise. The port light turns green.</span><span lang="th">ตั้งให้หมุนตามเข็มนาฬิกา ไฟที่พอร์ตจะเปลี่ยนเป็นสีเขียว</span></div></a>
+  <a class="card" href="../output/direction.html"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_thisway-2-en.png" width="253" height="64" alt="turn Counter-Clockwise" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_thisway-2-th.png" width="184" height="64" alt="หมุนทวนเข็ม" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">turn Counter-Clockwise</span><span lang="th">หมุนทวนเข็ม</span></b><span lang="en">Sets the direction to counter-clockwise. The port light turns red.</span><span lang="th">ตั้งให้หมุนทวนเข็มนาฬิกา ไฟที่พอร์ตจะเปลี่ยนเป็นสีแดง</span></div></a>
+  <a class="card" href="../output/direction.html#reverse"><div class="pic"><img lang="en" src="../img/blocks/b-motor_action_rd-en.png" width="164" height="64" alt="reverse direction" loading="lazy"><img lang="th" src="../img/blocks/b-motor_action_rd-th.png" width="97" height="64" alt="กลับทิศ" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">reverse direction</span><span lang="th">กลับทิศ</span></b><span lang="en">Switches to the other direction.</span><span lang="th">เปลี่ยนไปหมุนอีกทางหนึ่ง</span></div></a>
+</div>
+
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-motor-program-4-en.png" width="345" height="393" alt="to start: talk to output 1, Set power 50, turn Clockwise, turn on for 2000 ms, reverse direction, turn on for 2000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-motor-program-4-th.png" width="351" height="393" alt="กำหนด start: สั่งงานเอาต์พุต 1 ตั้งค่าพลังงาน 50 หมุนตามเข็ม เปิดเป็นเวลา 2000 มิลลิวินาที กลับทิศ เปิดเป็นเวลา 2000 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Half power, one way and back</span><span lang="th">ครึ่งกำลัง หมุนไปแล้วหมุนกลับ</span></h3>
+    <p lang="en">The motor turns clockwise at half power for two seconds, then turns the other way for two seconds. Watch the light next to port 1: green while it turns clockwise, red while it turns counter-clockwise.</p>
+    <p lang="th">มอเตอร์จะหมุนตามเข็มนาฬิกาด้วยกำลังครึ่งเดียว 2 วินาที แล้วหมุนกลับอีกทางอีก 2 วินาที ลองสังเกตไฟข้างพอร์ต 1 ดู ตอนหมุนตามเข็มไฟจะเป็นสีเขียว ส่วนตอนหมุนทวนเข็มไฟจะเป็นสีแดง</p>
+    <p lang="en">Which way the motor really turns depends on how it is plugged in. If it goes the wrong way, flip the plug or swap the direction blocks.</p>
+    <p lang="th">มอเตอร์จะหมุนไปทางไหนจริง ๆ ขึ้นอยู่กับว่าเสียบสายไว้ด้านไหน ถ้าหมุนผิดทาง ให้กลับด้านปลั๊ก หรือสลับบล็อกทิศทางในโปรแกรม</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  output1,
+  setpower 50
+  cw
+  onfor 2000
+  rd
+  onfor 2000
+end</code></pre></details>
+<div class="note"><p lang="en"><b>A good habit.</b> The board remembers the chosen ports, the power and the direction from the last program, and from the Output card and the Outputs screen too. Start every motor program with "talk to output", a power and a direction, so it always begins the same way.</p><p lang="th"><b>ทำให้ติดเป็นนิสัย</b> บอร์ดจะจำพอร์ตที่เลือกไว้ ค่าพลังงาน และทิศทางจากโปรแกรมครั้งก่อน รวมทั้งค่าที่ตั้งจากการ์ดเอาต์พุตและหน้าจอ Outputs ด้วย ทุกโปรแกรมที่ใช้มอเตอร์จึงควรเริ่มด้วย "สั่งงานเอาต์พุต" แล้วตั้งค่าพลังงานกับทิศทางให้เรียบร้อย โปรแกรมจะได้เริ่มต้นเหมือนเดิมทุกครั้ง</p></div>
+
+<h2 id="state"><span lang="en">Is the motor on?</span><span lang="th">มอเตอร์กำลังทำงานอยู่หรือเปล่า</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-action_motor_is_on-en.png" width="414" height="48" alt="motor A switched on? block" loading="lazy"><img lang="th" src="../img/blocks/b-action_motor_is_on-th.png" width="439" height="48" alt="บล็อก มอเตอร์ A กำลังทำงานอยู่?" loading="lazy"></div>
+  <div>
+    <p lang="en"><b>motor A switched on?</b> gives back true when the ticked motor is on, and false when it is off. This block names the ports with letters: A is port 1, B is port 2, C is port 3 and D is port 4. With several boxes ticked, it is true only when all of them are on.</p>
+    <p lang="th">ถ้ามอเตอร์ที่ติ๊กไว้กำลังเปิดอยู่ บล็อก <b>มอเตอร์ A กำลังทำงานอยู่?</b> จะให้ค่าจริง (true) แต่ถ้าปิดอยู่ก็จะให้ค่าเท็จ (false) บล็อกนี้เรียกพอร์ตด้วยตัวอักษร โดย A คือพอร์ต 1, B คือพอร์ต 2, C คือพอร์ต 3 และ D คือพอร์ต 4 ถ้าติ๊กไว้หลายช่อง บล็อกจะให้ค่าจริงก็ต่อเมื่อมอเตอร์ทุกตัวที่ติ๊กไว้เปิดอยู่ทั้งหมด</p>
+  </div>
+</div>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-motor-program-5-en.png" width="486" height="641" alt="to start: talk to output 1, turn on, wait 2 seconds, off_if_on, beep. Below it: to off_if_on: if motor A switched on? do talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-start-motor-program-5-th.png" width="511" height="641" alt="กำหนด start: สั่งงานเอาต์พุต 1 ให้ เปิด รอ 2 วินาที off_if_on ส่งเสียงบี๊บ ด้านล่าง: กำหนด off_if_on ถ้า มอเตอร์ A กำลังทำงานอยู่? ทำ สั่งงานเอาต์พุต 1 ให้ ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Turn it off if it is on</span><span lang="th">ถ้าเปิดอยู่ก็ปิดเสีย</span></h3>
+    <p lang="en">The procedure <b>off_if_on</b> looks at port 1. If the motor is on, it turns it off. If not, it does nothing. "to start" turns the motor on, waits two seconds, and runs off_if_on, so the motor stops and the board beeps.</p>
+    <p lang="th">โพรซีเยอร์ <b>off_if_on</b> จะดูที่พอร์ต 1 ถ้ามอเตอร์เปิดอยู่ ก็สั่งปิด แต่ถ้าปิดอยู่แล้ว ก็ไม่ทำอะไร ส่วน "กำหนด start" จะสั่งเปิดมอเตอร์ รอ 2 วินาที แล้วเรียก off_if_on มอเตอร์จึงหยุด จากนั้นบอร์ดก็ส่งเสียงบี๊บ</p>
+    <p lang="en">The "if" block comes from <b>Logic</b>. <a href="../start/decisions.html">Chapter 12</a> is all about it.</p>
+    <p lang="th">บล็อก "ถ้า" อยู่ในหมวด<b>ตรรกะ</b> เราจะได้เรียนเรื่องนี้กันเต็ม ๆ ใน<a href="../start/decisions.html">บทที่ 12</a></p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  output1,
+  on
+  wait ( 2 * 1000 ) 
+  off_if_on
+  beep
+end
+
+to off_if_on
+  _if aon?
+  [
+    output1,
+    off
+  ]
+
+  end</code></pre></details>
+
+<h2><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make the motor run slowly (power 30) for 2 seconds, then fast (power 100) for 2 seconds.</span><span lang="th">ให้มอเตอร์หมุนช้า ๆ (ค่าพลังงาน 30) 2 วินาที แล้วหมุนเร็ว (ค่าพลังงาน 100) อีก 2 วินาที</span></li>
+  <li><span lang="en">Use "repeat" from <a href="../start/first-program.html">chapter 8</a> to make the motor go forward and back 5 times.</span><span lang="th">ใช้บล็อกทำซ้ำจาก<a href="../start/first-program.html">บทที่ 8</a> ให้มอเตอร์หมุนไปแล้วหมุนกลับ 5 รอบ</span></li>
+  <li><span lang="en">With two motors, run port 1 for a second, then port 2 for a second.</span><span lang="th">ถ้ามีมอเตอร์สองตัว ลองให้พอร์ต 1 หมุน 1 วินาที แล้วต่อด้วยพอร์ต 2 อีก 1 วินาที</span></li>
+</ul>
+
+<h2><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../output.html"><span lang="en">All Output blocks</span><span lang="th">บล็อกเอาต์พุตทั้งหมด</span></a></li>
+  <li><a href="../output/talk-to-output.html"><span lang="en">talk to output</span><span lang="th">สั่งงานเอาต์พุต</span></a></li>
+  <li><a href="../output/turn-on-for.html"><span lang="en">turn on for … ms</span><span lang="th">เปิดเป็นเวลา … มิลลิวินาที</span></a></li>
+  <li><a href="../output/power.html"><span lang="en">Set power</span><span lang="th">ตั้งค่าพลังงาน</span></a></li>
+  <li><a href="../output/direction.html"><span lang="en">Direction</span><span lang="th">ทิศทางการหมุน</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/servo-program.html"><span lang="en">Next: 11. Programming servos ›</span><span lang="th">บทต่อไป: 11. เขียนโปรแกรมสั่งเซอร์โว ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

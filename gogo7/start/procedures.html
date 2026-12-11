@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedures · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 9 of the GoGo Board 7 Starter guide: the to start block as the main program, making our own procedures in GoGo Code and running them by name, how to name a procedure, and naming the main program autorun.">
+<meta name="description" content="Chapter 9 of the GoGo Board 7 Starter guide: the to start block as the main program, making our own procedures in GoGo Code and running them by name, how to name a procedure, and naming the main program autorun.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html" aria-current="page"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Procedures</span><span lang="th">โพรซีเยอร์</span></span></nav><h1><span lang="en">Procedures</span><span lang="th">โพรซีเยอร์</span></h1>
+<p class="lead" lang="en">Every block that runs on the board lives inside a procedure: a stack of blocks with a name. We have already used one, "to start". In this chapter we make our own procedure, give it a name, and run it from "to start". Procedures let us build a job once and use it as often as we like.</p>
+<p class="lead" lang="th">บล็อกที่บอร์ดทำงานตามได้ ต้องอยู่ในโพรซีเยอร์ (procedure) เสมอ โพรซีเยอร์ก็คือชุดบล็อกที่มีชื่อกำกับไว้ เราเคยใช้มาแล้วหนึ่งโพรซีเยอร์ คือ "กำหนด start" ในบทนี้เราจะสร้างโพรซีเยอร์ของเราเอง ตั้งชื่อให้ แล้วเรียกใช้จาก "กำหนด start" ข้อดีของโพรซีเยอร์คือ เราสร้างงานไว้ครั้งเดียว แล้วจะหยิบมาใช้กี่ครั้งก็ได้</p>
+
+<h2><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and a USB-C cable, connected to GoGo Code.</span><span lang="th">GoGo Board 7 และสาย USB-C ที่เชื่อมต่อกับ GoGo Code แล้ว</span></li>
+  <li><span lang="en">The beeping program from <a href="../start/first-program.html">chapter 8</a>.</span><span lang="th">โปรแกรมส่งเสียงบี๊บจาก<a href="../start/first-program.html">บทที่ 8</a></span></li>
+</ul>
+
+<h2 id="start"><span lang="en">The main procedure: to start</span><span lang="th">โพรซีเยอร์หลัก: กำหนด start</span></h2>
+<div class="pic"><img lang="en" src="../img/blocks/ex-start-first-program-1-en.png" width="212" height="281" alt="to start: repeat 10 times: beep, wait 200 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-first-program-1-th.png" width="247" height="281" alt="กำหนด start: ทำซ้ำ 10 ครั้ง: ส่งเสียงบี๊บ รอ 200 มิลลิวินาที" loading="lazy"></div>
+<p lang="en">"to start" is a procedure too. Its name is <b>start</b>, written in the white box. It is the main procedure: when we press Run, the board runs the blocks inside it from top to bottom. Every project has exactly one, already on the workspace, and it can't be deleted.</p>
+<p lang="th">"กำหนด start" ก็เป็นโพรซีเยอร์เหมือนกัน โดยมีชื่อว่า <b>start</b> ตามที่เขียนอยู่ในช่องสีขาว โพรซีเยอร์นี้เป็นโพรซีเยอร์หลัก พอเรากดรัน บอร์ดจะทำงานตามบล็อกข้างในไล่จากบนลงล่าง ทุกโปรเจกต์มีโพรซีเยอร์หลักแค่หนึ่งเดียว วางรออยู่บนพื้นที่ทำงานตั้งแต่แรก และลบทิ้งไม่ได้</p>
+<p lang="en">Blocks that are not attached to any procedure don't run. If a stack of blocks sits loose on the workspace, it is left out of the program.</p>
+<p lang="th">บล็อกที่ไม่ได้ต่ออยู่กับโพรซีเยอร์ไหนเลยจะไม่ทำงาน ถ้ามีชุดบล็อกวางลอยอยู่บนพื้นที่ทำงาน ชุดบล็อกนั้นก็จะไม่ได้เป็นส่วนหนึ่งของโปรแกรม</p>
+
+<h2 id="make"><span lang="en">Make a procedure</span><span lang="th">สร้างโพรซีเยอร์</span></h2>
+<p lang="en">We will move the ten beeps into a procedure of their own, called <b>dobeep</b>.</p>
+<p lang="th">เราจะแยกบล็อกที่ส่งเสียงบี๊บ 10 ครั้งออกไปไว้ในโพรซีเยอร์ใหม่ ชื่อว่า <b>dobeep</b></p>
+
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/b-procedures_defnoreturn-en.png" width="208" height="129" alt="to do something block" loading="lazy"><img lang="th" src="../img/blocks/b-procedures_defnoreturn-th.png" width="242" height="129" alt="บล็อก กำหนด ทำอะไรบางอย่าง" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">1. Add a new procedure</span><span lang="th">1. เพิ่มโพรซีเยอร์ใหม่</span></h3>
+    <p lang="en">Open the <b>Procedures</b> category and drag <b>to do something</b> onto an empty part of the workspace, below "to start". It sits on its own and is purple, while "to start" is blue.</p>
+    <p lang="th">เปิดหมวด<b>กระบวนการ</b> แล้วลากบล็อก <b>กำหนด ทำอะไรบางอย่าง</b> ไปวางในที่ว่างใต้ "กำหนด start" บล็อกนี้จะวางแยกอยู่ต่างหาก เป็นสีม่วง ส่วน "กำหนด start" เป็นสีน้ำเงิน</p>
+  </div>
+</div>
+
+<h3><span lang="en">2. Name it</span><span lang="th">2. ตั้งชื่อ</span></h3>
+<p lang="en">Click "do something" on the new block and type <b>dobeep</b>.</p>
+<p lang="th">คลิกที่ช่องชื่อบนบล็อกใหม่ แล้วพิมพ์ <b>dobeep</b> ลงไปแทน</p>
+
+<h3><span lang="en">3. Move the blocks in</span><span lang="th">3. ย้ายบล็อกเข้าไป</span></h3>
+<p lang="en">Drag the "repeat" block out of "to start" and into "to dobeep". The blocks inside "repeat" come along with it.</p>
+<p lang="th">ลากบล็อกทำซ้ำออกจาก "กำหนด start" ไปใส่ใน "กำหนด dobeep" บล็อกที่อยู่ข้างในบล็อกทำซ้ำก็จะตามไปด้วยทั้งชุด</p>
+
+<h3><span lang="en">4. Run it from "to start"</span><span lang="th">4. เรียกใช้จาก "กำหนด start"</span></h3>
+<p lang="en">Open Procedures again. There is now a block called <b>dobeep</b>. Drag it into "to start". This block means "do everything in dobeep now".</p>
+<p lang="th">เปิดหมวดกระบวนการอีกครั้ง จะเห็นบล็อกชื่อ <b>dobeep</b> เพิ่มขึ้นมา ให้ลากบล็อกนี้ไปใส่ใน "กำหนด start" บล็อกนี้แปลว่า "ทำทุกอย่างที่อยู่ใน dobeep ตอนนี้เลย"</p>
+
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-procedures-1-en.png" width="212" height="449" alt="to start: dobeep. Below it: to dobeep: repeat 10 times: beep, wait 200 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-procedures-1-th.png" width="247" height="449" alt="กำหนด start: dobeep ด้านล่าง: กำหนด dobeep ทำซ้ำ 10 ครั้ง: ส่งเสียงบี๊บ รอ 200 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">The same beeps, in a procedure</span><span lang="th">เสียงบี๊บชุดเดิม แต่อยู่ในโพรซีเยอร์</span></h3>
+    <p lang="en">Download and run. The board beeps ten times, as before. When we press Run, the board starts "to start", which runs dobeep, which plays the beeps.</p>
+    <p lang="th">ลองดาวน์โหลดแล้วรันดู บอร์ดจะบี๊บ 10 ครั้งเหมือนเดิม ลำดับการทำงานคือ พอกดรัน บอร์ดจะเริ่มที่ "กำหนด start" แล้ว "กำหนด start" ก็เรียก dobeep จากนั้น dobeep ก็ส่งเสียงบี๊บออกมา</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  dobeep
+end
+
+to dobeep
+  repeat 10
+  [
+    beep
+    wait 200
+   ]
+
+  end</code></pre></details>
+<p lang="en">In the Code view, each procedure starts with <code>to</code> and its name and ends with <code>end</code>. The main procedure always comes first, which is how the board knows where to begin.</p>
+<p lang="th">ในมุมมองโค้ด แต่ละโพรซีเยอร์จะขึ้นต้นด้วย <code>to</code> ตามด้วยชื่อ และปิดท้ายด้วย <code>end</code> โพรซีเยอร์หลักจะอยู่เป็นอันดับแรกเสมอ บอร์ดจึงรู้ว่าต้องเริ่มทำงานจากตรงไหน</p>
+
+<h2 id="reuse"><span lang="en">Use it more than once</span><span lang="th">เรียกใช้ได้หลายครั้ง</span></h2>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-procedures-2-en.png" width="218" height="545" alt="to start: dobeep, wait 2 seconds, dobeep. Below it: to dobeep: repeat 10 times: beep, wait 200 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-start-procedures-2-th.png" width="247" height="545" alt="กำหนด start: dobeep รอ 2 วินาที dobeep ด้านล่าง: กำหนด dobeep ทำซ้ำ 10 ครั้ง: ส่งเสียงบี๊บ รอ 200 มิลลิวินาที" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">Two rounds of beeps</span><span lang="th">บี๊บสองชุด</span></h3>
+    <p lang="en">Now "to start" runs dobeep, waits two seconds, and runs dobeep again. We hear ten beeps, a pause, then ten more.</p>
+    <p lang="th">คราวนี้ "กำหนด start" เรียก dobeep รอ 2 วินาที แล้วเรียก dobeep อีกครั้ง เราจะได้ยินเสียงบี๊บ 10 ครั้ง เงียบไปครู่หนึ่ง แล้วบี๊บอีก 10 ครั้ง</p>
+    <p lang="en">To make every round faster, we change the wait in one place, inside dobeep, and both rounds change.</p>
+    <p lang="th">ถ้าอยากให้บี๊บเร็วขึ้นทุกชุด ก็แค่แก้เวลารอที่เดียวใน dobeep แล้วทั้งสองชุดก็จะเปลี่ยนตามไปด้วยกัน</p>
+  </div>
+</div>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+  dobeep
+  wait ( 2 * 1000 ) 
+  dobeep
+end
+
+to dobeep
+  repeat 10
+  [
+    beep
+    wait 200
+   ]
+
+  end</code></pre></details>
+
+<h2 id="names"><span lang="en">Naming a procedure</span><span lang="th">การตั้งชื่อโพรซีเยอร์</span></h2>
+<ul>
+  <li><span lang="en">Choose a short name that says what the procedure does, such as <b>dobeep</b> or <b>wave_arm</b>.</span><span lang="th">เลือกชื่อสั้น ๆ ที่บอกว่าโพรซีเยอร์นั้นทำอะไร เช่น <b>dobeep</b> หรือ <b>wave_arm</b></span></li>
+  <li><span lang="en">Use English letters, digits and <code>_</code>. Start with a letter, and join words with <code>_</code> instead of a space. Thai letters can't be used in names.</span><span lang="th">ใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และเครื่องหมาย <code>_</code> ได้ ชื่อต้องขึ้นต้นด้วยตัวอักษร และถ้ามีหลายคำ ให้เชื่อมด้วย <code>_</code> แทนการเว้นวรรค ส่วนตัวอักษรภาษาไทยใช้ตั้งชื่อไม่ได้</span></li>
+  <li><span lang="en">Don't give a procedure the name of a GoGo Logo command, such as <code>beep</code> or <code>wait</code>, or the board will run the command instead of our procedure.</span><span lang="th">อย่าตั้งชื่อโพรซีเยอร์ให้ซ้ำกับคำสั่งในภาษา GoGo Logo เช่น <code>beep</code> หรือ <code>wait</code> เพราะบอร์ดจะทำงานตามคำสั่งนั้นแทนโพรซีเยอร์ของเรา</span></li>
+  <li><span lang="en">Upper and lower case count as different letters, so <b>DoBeep</b> and <b>dobeep</b> are different names.</span><span lang="th">ตัวพิมพ์ใหญ่กับตัวพิมพ์เล็กนับเป็นคนละตัวกัน <b>DoBeep</b> กับ <b>dobeep</b> จึงเป็นคนละชื่อ</span></li>
+</ul>
+
+<h2 id="autorun"><span lang="en">Start on power-up: autorun</span><span lang="th">ให้เริ่มเองเมื่อเปิดบอร์ด: autorun</span></h2>
+<p lang="en">The main procedure's name matters in one way. Click <b>start</b> in "to start" and type <b>autorun</b>. After the next download, the board starts the program by itself about 1.2 seconds after it is switched on, without pressing Run. Change the name back to start, and download again, to turn this off.</p>
+<p lang="th">ชื่อของโพรซีเยอร์หลักมีผลอยู่เรื่องหนึ่ง ลองคลิกที่คำว่า <b>start</b> ใน "กำหนด start" แล้วพิมพ์ <b>autorun</b> แทน พอดาวน์โหลดลงบอร์ดแล้ว หลังจากเปิดบอร์ดได้ราว 1.2 วินาที บอร์ดจะเริ่มรันโปรแกรมเองโดยไม่ต้องกดรัน ถ้าจะเลิกใช้ ก็แค่เปลี่ยนชื่อกลับเป็น start แล้วดาวน์โหลดใหม่</p>
+
+<h2><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Make a second procedure, <b>slowbeep</b>, that beeps 3 times with 1 second between beeps. Run dobeep, then slowbeep, from "to start".</span><span lang="th">สร้างโพรซีเยอร์ที่สองชื่อ <b>slowbeep</b> ให้บี๊บ 3 ครั้ง แต่ละครั้งห่างกัน 1 วินาที แล้วให้ "กำหนด start" เรียก dobeep ก่อน ตามด้วย slowbeep</span></li>
+  <li><span lang="en">Rename "to start" to autorun, download, unplug the board, and power it from a power bank. Does it beep when switched on?</span><span lang="th">เปลี่ยนชื่อ "กำหนด start" เป็น autorun แล้วดาวน์โหลด จากนั้นถอดสายออกแล้วต่อบอร์ดกับพาวเวอร์แบงก์ พอเปิดสวิทช์แล้ว บอร์ดบี๊บหรือเปล่า</span></li>
+</ul>
+
+<h2><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มเติม</span></h2>
+<ul class="see">
+  <li><a href="../procedures/start.html"><span lang="en">to start</span><span lang="th">กำหนด start</span></a></li>
+  <li><a href="../procedures/make.html"><span lang="en">to do something: inputs and stopping early</span><span lang="th">กำหนด ทำอะไรบางอย่าง: ค่านำเข้าและการออกก่อนจบ</span></a></li>
+  <li><a href="../procedures.html"><span lang="en">All Procedures blocks</span><span lang="th">บล็อกทั้งหมดในหมวดกระบวนการ</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/motor-program.html"><span lang="en">Next: 10. Programming DC motors ›</span><span lang="th">บทต่อไป: 10. เขียนโปรแกรมสั่งมอเตอร์ DC ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

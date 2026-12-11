@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter guide · GoGo Board 7</title>
+<meta name="claude:search" content="A step-by-step starter guide for people new to the GoGo Board 7: sixteen short chapters, from meeting the board and testing it in GoGo Code to the first programs with motors, servos, the screen, variables and the remote, read in order with a board in hand.">
+<meta name="description" content="A step-by-step starter guide for people new to the GoGo Board 7: sixteen short chapters, from meeting the board and testing it in GoGo Code to the first programs with motors, servos, the screen, variables and the remote, read in order with a board in hand.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="editor.html">GoGo Code</a>
+    <a href="index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="start.html" style="--c:#7f0959" aria-current="page"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="text.html" style="--c:#3a93a5">Text</a></li><li><a href="sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="communication.html" style="--c:#813aa5">Communication</a></li><li><a href="keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><span><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></span></nav><p><span class="chip" style="--c:#7f0959"><i class="fa fa-flag-checkered" aria-hidden="true"></i> <span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></span></p>
+<h1><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></h1>
+<p class="lead" lang="en">New to the GoGo Board? This guide takes us from opening the box to our first working programs, one small step at a time. Read the chapters in order, with the board in front of you and GoGo Code open.</p>
+<p class="lead" lang="th">ถ้าเพิ่งเริ่มใช้ GoGo Board คู่มือนี้จะพาเราไปทีละขั้น ตั้งแต่แกะกล่องไปจนถึงเขียนโปรแกรมแรกให้บอร์ดทำงานได้จริง ให้อ่านไปทีละบทตามลำดับ พร้อมวางบอร์ดไว้ตรงหน้าและเปิด GoGo Code รอไว้ด้วยนะ</p>
+<p lang="en">Each chapter says what we need, walks through the steps, and ends with a small challenge to try. The rest of this site is the reference: when we want the details of a block or a port, the chapters link to it.</p>
+<p lang="th">แต่ละบทจะบอกก่อนว่าต้องเตรียมอะไร แล้วพาทำไปทีละขั้น และปิดท้ายด้วยโจทย์เล็ก ๆ ให้ลองทำเอง ส่วนหน้าอื่น ๆ ในเว็บนี้เป็นคู่มืออ้างอิง ถ้าอยากรู้รายละเอียดของบล็อกหรือพอร์ตไหน แต่ละบทก็มีลิงก์พาไปอ่านต่อได้</p>
+
+<h2 id="board"><span lang="en">Getting to know the board</span><span lang="th">ทำความรู้จักบอร์ด</span></h2>
+<ol>
+  <li><a href="start/meet.html"><span lang="en">Meet the GoGo Board 7</span><span lang="th">รู้จัก GoGo Board 7</span></a>: <span lang="en">what the board is for, its parts, and GoGo Code.</span><span lang="th">บอร์ดนี้มีไว้ทำอะไร มีส่วนไหนบ้าง และ GoGo Code คืออะไร</span></li>
+  <li><a href="start/connect.html"><span lang="en">Connect and test</span><span lang="th">เชื่อมต่อและทดสอบบอร์ด</span></a>: <span lang="en">plug in, connect to GoGo Code, and check the board with a beep and the Cards.</span><span lang="th">เสียบสาย เชื่อมต่อกับ GoGo Code แล้วลองให้บอร์ดส่งเสียงบี๊บ และใช้การ์ดตรวจดูว่าบอร์ดทำงานปกติ</span></li>
+  <li><a href="start/sensors.html"><span lang="en">Sensors</span><span lang="th">เซ็นเซอร์</span></a>: <span lang="en">plugging in sensors and watching their readings.</span><span lang="th">เสียบเซ็นเซอร์แล้วดูค่าที่อ่านได้</span></li>
+  <li><a href="start/outputs.html"><span lang="en">Motors and output ports</span><span lang="th">มอเตอร์และพอร์ตเอาต์พุต</span></a>: <span lang="en">DC motors and servos, tried from the Cards.</span><span lang="th">มอเตอร์ DC และเซอร์โว ลองสั่งจากการ์ดดูก่อน</span></li>
+  <li><a href="start/power.html"><span lang="en">Power and port limits</span><span lang="th">ไฟเลี้ยงและขีดจำกัดของพอร์ต</span></a>: <span lang="en">how much the ports can drive, and powering the board.</span><span lang="th">พอร์ตจ่ายไฟได้แค่ไหน และจะจ่ายไฟให้บอร์ดอย่างไร</span></li>
+  <li><a href="start/screen.html"><span lang="en">The board's screen</span><span lang="th">หน้าจอบนบอร์ด</span></a>: <span lang="en">the screen, the joystick and the board's own menus.</span><span lang="th">หน้าจอ จอยสติก และเมนูบนตัวบอร์ด</span></li>
+  <li><a href="start/remote.html"><span lang="en">The remote control</span><span lang="th">รีโมตคอนโทรล</span></a>: <span lang="en">seeing the codes an IR remote sends.</span><span lang="th">ดูรหัสที่รีโมตอินฟราเรดส่งมา</span></li>
+</ol>
+
+<h2 id="programming"><span lang="en">Programming</span><span lang="th">เขียนโปรแกรม</span></h2>
+<ol start="8">
+  <li><a href="start/first-program.html"><span lang="en">Our first program</span><span lang="th">โปรแกรมแรกของเรา</span></a>: <span lang="en">build it, download it, run it, and run it without the computer.</span><span lang="th">ต่อบล็อก ดาวน์โหลด รัน และให้บอร์ดทำงานเองโดยไม่ต้องต่อคอมพิวเตอร์</span></li>
+  <li><a href="start/procedures.html"><span lang="en">Procedures</span><span lang="th">โพรซีเยอร์</span></a>: <span lang="en">"to start", and making procedures of our own.</span><span lang="th">บล็อก "to start" และสร้างโพรซีเยอร์ขึ้นมาใช้เอง</span></li>
+  <li><a href="start/motor-program.html"><span lang="en">Programming DC motors</span><span lang="th">เขียนโปรแกรมสั่งมอเตอร์ DC</span></a>: <span lang="en">on, off, direction and power.</span><span lang="th">เปิด ปิด เปลี่ยนทิศทาง และปรับกำลัง</span></li>
+  <li><a href="start/servo-program.html"><span lang="en">Programming servos</span><span lang="th">เขียนโปรแกรมสั่งเซอร์โว</span></a>: <span lang="en">moving a servo to an angle.</span><span lang="th">สั่งเซอร์โวให้หมุนไปอยู่ที่มุมที่เราอยากได้</span></li>
+  <li><a href="start/decisions.html"><span lang="en">Making decisions</span><span lang="th">ให้โปรแกรมตัดสินใจ</span></a>: <span lang="en">"if" and conditions, "forever" and "wait until".</span><span lang="th">ใช้บล็อก "ถ้า" เขียนเงื่อนไข ให้บอร์ดทำซ้ำด้วย "วนซ้ำตลอด" และหยุดรอด้วย "รอจนกว่า"</span></li>
+  <li><a href="start/screen-program.html"><span lang="en">Programming the screen</span><span lang="th">เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a>: <span lang="en">showing numbers and text.</span><span lang="th">แสดงตัวเลขและข้อความ</span></li>
+  <li><a href="start/variables.html"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a>: <span lang="en">a press counter.</span><span lang="th">ทำตัวนับจำนวนครั้งที่กดปุ่ม</span></li>
+  <li><a href="start/remote-program.html"><span lang="en">The remote in a program</span><span lang="th">ใช้รีโมตในโปรแกรม</span></a>: <span lang="en">a remote that controls a motor.</span><span lang="th">ใช้รีโมตสั่งมอเตอร์</span></li>
+</ol>
+
+<h2 id="upkeep"><span lang="en">Keeping the board up to date</span><span lang="th">ดูแลบอร์ดให้ทันสมัย</span></h2>
+<ol start="16">
+  <li><a href="start/firmware.html"><span lang="en">Updating the firmware</span><span lang="th">อัปเดตเฟิร์มแวร์</span></a>: <span lang="en">installing new firmware from GoGo Code.</span><span lang="th">ติดตั้งเฟิร์มแวร์รุ่นใหม่จาก GoGo Code</span></li>
+</ol>
+
+<p class="next"><a href="start/meet.html"><span lang="en">Start with chapter 1: Meet the GoGo Board 7 ›</span><span lang="th">เริ่มที่บทที่ 1: รู้จัก GoGo Board 7 ›</span></a></p>
+
+<p lang="en"><small>Based on the GoGo Board 5 User Guide by Arnan Sipitakiat and Marutpong Chailangka, Learning Inventions Lab, Chiang Mai University.</small></p>
+<p lang="th"><small>เรียบเรียงจากคู่มือการใช้งาน GoGo Board 5 ของอานันท์ สีห์พิทักษ์เกียรติ และ Marutpong Chailangka จาก Learning Inventions Lab มหาวิทยาลัยเชียงใหม่</small></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="js/docs.js"></script>
+</body>
+</html>

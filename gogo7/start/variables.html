@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variables: a press counter · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 14 of the GoGo Board 7 starter guide: creating a variable in GoGo Code and using it to count button presses, with the count shown on the board's screen.">
+<meta name="description" content="Chapter 14 of the GoGo Board 7 starter guide: creating a variable in GoGo Code and using it to count button presses, with the count shown on the board's screen.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html" aria-current="page"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Variables: a press counter</span><span lang="th">ตัวแปร: นับจำนวนครั้งที่กดปุ่ม</span></span></nav><h1><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></h1>
+<p class="lead" lang="en">A variable is a named place where our program keeps a number to use later. With variables a program can count, remember a reading, or keep a setting. In this chapter we build a press counter: each press of a button adds one, and the screen shows the total.</p>
+<p class="lead" lang="th">ตัวแปรคือที่เก็บตัวเลขแบบมีชื่อเรียก โปรแกรมของเราเก็บตัวเลขไว้ในนั้นเพื่อเอาไปใช้ทีหลังได้ พอมีตัวแปร โปรแกรมก็นับได้ จำค่าที่อ่านได้ หรือเก็บค่าที่ตั้งไว้ก็ได้ บทนี้เราจะมาทำเครื่องนับจำนวนครั้งที่กดปุ่มกัน กดปุ่มหนึ่งครั้งก็นับเพิ่มหนึ่ง แล้วให้หน้าจอแสดงยอดรวม</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7 and a USB-C cable, with GoGo Code open and the board connected.</span><span lang="th">บอร์ด GoGo Board 7 กับสาย USB-C โดยเปิด GoGo Code และเชื่อมต่อบอร์ดไว้แล้ว</span></li>
+  <li><span lang="en">A button or switch on sensor port 1.</span><span lang="th">ปุ่มกดหรือสวิทช์ต่อไว้ที่พอร์ตเซ็นเซอร์ 1</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/push-button.webp" width="738" height="719" alt="A button module with a large black key and a Grove socket" loading="lazy"></div><figcaption><span lang="en">Button</span><span lang="th">ปุ่มกด</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/limit-switch.webp" width="900" height="614" alt="The purple Limit Switch module with a Grove socket" loading="lazy"></div><figcaption><span lang="en">Limit switch</span><span lang="th">ลิมิตสวิทช์</span></figcaption></figure>
+</div>
+
+<h2 id="create"><span lang="en">Step 1: create the variable</span><span lang="th">ขั้นที่ 1: สร้างตัวแปร</span></h2>
+<p lang="en">In GoGo Code we make a variable before we use it.</p>
+<p lang="th">ใน GoGo Code เราต้องสร้างตัวแปรก่อน จึงจะเอาไปใช้ได้</p>
+<ol>
+  <li><span lang="en">Open the <b>Variables</b> category. In a new project it shows only a button, <b>Create variable...</b>.</span><span lang="th">เปิดหมวด<b>ตัวแปร</b> ถ้าเป็นโปรเจกต์ใหม่ หมวดนี้จะมีแค่ปุ่ม <b>สร้างตัวแปร...</b></span></li>
+  <li><span lang="en">Click it, type the name <b>counter</b>, and click OK.</span><span lang="th">คลิกปุ่มนั้น แล้วพิมพ์ชื่อ <b>counter</b> ลงไป จากนั้นคลิก OK</span></li>
+  <li><span lang="en">The category now has blocks for our variable: "set … to", "increase … by", "decrease … by", and under <b>My Variables</b> a round block that gives the value of counter.</span><span lang="th">คราวนี้ในหมวดตัวแปรจะมีบล็อกสำหรับตัวแปรของเราขึ้นมาให้ใช้ ได้แก่ “กำหนดค่า … เป็น” “เพิ่มค่า … ทีละ” “ลดค่า … ทีละ” และใต้หัวข้อ<b>ตัวแปรของฉัน</b>จะมีบล็อกทรงมนที่บอกค่าของ counter</span></li>
+</ol>
+<p lang="en">Avoid names such as n1 (n and a digit), which clash with the board's language (<a href="../variables.html">Variables</a>).</p>
+<p lang="th">เวลาตั้งชื่อ ควรเลี่ยงชื่อแบบ n1 (n ตามด้วยตัวเลข) เพราะจะไปซ้ำกับคำในภาษาของบอร์ด (<a href="../variables.html">ตัวแปร</a>)</p>
+
+<h2 id="build"><span lang="en">Step 2: build the counter</span><span lang="th">ขั้นที่ 2: ต่อบล็อกเครื่องนับ</span></h2>
+<ol>
+  <li><span lang="en">Put "set counter to 0" inside "to start". The count begins at 0.</span><span lang="th">ลากบล็อก “กำหนดค่า counter เป็น 0” มาใส่ในบล็อก “กำหนด start” เพื่อให้เริ่มนับจาก 0</span></li>
+  <li><span lang="en">Add "show number" (<b>Built-in Display</b>) and drop the round <b>counter</b> block into its slot, so the screen shows 0 to begin with.</span><span lang="th">ต่อบล็อก “แสดงตัวเลข” (หมวด<b>หน้าจอ</b>) แล้วลากบล็อกทรงมน <b>counter</b> มาใส่ในช่องของบล็อกนั้น หน้าจอจะได้แสดง 0 ตั้งแต่เริ่ม</span></li>
+  <li><span lang="en">Add "forever", with an "if" inside it whose condition is "sensor 1 &gt; 500", as in <a href="../start/decisions.html">chapter 12</a>.</span><span lang="th">ต่อบล็อก “วนซ้ำตลอด” แล้วใส่บล็อก “ถ้า” ไว้ข้างใน โดยใช้เงื่อนไข “เซ็นเซอร์ 1 &gt; 500” เหมือนใน<a href="../start/decisions.html">บทที่ 12</a></span></li>
+  <li><span lang="en">Inside the "if", put "increase counter by 1", then "show number" with counter, then "wait until sensor 1 &lt; 500".</span><span lang="th">ในบล็อก “ถ้า” ให้ใส่บล็อก “เพิ่มค่า counter ทีละ 1” ตามด้วย “แสดงตัวเลข” ที่มี counter อยู่ในช่อง แล้วปิดท้ายด้วย “รอจนกว่า เซ็นเซอร์ 1 &lt; 500”</span></li>
+</ol>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-variables-1-en.png" width="481" height="521" alt="to start: set counter to 0; show number counter; forever: if sensor 1 &amp;gt; 500 do increase counter by 1, show number counter, wait until sensor 1 &amp;lt; 500" loading="lazy"><img lang="th" src="../img/blocks/ex-start-variables-1-th.png" width="494" height="521" alt="กำหนด start: กำหนดค่า counter เป็น 0 แสดงตัวเลข counter วนซ้ำตลอด: ถ้า เซ็นเซอร์ 1 &amp;gt; 500 ทำ เพิ่มค่า counter ทีละ 1 แสดงตัวเลข counter รอจนกว่า เซ็นเซอร์ 1 &amp;lt; 500" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A press counter</span><span lang="th">เครื่องนับจำนวนครั้งที่กดปุ่ม</span></h3>
+    <p lang="en">Download and Run. The screen shows 0.0. Each press of the button adds one: 1.0, 2.0, 3.0 and so on. The screen always shows one decimal place.</p>
+    <p lang="th">ดาวน์โหลดแล้วกดรัน หน้าจอจะแสดง 0.0 กดปุ่มหนึ่งครั้ง ตัวเลขก็เพิ่มขึ้นหนึ่ง เป็น 1.0, 2.0, 3.0 ไปเรื่อย ๆ ที่มี .0 ต่อท้ายก็เพราะหน้าจอแสดงทศนิยมหนึ่งตำแหน่งเสมอ</p>
+    <p lang="en">Holding the button down counts only once, because "wait until" holds the program until we let go.</p>
+    <p lang="th">ถึงจะกดปุ่มค้างไว้ โปรแกรมก็นับแค่ครั้งเดียว เพราะบล็อก “รอจนกว่า” พักโปรแกรมไว้จนกว่าเราจะปล่อยปุ่ม</p>
+  </div>
+</div>
+
+<h2 id="how"><span lang="en">How it works</span><span lang="th">โปรแกรมทำงานอย่างไร</span></h2>
+<dl class="vals">
+  <dt><span lang="en">set counter to 0</span><span lang="th">กำหนดค่า counter เป็น 0</span></dt>
+  <dd><span lang="en">Puts a value into the variable, in place of the one it held. It sits before the loop, so it runs only once. Inside "forever" it would put the count back to 0 on every round.</span><span lang="th">ใส่ค่าใหม่ลงในตัวแปรแทนค่าเดิม บล็อกนี้วางไว้ก่อนเข้าลูป จึงทำงานแค่ครั้งเดียว ถ้าย้ายไปไว้ใน “วนซ้ำตลอด” ตัวนับก็จะกลับไปเป็น 0 ทุกรอบ</span></dd>
+  <dt><span lang="en">increase counter by 1</span><span lang="th">เพิ่มค่า counter ทีละ 1</span></dt>
+  <dd><span lang="en">Adds 1 to the value in counter. This is the counting.</span><span lang="th">เอาค่าที่ counter เก็บอยู่มาบวกเพิ่มอีก 1 บล็อกนี้แหละที่ทำหน้าที่นับ</span></dd>
+  <dt><span lang="en">counter (the round block)</span><span lang="th">counter (บล็อกทรงมน)</span></dt>
+  <dd><span lang="en">Gives the value counter holds at that moment. It fits into any slot that takes a number, such as "show number".</span><span lang="th">บอกค่าที่ counter เก็บอยู่ในตอนนั้น บล็อกนี้ใส่ได้ในทุกช่องที่รับตัวเลข เช่น ช่องของบล็อก “แสดงตัวเลข”</span></dd>
+</dl>
+<p lang="en">Every variable starts at 0 each time the program runs. The board does not keep the count from one run to the next.</p>
+<p lang="th">ทุกครั้งที่โปรแกรมเริ่มทำงาน ตัวแปรทุกตัวจะกลับไปเริ่มที่ 0 ใหม่ เพราะบอร์ดไม่ได้จำยอดนับจากการรันครั้งก่อนไว้ให้</p>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set counter 0
+  set counter (0) 
+  show counter
+  forever
+  [
+    _if ( sensor1 &gt; 500 )
+    [
+      set counter counter + 1
+      show counter
+      waituntil [ ( sensor1 &lt; 500 )  ]
+    ]
+   ]
+end</code></pre></details>
+<p lang="en">In the code, the first line <code>set counter 0</code> comes from GoGo Code itself: it sets every variable we use to 0 when the program starts. "increase counter by 1" is written <code>set counter counter + 1</code>: "set counter to counter plus 1".</p>
+<p lang="th">ในโค้ด บรรทัดแรก <code>set counter 0</code> เป็นบรรทัดที่ GoGo Code ใส่ให้เอง เพื่อตั้งค่าตัวแปรทุกตัวที่เราใช้ให้เป็น 0 ตอนโปรแกรมเริ่มทำงาน ส่วนบล็อก “เพิ่มค่า counter ทีละ 1” เขียนในโค้ดว่า <code>set counter counter + 1</code> แปลว่า “ให้ counter มีค่าเท่ากับ counter บวก 1”</p>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Take out "wait until" and hold the button down. Why does the count run up so fast?</span><span lang="th">ลองเอาบล็อก “รอจนกว่า” ออก แล้วกดปุ่มค้างไว้ดู ทำไมตัวเลขถึงวิ่งขึ้นเร็วขนาดนี้</span></li>
+  <li><span lang="en">Add a reset button on sensor port 2: a second "if" in the loop that sets counter back to 0 and shows it.</span><span lang="th">ลองเพิ่มปุ่มรีเซ็ตที่พอร์ตเซ็นเซอร์ 2 โดยใส่บล็อก “ถ้า” อีกบล็อกไว้ในลูป ให้ตั้ง counter กลับเป็น 0 แล้วแสดงค่าบนหน้าจอ</span></li>
+  <li><span lang="en">Make the board beep when the count reaches 10. Use a comparison with "=" and the round counter block.</span><span lang="th">ลองให้บอร์ดส่งเสียงบี๊บเมื่อนับถึง 10 โดยใช้บล็อกเปรียบเทียบแบบ “=” คู่กับบล็อกทรงมน counter</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../variables.html"><span lang="en">All Variables blocks, and creating a variable</span><span lang="th">บล็อกตัวแปรทั้งหมด และการสร้างตัวแปร</span></a></li>
+  <li><a href="../variables/set.html"><span lang="en">set variable to</span><span lang="th">กำหนดค่าตัวแปร</span></a></li>
+  <li><a href="../variables/change.html"><span lang="en">increase / decrease by: the same counter with "if switch just pressed", and a countdown</span><span lang="th">เพิ่มค่า / ลดค่า ทีละ: เครื่องนับแบบเดียวกันที่ใช้บล็อก “ถ้าสวิทช์พึ่งจะถูกกด” และการนับถอยหลัง</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/remote-program.html"><span lang="en">Next: 15. Using the remote in a program ›</span><span lang="th">บทต่อไป: 15. ใช้รีโมตในโปรแกรม ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

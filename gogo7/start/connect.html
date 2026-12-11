@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect and test · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 2 of the GoGo Board 7 starter guide: plug the board in with USB-C, connect it to GoGo Code in the browser, and check that it works with the Beep button, the Output card and the Built-in Sensor card.">
+<meta name="description" content="Chapter 2 of the GoGo Board 7 starter guide: plug the board in with USB-C, connect it to GoGo Code in the browser, and check that it works with the Beep button, the Output card and the Built-in Sensor card.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html" aria-current="page"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Connect and test</span><span lang="th">เชื่อมต่อและทดสอบบอร์ด</span></span></nav><h1><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบบอร์ด</span></h1>
+<p class="lead" lang="en">In this chapter we plug the board into the computer, connect it to GoGo Code, and check that it works: we make it beep, switch an output on and off, and watch a sensor reading change. We don't write any program yet.</p>
+<p class="lead" lang="th">ในบทนี้เราจะเสียบบอร์ดเข้ากับคอมพิวเตอร์ เชื่อมต่อกับ GoGo Code แล้วตรวจดูว่าบอร์ดทำงานปกติหรือเปล่า ด้วยการสั่งให้บอร์ดส่งเสียงบี๊บ ลองเปิดปิดเอาต์พุต และดูค่าจากเซ็นเซอร์เปลี่ยนไปตามที่เราทำ บทนี้ยังไม่ต้องเขียนโปรแกรมเลย</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7.</span><span lang="th">บอร์ด GoGo Board 7</span></li>
+  <li><span lang="en">A USB-C cable that carries data. Some cables only charge; if the board isn't found, try another cable.</span><span lang="th">สาย USB-C ที่ส่งข้อมูลได้ เพราะสายบางเส้นใช้ชาร์จไฟได้อย่างเดียว ถ้า GoGo Code หาบอร์ดไม่เจอ ให้ลองเปลี่ยนสายดู</span></li>
+  <li><span lang="en">A computer with Google Chrome or Microsoft Edge, and an internet connection.</span><span lang="th">คอมพิวเตอร์ที่มี Google Chrome หรือ Microsoft Edge และต่ออินเทอร์เน็ตอยู่</span></li>
+  <li><span lang="en">If you have one: a DC motor or an LED module for an output port. The test works without it too.</span><span lang="th">มอเตอร์ DC หรือโมดูล LED สำหรับเสียบพอร์ตเอาต์พุต ถ้ามีก็ดี แต่ถ้าไม่มีก็ยังทดสอบได้</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/led-module.webp" width="474" height="800" alt="The purple White LED module with a two-pin socket" loading="lazy"></div><figcaption><span lang="en">LED module</span><span lang="th">โมดูล LED</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/dc-motors.webp" width="468" height="468" alt="Two yellow DC gear motors with two-pin leads, and two wheels" loading="lazy"></div><figcaption><span lang="en">DC motors with wheels</span><span lang="th">มอเตอร์ DC พร้อมล้อ</span></figcaption></figure>
+</div>
+
+<h2 id="plug-in"><span lang="en">Plug in and switch on</span><span lang="th">เสียบสายและเปิดบอร์ด</span></h2>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the on/off switch and the USB-C port marked">
+    <span class="mk" style="left:92.5%;top:32.5%">1</span>
+    <span class="mk" style="left:83%;top:21%">2</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Plug in the USB-C cable</span><span lang="th">เสียบสาย USB-C</span></b><span lang="en">Use the port on the upper-right edge. The other end goes into the computer.</span><span lang="th">เสียบที่พอร์ตตรงขอบขวาด้านบน ส่วนปลายสายอีกด้านเสียบเข้ากับคอมพิวเตอร์</span></div></li>
+    <li><div><b><span lang="en">Slide the switch on</span><span lang="th">เลื่อนสวิทช์ไปที่เปิด</span></b><span lang="en">The screen lights up with the GoGo logo.</span><span lang="th">หน้าจอจะติดขึ้นมาพร้อมโลโก้ GoGo</span></div></li>
+  </ol>
+</div>
+<figure class="photo"><img src="../img/parts/usb-c-port.webp" width="1200" height="900" alt="Close-up of the board with a USB-C cable plugged into the port on its edge, a red arrow pointing at the port, and the on/off switch just above it" loading="lazy"><figcaption><span lang="en">The cable goes into this port. The on/off switch is just above it.</span><span lang="th">เสียบสายที่พอร์ตนี้ ส่วนสวิทช์เปิดปิดอยู่เหนือพอร์ตขึ้นไปนิดเดียว</span></figcaption></figure>
+<div class="note"><p lang="en">There is a second USB-C port underneath, on the left edge. It belongs to the board's second processor, and GoGo Code doesn't use it. Always plug into the upper-right port.</p><p lang="th">ใต้บอร์ดตรงขอบซ้ายยังมีพอร์ต USB-C อีกพอร์ตหนึ่ง แต่พอร์ตนั้นเป็นของหน่วยประมวลผลตัวที่สองบนบอร์ด และ GoGo Code ไม่ได้ใช้ เราจึงต้องเสียบสายที่พอร์ตด้านขวาบนทุกครั้ง</p></div>
+
+<h2 id="connect"><span lang="en">Connect to GoGo Code</span><span lang="th">เชื่อมต่อกับ GoGo Code</span></h2>
+<ol>
+  <li><span lang="en">Open <a href="https://code.gogoboard.org">code.gogoboard.org</a> in Chrome or Edge. There is nothing to install.</span><span lang="th">เปิด <a href="https://code.gogoboard.org">code.gogoboard.org</a> ด้วย Chrome หรือ Edge ได้เลย ไม่ต้องติดตั้งอะไรเพิ่ม</span></li>
+  <li><span lang="en">Look at the bottom-left corner. The board picture there should be a GoGo Board 7. If it shows another board, click the picture and choose GoGo Board 7.</span><span lang="th">ดูที่มุมซ้ายล่าง รูปบอร์ดตรงนั้นควรเป็น GoGo Board 7 ถ้าขึ้นเป็นบอร์ดรุ่นอื่น ให้คลิกที่รูปแล้วเลือก GoGo Board 7</span></li>
+  <li><span lang="en">The first time, press the green <b>Connect</b> button next to it. In the window that opens, press <b>Connect device</b>. The browser lists the boards it can see: choose our GoGo Board and press Connect.</span><span lang="th">ครั้งแรกที่เชื่อมต่อ ให้กดปุ่ม <b>Connect</b> สีเขียวที่อยู่ข้าง ๆ แล้วกด <b>Connect device</b> ในหน้าต่างที่เปิดขึ้นมา จากนั้นเบราว์เซอร์จะแสดงรายชื่อบอร์ดที่หาเจอ ให้เลือก GoGo Board ของเราแล้วกด Connect</span></li>
+  <li><span lang="en">After that first time, GoGo Code finds the board by itself whenever we plug it in and switch it on.</span><span lang="th">หลังจากครั้งแรกแล้ว ทุกครั้งที่เสียบสายและเปิดบอร์ด GoGo Code จะหาบอร์ดเจอเอง</span></li>
+</ol>
+<p lang="en">When the board is connected, the bottom bar looks like this:</p>
+<p lang="th">เมื่อเชื่อมต่อได้แล้ว แถบด้านล่างจะมีหน้าตาแบบนี้</p>
+<img class="ui" lang="en" src="../img/editor/footer-en.png" alt="The GoGo Code bottom bar with the board connected: board picture, green USB button, blue bell, green plug">
+<img class="ui" lang="th" src="../img/editor/footer-th.png" alt="แถบด้านล่างของ GoGo Code ตอนเชื่อมต่อบอร์ดแล้ว มีรูปบอร์ด ปุ่ม USB สีเขียว ปุ่มระฆังสีฟ้า และรูปปลั๊กสีเขียว">
+<ul>
+  <li><span lang="en">The green button shows a USB symbol instead of the word Connect.</span><span lang="th">ปุ่มสีเขียวเปลี่ยนจากคำว่า Connect เป็นสัญลักษณ์ USB</span></li>
+  <li><span lang="en">A blue bell button appears beside it.</span><span lang="th">มีปุ่มรูประฆังสีฟ้าขึ้นมาข้าง ๆ</span></li>
+  <li><span lang="en">A green plug means the board is connected. A blinking magnifying glass means GoGo Code is still looking for it.</span><span lang="th">ถ้าเห็นรูปปลั๊กสีเขียว แปลว่าเชื่อมต่อกับบอร์ดแล้ว แต่ถ้าเห็นรูปแว่นขยายกะพริบ แปลว่า GoGo Code ยังหาบอร์ดอยู่</span></li>
+</ul>
+
+<h2 id="test"><span lang="en">Test the board</span><span lang="th">ทดสอบบอร์ด</span></h2>
+<p lang="en">Three quick tests tell us the board is alive and well. None of them needs a program: the bell button and the Cards on the left of GoGo Code talk to the board straight away.</p>
+<p lang="th">แค่ทดสอบง่าย ๆ 3 อย่างนี้ ก็รู้แล้วว่าบอร์ดทำงานปกติดี และทั้งสามอย่างไม่ต้องเขียนโปรแกรมเลย เพราะปุ่มระฆังและการ์ดทางซ้ายของ GoGo Code สั่งงานบอร์ดได้ทันที</p>
+
+<h3 id="beep"><span lang="en">Test 1: Beep</span><span lang="th">ทดสอบที่ 1: ส่งเสียงบี๊บ</span></h3>
+<p lang="en">Press the blue bell button in the bottom bar. The board beeps once. In a classroom full of boards, this is also how we find out which board is ours.</p>
+<p lang="th">กดปุ่มรูประฆังสีฟ้าที่แถบด้านล่าง แล้วบอร์ดจะส่งเสียงบี๊บหนึ่งครั้ง เวลาอยู่ในห้องเรียนที่มีบอร์ดเต็มไปหมด เราก็ใช้ปุ่มนี้หาได้ด้วยว่าบอร์ดตัวไหนเป็นของเรา</p>
+
+<h3 id="output"><span lang="en">Test 2: Switch an output on and off</span><span lang="th">ทดสอบที่ 2: เปิดปิดเอาต์พุต</span></h3>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-output-en.png" width="331" alt="Output card: port buttons 1 to 4, then Turn on, Turn off, Turn counter-clockwise, Reverse direction, Turn clockwise, and the Motor Power slider"><img class="ui" lang="th" src="../img/editor/card-output-th.png" width="331" alt="การ์ดเอาต์พุต มีปุ่มพอร์ต 1 ถึง 4 ปุ่มสั่งเปิด สั่งปิด หมุนทวนเข็ม กลับทิศ หมุนตามเข็ม และแถบระดับพลังงาน"></figure>
+  <ol>
+    <li><span lang="en">If you have a motor or an LED module, plug it into output port 1 (the rightmost port along the top).</span><span lang="th">ถ้ามีมอเตอร์หรือโมดูล LED ให้เสียบไว้ที่พอร์ตเอาต์พุต 1 (พอร์ตขวาสุดในแถวด้านบน)</span></li>
+    <li><span lang="en">Find the <b>Output</b> card on the left of GoGo Code. Click the circle numbered 1 to choose port 1.</span><span lang="th">หาการ์ด<b>เอาต์พุต</b>ทางซ้ายของ GoGo Code แล้วคลิกวงกลมหมายเลข 1 เพื่อเลือกพอร์ต 1</span></li>
+    <li><span lang="en">Press the first round button, <b>Turn on</b>. The small light beside output port 1 on the board comes on, and the motor turns or the LED lights up.</span><span lang="th">กดปุ่มกลมปุ่มแรก คือปุ่ม<b>สั่งเปิด</b> แล้วไฟดวงเล็กข้างพอร์ตเอาต์พุต 1 บนบอร์ดจะติด ถ้าเสียบมอเตอร์ไว้ มอเตอร์ก็จะหมุน ถ้าเป็น LED ก็จะสว่างขึ้น</span></li>
+    <li><span lang="en">Press the middle yellow button, <b>Reverse direction</b>. The light beside the port changes colour, because it shows the direction: green for clockwise, red for counter-clockwise. A motor turns the other way.</span><span lang="th">กดปุ่มสีเหลืองตรงกลาง คือปุ่ม<b>กลับทิศ</b> แล้วไฟข้างพอร์ตจะเปลี่ยนสี เพราะไฟดวงนี้บอกทิศทางการหมุน สีเขียวคือหมุนตามเข็มนาฬิกา ส่วนสีแดงคือหมุนทวนเข็มนาฬิกา ถ้าเสียบมอเตอร์ไว้ มอเตอร์ก็จะหมุนกลับทาง</span></li>
+    <li><span lang="en">Press the second button, <b>Turn off</b>. The light goes out and the motor stops.</span><span lang="th">กดปุ่มที่สอง คือปุ่ม<b>สั่งปิด</b> แล้วไฟจะดับ มอเตอร์ก็หยุดหมุน</span></li>
+  </ol>
+</div>
+<p lang="en">Not sure which button is which? Hover the mouse over a button to see its name.</p>
+<p lang="th">ถ้าไม่แน่ใจว่าปุ่มไหนคือปุ่มอะไร ให้เอาเมาส์ไปวางค้างไว้บนปุ่ม แล้วชื่อปุ่มจะขึ้นมาให้เห็น</p>
+
+<h3 id="sensor"><span lang="en">Test 3: Watch a sensor</span><span lang="th">ทดสอบที่ 3: ดูค่าจากเซ็นเซอร์</span></h3>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with the light and proximity sensor marked">
+    <span class="mk" style="left:68%;top:75%">1</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Light and proximity sensor</span><span lang="th">เซ็นเซอร์แสงและระยะใกล้</span></b><span lang="en">Below the screen, on the right, next to the hand and sun symbols.</span><span lang="th">อยู่ใต้หน้าจอทางขวา ข้างสัญลักษณ์รูปมือและรูปดวงอาทิตย์</span></div></li>
+  </ol>
+</div>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-builtin_sensor-en.png" width="331" alt="Built-in Sensor card with readings for motion, temperature, humidity, proximity, illuminance, loudness, acceleration and the IR code"><img class="ui" lang="th" src="../img/editor/card-builtin_sensor-th.png" width="331" alt="การ์ด Built-in Sensor แสดงค่าการเคลื่อนไหว อุณหภูมิ ความชื้น ระยะใกล้ ความสว่าง ความดังของเสียง ความเร่ง และรหัสอินฟราเรด"></figure>
+  <ol>
+    <li><span lang="en">Find the <b>Built-in Sensor</b> card. It shows the sensors on the board itself, live.</span><span lang="th">หาการ์ด <b>Built-in Sensor</b> การ์ดนี้แสดงค่าจากเซ็นเซอร์ที่ติดมากับบอร์ดแบบสด ๆ</span></li>
+    <li><span lang="en">Cover the light sensor with a finger. The <b>Illuminance</b> number drops.</span><span lang="th">เอานิ้วบังเซ็นเซอร์แสงไว้ แล้วตัวเลขในช่อง <b>Illuminance</b> (ความสว่าง) จะลดลง</span></li>
+    <li><span lang="en">Move a hand slowly towards the board, and watch the <b>Proximity</b> number change as the hand comes closer.</span><span lang="th">ค่อย ๆ เลื่อนมือเข้าหาบอร์ด แล้วดูตัวเลขในช่อง <b>Proximity</b> (ระยะใกล้) ว่าเปลี่ยนไปอย่างไรเมื่อมือเข้าใกล้ขึ้นเรื่อย ๆ</span></li>
+    <li><span lang="en">Tilt the board, and watch <b>Board Motion &amp; Orientation</b> change.</span><span lang="th">ลองเอียงบอร์ด แล้วดูว่าช่อง <b>Board Motion &amp; Orientation</b> (การเคลื่อนไหวและการวางตัวของบอร์ด) เปลี่ยนไปอย่างไร</span></li>
+  </ol>
+</div>
+<p lang="en">If the beep, the output and the readings all work, the board is ready. Sensors that plug into the sensor ports show up in the <b>Input</b> card instead. We try them in the next chapter.</p>
+<p lang="th">ถ้าเสียงบี๊บ เอาต์พุต และค่าจากเซ็นเซอร์ทำงานได้ครบ ก็แปลว่าบอร์ดพร้อมใช้แล้ว ส่วนเซ็นเซอร์ที่เสียบไว้ที่พอร์ตเซ็นเซอร์จะไปแสดงค่าในการ์ด<b>อินพุต</b>แทน เราจะได้ลองกันในบทถัดไป</p>
+
+<h2 id="trouble"><span lang="en">If GoGo Code can't find the board</span><span lang="th">ถ้า GoGo Code หาบอร์ดไม่เจอ</span></h2>
+<ul>
+  <li><span lang="en">Check that the board is switched on and the screen is lit.</span><span lang="th">ตรวจดูว่าเปิดสวิทช์บอร์ดแล้ว และหน้าจอติดอยู่</span></li>
+  <li><span lang="en">Check that the cable is in the upper-right USB-C port, not the one underneath.</span><span lang="th">ตรวจดูว่าเสียบสายที่พอร์ต USB-C ด้านขวาบน ไม่ใช่พอร์ตที่อยู่ใต้บอร์ด</span></li>
+  <li><span lang="en">Try another cable: some cables only charge.</span><span lang="th">ลองเปลี่ยนสาย เพราะสายบางเส้นชาร์จไฟได้อย่างเดียว</span></li>
+  <li><span lang="en">Use Chrome or Edge. Other browsers can't connect to the board with a cable by themselves.</span><span lang="th">ใช้ Chrome หรือ Edge เพราะเบราว์เซอร์อื่นเชื่อมต่อกับบอร์ดผ่านสาย USB เองไม่ได้</span></li>
+  <li><span lang="en">If GoGo Code asks us to update the board's firmware, see <a href="../start/firmware.html">chapter 16</a>.</span><span lang="th">ถ้า GoGo Code บอกให้อัปเดตเฟิร์มแวร์ของบอร์ด ดูวิธีได้ที่<a href="../start/firmware.html">บทที่ 16</a></span></li>
+</ul>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">In the Output card, choose ports 1 and 2 together, then press Turn on. Do both port lights come on? Now press Reverse direction and watch both lights.</span><span lang="th">ในการ์ดเอาต์พุต ลองเลือกพอร์ต 1 และ 2 พร้อมกัน แล้วกดสั่งเปิด ไฟข้างพอร์ตติดทั้งสองดวงหรือเปล่า จากนั้นกดกลับทิศ แล้วสังเกตไฟทั้งสองดวงดู</span></li>
+  <li><span lang="en">Breathe gently on the board and watch the <b>Humidity</b> reading in the Built-in Sensor card.</span><span lang="th">ลองเป่าลมหายใจเบา ๆ ใส่บอร์ด แล้วดูค่า <b>Humidity</b> (ความชื้น) ในการ์ด Built-in Sensor ว่าเปลี่ยนไปอย่างไร</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../editor/connect-run.html"><span lang="en">Connecting and running: every button in the bottom bar</span><span lang="th">การเชื่อมต่อและการรันโปรแกรม: ทุกปุ่มในแถบด้านล่าง</span></a></li>
+  <li><a href="../editor/cards.html"><span lang="en">Cards: what each card shows and does</span><span lang="th">การ์ด: การ์ดแต่ละใบแสดงอะไรและทำอะไรได้</span></a></li>
+  <li><a href="../hardware/power-usb.html#connect"><span lang="en">Power, USB and the messages GoGo Code may show</span><span lang="th">ไฟเลี้ยง USB และข้อความที่ GoGo Code อาจแสดง</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/sensors.html"><span lang="en">Next: 3. Sensors ›</span><span lang="th">บทต่อไป: 3. เซ็นเซอร์ ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

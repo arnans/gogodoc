@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updating the firmware · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 16 of the GoGo Board 7 starter guide: checking which firmware the board has, updating it from the GoGo Code menu, the manual way with bootloader mode for very old firmware, and the features that need firmware 4.0.">
+<meta name="description" content="Chapter 16 of the GoGo Board 7 starter guide: checking which firmware the board has, updating it from the GoGo Code menu, the manual way with bootloader mode for very old firmware, and the features that need firmware 4.0.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html" aria-current="page"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Updating the firmware</span><span lang="th">อัปเดตเฟิร์มแวร์</span></span></nav><h1><span lang="en">16. Updating the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></h1>
+<p class="lead" lang="en">The firmware is the board's own software: it is what runs our programs. The GoGo Board keeps improving, so a new firmware now and then brings new features. In this chapter we check which firmware our board has and update it from GoGo Code.</p>
+<p class="lead" lang="th">เฟิร์มแวร์คือซอฟต์แวร์ประจำตัวบอร์ด และเป็นตัวที่รันโปรแกรมของเรา GoGo Board ยังพัฒนาต่อไปเรื่อย ๆ นาน ๆ ทีจึงมีเฟิร์มแวร์รุ่นใหม่ที่เพิ่มความสามารถใหม่ ๆ เข้ามา บทนี้เราจะมาดูกันว่าบอร์ดของเราใช้เฟิร์มแวร์รุ่นไหน แล้วอัปเดตจาก GoGo Code กัน</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7 and its USB-C cable.</span><span lang="th">บอร์ด GoGo Board 7 และสาย USB-C</span></li>
+  <li><span lang="en">A computer with Google Chrome or Microsoft Edge, and an internet connection. A tablet or phone can't update the firmware.</span><span lang="th">คอมพิวเตอร์ที่มี Google Chrome หรือ Microsoft Edge และต่ออินเทอร์เน็ตอยู่ ส่วนแท็บเล็ตหรือโทรศัพท์ใช้อัปเดตเฟิร์มแวร์ไม่ได้</span></li>
+  <li><span lang="en">Time to let the update finish without unplugging the board.</span><span lang="th">เวลามากพอที่จะรอให้อัปเดตจนเสร็จ โดยไม่ถอดสายบอร์ดออกกลางคัน</span></li>
+</ul>
+
+<h2 id="check"><span lang="en">Which firmware does our board have?</span><span lang="th">บอร์ดของเราใช้เฟิร์มแวร์รุ่นไหน</span></h2>
+<p lang="en">On the board, push the joystick up or down until the <b>Status &amp; Settings</b> screen appears. It shows the firmware version. GoGo Code shows it too, in the updater window below, as "Your version".</p>
+<p lang="th">ที่ตัวบอร์ด ให้โยกจอยสติกขึ้นหรือลงจนเจอหน้าจอ <b>Status &amp; Settings</b> หน้านี้จะบอกรุ่นของเฟิร์มแวร์ไว้ ส่วนใน GoGo Code ก็ดูได้เหมือนกัน ตรงคำว่า "Your version" ในหน้าต่างอัปเดตที่จะอธิบายต่อไปข้างล่าง</p>
+<p lang="en">When a new firmware is ready, the Menu button (three lines) at the top right of GoGo Code shows a red dot.</p>
+<p lang="th">เมื่อมีเฟิร์มแวร์รุ่นใหม่ ปุ่มเมนู (รูปสามขีด) ที่มุมขวาบนของ GoGo Code จะมีจุดสีแดงขึ้นมา</p>
+
+<h2 id="update"><span lang="en">Update from GoGo Code</span><span lang="th">อัปเดตจาก GoGo Code</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/menu-menu-en.png" width="256" alt="The GoGo Code Menu, with Update Firmware at the bottom"><img class="ui" lang="th" src="../img/editor/menu-menu-th.png" width="256" alt="เมนูของ GoGo Code ที่มี Update Firmware อยู่ล่างสุด"></figure>
+  <ol>
+    <li><span lang="en">Connect the board as in <a href="../start/connect.html">chapter 2</a>.</span><span lang="th">เชื่อมต่อบอร์ดตามวิธีใน<a href="../start/connect.html">บทที่ 2</a></span></li>
+    <li><span lang="en">Open the Menu (three lines, top right) and choose <b>Update Firmware</b>. The <b>Firmware Updater</b> window opens.</span><span lang="th">เปิดเมนู (รูปสามขีดที่มุมขวาบน) แล้วเลือก <b>Update Firmware</b> จากนั้นหน้าต่าง <b>Firmware Updater</b> จะเปิดขึ้นมา</span></li>
+    <li><span lang="en">The window shows "Your version" and "Latest version". If it says <b>You're Up-to-Date!</b>, the board already has the newest firmware and there is nothing to do.</span><span lang="th">หน้าต่างนี้จะบอก "Your version" (รุ่นที่บอร์ดใช้อยู่) และ "Latest version" (รุ่นล่าสุด) ถ้าขึ้นว่า <b>You're Up-to-Date!</b> แปลว่าบอร์ดใช้เฟิร์มแวร์รุ่นล่าสุดอยู่แล้ว ก็ไม่ต้องทำอะไรต่อ</span></li>
+    <li><span lang="en">Otherwise, press <b>Install</b>. A picture shows the next step. Read it, then press <b>Understand</b>.</span><span lang="th">ถ้ายังไม่ใช่รุ่นล่าสุด ให้กด <b>Install</b> แล้วจะมีภาพอธิบายขั้นต่อไปขึ้นมา อ่านให้เข้าใจแล้วกด <b>Understand</b></span></li>
+    <li><span lang="en">The browser asks which port to use. Choose the one whose name starts with <b>USB JTAG</b>, and press Connect.</span><span lang="th">เบราว์เซอร์จะถามว่าจะใช้พอร์ตไหน ให้เลือกพอร์ตที่ชื่อขึ้นต้นด้วย <b>USB JTAG</b> แล้วกด Connect</span></li>
+    <li><span lang="en">The board beeps, its screen says "updating fw...", and a progress bar fills up in GoGo Code. Wait until it reaches the end.</span><span lang="th">บอร์ดจะส่งเสียงบี๊บ หน้าจอบอร์ดขึ้นข้อความ "updating fw..." และแถบความคืบหน้าใน GoGo Code ก็จะค่อย ๆ เต็มขึ้น ให้รอจนแถบเต็ม</span></li>
+    <li><span lang="en">GoGo Code says the update has finished. Check the version again: it should now be the latest.</span><span lang="th">เมื่อ GoGo Code แจ้งว่าอัปเดตเสร็จแล้ว ลองดูรุ่นเฟิร์มแวร์อีกครั้ง ตอนนี้ควรจะเป็นรุ่นล่าสุดแล้ว</span></li>
+  </ol>
+</div>
+<div class="note"><p lang="en"><b>Don't interrupt the update.</b> Once it starts, wait until it is done. Keep the GoGo Code page in view, and don't unplug the cable or switch the board off until GoGo Code says the update is complete.</p><p lang="th"><b>อย่าขัดจังหวะการอัปเดต</b> พอเริ่มอัปเดตแล้วต้องรอจนเสร็จ ระหว่างนั้นให้เปิดหน้า GoGo Code ค้างไว้บนจอ และอย่าถอดสายหรือปิดสวิทช์บอร์ดจนกว่า GoGo Code จะแจ้งว่าอัปเดตเสร็จแล้ว</p></div>
+
+<h2 id="manual"><span lang="en">Very old firmware: the manual way</span><span lang="th">เฟิร์มแวร์รุ่นเก่ามาก: อัปเดตเอง</span></h2>
+<p lang="en">If the board's firmware is very old, the Firmware Updater window shows a <b>Firmware Installer</b> button instead of Install. It opens <a href="https://install-firmware.gogoboard.org/">install-firmware.gogoboard.org</a>, where we install the firmware with the board in bootloader mode.</p>
+<p lang="th">ถ้าบอร์ดใช้เฟิร์มแวร์รุ่นเก่ามาก หน้าต่าง Firmware Updater จะมีปุ่ม <b>Firmware Installer</b> แทนปุ่ม Install ปุ่มนี้จะเปิดเว็บ <a href="https://install-firmware.gogoboard.org/">install-firmware.gogoboard.org</a> ขึ้นมา แล้วเราจะติดตั้งเฟิร์มแวร์จากเว็บนี้ โดยให้บอร์ดอยู่ในโหมด bootloader</p>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-bottom.webp" width="1400" height="1314" alt="Underside of a GoGo Board 7C with the two Boot buttons marked">
+    <span class="mk" style="left:13.5%;top:19.7%">1</span>
+    <span class="mk" style="left:73%;top:93%">2</span>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Boot button</span><span lang="th">ปุ่ม Boot</span></b><span lang="en">The one we use. On a 7C it is here, on the back. On newer revisions it is on the edge of the board, near the on/off switch.</span><span lang="th">ปุ่มนี้คือปุ่มที่เราจะใช้ บนบอร์ดรุ่น 7C ปุ่มจะอยู่ตรงนี้ ที่ด้านหลังบอร์ด ส่วนบอร์ดรุ่นที่ใหม่กว่า ปุ่มจะอยู่ที่ขอบบอร์ดใกล้กับสวิทช์เปิดปิด</span></div></li>
+    <li><div><b><span lang="en">Second Boot button</span><span lang="th">ปุ่ม Boot ตัวที่สอง</span></b><span lang="en">For the second processor. We don't need it for this update.</span><span lang="th">ปุ่มนี้ใช้กับหน่วยประมวลผลตัวที่สอง การอัปเดตครั้งนี้ไม่ต้องใช้</span></div></li>
+  </ol>
+</div>
+<div class="photos">
+<figure class="photo"><img src="../img/parts/boot-button-edge.webp" width="1200" height="900" alt="Close-up of a newer board: a red arrow points at the small Boot button on the edge, between the on/off switch and the USB-C port" loading="lazy"><figcaption><span lang="en">On a newer board, the Boot button is on the edge, between the on/off switch and the USB-C port.</span><span lang="th">บนบอร์ดรุ่นใหม่ ปุ่ม Boot อยู่ที่ขอบบอร์ด ระหว่างสวิทช์เปิดปิดกับพอร์ต USB-C</span></figcaption></figure>
+<figure class="photo"><img src="../img/parts/boot-button-back.webp" width="1200" height="900" alt="The back of the board: a red arrow points at the second Boot button on the edge; a USB-C cable is plugged into the second USB-C port on the same edge" loading="lazy"><figcaption><span lang="en">The second Boot button, on the back, on the same edge as the second USB-C port. We don't need it for this update.</span><span lang="th">ปุ่ม Boot ตัวที่สองอยู่ด้านหลังบอร์ด บนขอบเดียวกับพอร์ต USB-C ตัวที่สอง การอัปเดตครั้งนี้ไม่ต้องใช้ปุ่มนี้</span></figcaption></figure>
+</div>
+<ol>
+  <li><span lang="en">On install-firmware.gogoboard.org, choose the firmware in <b>Select firmware</b>. The latest GoGo Board 7 firmware is chosen already.</span><span lang="th">ที่เว็บ install-firmware.gogoboard.org ให้เลือกเฟิร์มแวร์ในช่อง <b>Select firmware</b> ตรงนี้เว็บจะเลือกเฟิร์มแวร์ GoGo Board 7 รุ่นล่าสุดไว้ให้แล้ว</span></li>
+  <li><span lang="en">Put the board in bootloader mode: switch it off, hold down the Boot button, and switch the board on while still holding it. The screen turns solid white. Then let go.</span><span lang="th">ให้บอร์ดเข้าโหมด bootloader ก่อน วิธีคือปิดสวิทช์บอร์ด แล้วกดปุ่ม Boot ค้างไว้ จากนั้นเปิดสวิทช์ทั้งที่ยังกดปุ่มอยู่ พอหน้าจอขึ้นเป็นสีขาวทั้งจอ ก็ปล่อยปุ่มได้</span></li>
+  <li><span lang="en">Press <b>Connect</b>. In the list the browser shows, choose <b>ESP32-S3</b> or <b>USB JTAG/serial debug unit</b>, and press Connect.</span><span lang="th">กด <b>Connect</b> เบราว์เซอร์จะแสดงรายการขึ้นมา ให้เลือก <b>ESP32-S3</b> หรือ <b>USB JTAG/serial debug unit</b> แล้วกด Connect</span></li>
+  <li><span lang="en">Follow the steps on the page until the update has finished.</span><span lang="th">ทำตามขั้นตอนบนหน้าเว็บไปจนอัปเดตเสร็จ</span></li>
+  <li><span lang="en">Switch the board off and on again.</span><span lang="th">ปิดสวิทช์บอร์ดแล้วเปิดใหม่อีกครั้ง</span></li>
+</ol>
+<p lang="en">From then on, the board can be updated the easy way, from the GoGo Code menu.</p>
+<p lang="th">หลังจากนี้ เราก็อัปเดตบอร์ดด้วยวิธีง่าย ๆ จากเมนูของ GoGo Code ได้แล้ว</p>
+
+<h2 id="firmware-4"><span lang="en">Features that need firmware 4.0</span><span lang="th">ความสามารถที่ต้องใช้เฟิร์มแวร์ 4.0</span></h2>
+<p lang="en">A few advanced features need firmware 4.0 or newer:</p>
+<p lang="th">ความสามารถขั้นสูงบางอย่างต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป ได้แก่</p>
+<ul>
+  <li><span lang="en">the Multi port and the Configurable ports, which also need Tasmota on the board's second chip (the ESP32-C3 co-processor);</span><span lang="th">พอร์ตมัลติและพอร์ตที่ตั้งค่าได้ ซึ่งต้องลง Tasmota ไว้บนชิปตัวที่สองของบอร์ด (หน่วยประมวลผลร่วม ESP32-C3) ด้วย</span></li>
+  <li><span lang="en">Vernier sensors, which need the Vernier firmware on that second chip;</span><span lang="th">เซ็นเซอร์ Vernier ซึ่งต้องลงเฟิร์มแวร์ Vernier ไว้บนชิปตัวที่สองนั้น</span></li>
+  <li><span lang="en">the IR Data blocks.</span><span lang="th">บล็อกกลุ่ม IR Data</span></li>
+</ul>
+<p lang="en">See <a href="../hardware/revisions.html#firmware">Revisions and firmware</a> for details.</p>
+<p lang="th">อ่านรายละเอียดได้ที่<a href="../hardware/revisions.html#firmware">รุ่นของบอร์ดและเฟิร์มแวร์</a></p>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Write down the firmware version from the board's Status &amp; Settings screen. Then open Update Firmware in GoGo Code and compare it with "Latest version". Is our board up to date?</span><span lang="th">ลองจดรุ่นเฟิร์มแวร์จากหน้าจอ Status &amp; Settings บนบอร์ดไว้ แล้วเปิด Update Firmware ใน GoGo Code เอามาเทียบกับ "Latest version" ดูว่าบอร์ดของเราใช้รุ่นล่าสุดอยู่หรือเปล่า</span></li>
+  <li><span lang="en">In the Firmware Updater window, click "see what's new" to read what the latest firmware brings.</span><span lang="th">ในหน้าต่าง Firmware Updater ลองคลิก "see what's new" เพื่ออ่านว่าเฟิร์มแวร์รุ่นล่าสุดมีอะไรใหม่บ้าง</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../hardware/power-usb.html#firmware"><span lang="en">Updating the firmware and bootloader mode</span><span lang="th">การอัปเดตเฟิร์มแวร์และโหมด bootloader</span></a></li>
+  <li><a href="../hardware/revisions.html"><span lang="en">Revisions and firmware</span><span lang="th">รุ่นของบอร์ดและเฟิร์มแวร์</span></a></li>
+  <li><a href="../editor/top-bar.html"><span lang="en">The GoGo Code top bar and Menu</span><span lang="th">แถบด้านบนและเมนูของ GoGo Code</span></a></li>
+</ul>
+
+<p class="next"><a href="../start.html"><span lang="en">That's the end of the starter guide. Back to the chapter list ›</span><span lang="th">จบคู่มือเริ่มต้นแล้ว กลับไปที่รายชื่อบท ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

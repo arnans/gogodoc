@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Using the remote in a program · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 15 of the GoGo Board 7 starter guide: a program in which three buttons of an infrared remote make the board beep, turn output 1 on and turn it off, using new infrared?, get infrared and a variable.">
+<meta name="description" content="Chapter 15 of the GoGo Board 7 starter guide: a program in which three buttons of an infrared remote make the board beep, turn output 1 on and turn it off, using new infrared?, get infrared and a variable.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html" aria-current="page"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Using the remote in a program</span><span lang="th">ใช้รีโมตในโปรแกรม</span></span></nav><h1><span lang="en">15. Using the remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></h1>
+<p class="lead" lang="en">In <a href="../start/remote.html">chapter 7</a> we saw that each button on the remote sends its own number. Now our program puts those numbers to work: one button makes the board beep, one turns on the motor, and one turns it off.</p>
+<p class="lead" lang="th">ใน<a href="../start/remote.html">บทที่ 7</a> เราเห็นแล้วว่าปุ่มแต่ละปุ่มบนรีโมตส่งตัวเลขประจำปุ่มออกมา บทนี้เราจะเอาตัวเลขเหล่านั้นมาใช้ในโปรแกรม ให้ปุ่มหนึ่งสั่งบอร์ดส่งเสียงบี๊บ อีกปุ่มสั่งเปิดมอเตอร์ และอีกปุ่มสั่งปิดมอเตอร์</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7 and a USB-C cable, with GoGo Code open and the board connected.</span><span lang="th">บอร์ด GoGo Board 7 กับสาย USB-C โดยเปิด GoGo Code และเชื่อมต่อบอร์ดไว้แล้ว</span></li>
+  <li><span lang="en">An infrared remote of the NEC kind. The board understands NEC remotes only.</span><span lang="th">รีโมตอินฟราเรดแบบ NEC เพราะบอร์ดอ่านสัญญาณได้เฉพาะรีโมตแบบ NEC เท่านั้น</span></li>
+  <li><span lang="en">A DC motor or a small light on output port 1.</span><span lang="th">มอเตอร์กระแสตรงหรือหลอดไฟดวงเล็กต่อไว้ที่พอร์ตเอาต์พุต 1</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/ir-remote.webp" width="663" height="900" alt="A small black infrared remote with number keys and arrow keys" loading="lazy"></div><figcaption><span lang="en">Infrared remote</span><span lang="th">รีโมตอินฟราเรด</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/dc-motors.webp" width="468" height="468" alt="Two yellow DC gear motors with two-pin leads, and two wheels" loading="lazy"></div><figcaption><span lang="en">DC motors with wheels</span><span lang="th">มอเตอร์ DC พร้อมล้อ</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/led-module.webp" width="474" height="800" alt="The purple White LED module with a two-pin socket" loading="lazy"></div><figcaption><span lang="en">LED module</span><span lang="th">โมดูล LED</span></figcaption></figure>
+</div>
+
+<h2 id="numbers"><span lang="en">Step 1: find the numbers of three buttons</span><span lang="th">ขั้นที่ 1: หาตัวเลขของปุ่มสามปุ่ม</span></h2>
+<p lang="en">Each remote has its own numbers. So before we write the program, we find out what our remote sends. Follow <a href="../start/remote.html">chapter 7</a>, choose three buttons, and write their numbers down:</p>
+<p lang="th">รีโมตแต่ละตัวส่งตัวเลขไม่เหมือนกัน ก่อนเขียนโปรแกรม เราจึงต้องรู้ว่ารีโมตของเราส่งตัวเลขอะไรออกมา ให้ทำตาม<a href="../start/remote.html">บทที่ 7</a> โดยเลือกปุ่มมาสามปุ่ม แล้วจดตัวเลขของแต่ละปุ่มลงในตารางนี้</p>
+<table class="ops">
+  <thead><tr><th><span lang="en">Job</span><span lang="th">หน้าที่</span></th><th><span lang="en">Button</span><span lang="th">ปุ่ม</span></th><th><span lang="en">Its number</span><span lang="th">ตัวเลขของปุ่ม</span></th></tr></thead>
+  <tbody>
+    <tr><td><span lang="en">Beep</span><span lang="th">ส่งเสียงบี๊บ</span></td><td>…</td><td>…</td></tr>
+    <tr><td><span lang="en">Motor on</span><span lang="th">เปิดมอเตอร์</span></td><td>…</td><td>…</td></tr>
+    <tr><td><span lang="en">Motor off</span><span lang="th">ปิดมอเตอร์</span></td><td>…</td><td>…</td></tr>
+  </tbody>
+</table>
+<p lang="en">If one of the buttons starts and stops the program on the board, leave it out. It sends code 149, which the board keeps for Run and Stop, so our program never sees it.</p>
+<p lang="th">ถ้ามีปุ่มไหนที่กดแล้วโปรแกรมบนบอร์ดเริ่มหรือหยุดทำงาน ก็อย่าเลือกปุ่มนั้น เพราะปุ่มนั้นส่งรหัส 149 ซึ่งบอร์ดเก็บไว้ใช้สั่ง Run และ Stop โปรแกรมของเราจึงไม่มีทางได้รับรหัสนี้</p>
+
+<h2 id="blocks"><span lang="en">Step 2: the remote blocks</span><span lang="th">ขั้นที่ 2: บล็อกสำหรับรีโมต</span></h2>
+<p lang="en">Two blocks in the <b>IR Control</b> category read the remote.</p>
+<p lang="th">ในหมวด<b>รีโมตคอนโทรล</b> มีบล็อกสองบล็อกที่ใช้อ่านค่าจากรีโมต</p>
+<div class="cards">
+  <a class="card" href="../ir/remote.html"><div class="pic"><img lang="en" src="../img/blocks/b-input__output__storage_new_ir-en.png" width="172" height="48" alt="new infrared?" loading="lazy"><img lang="th" src="../img/blocks/b-input__output__storage_new_ir-th.png" width="188" height="48" alt="มีอินฟราเรดใหม่?" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">new infrared?</span><span lang="th">มีอินฟราเรดใหม่?</span></b><span lang="en">True when a button has been pressed and a new signal has come in.</span><span lang="th">เป็นจริงเมื่อมีคนกดปุ่มและมีสัญญาณใหม่เข้ามา</span></div></a>
+  <a class="card" href="../ir/remote.html#value"><div class="pic"><img lang="en" src="../img/blocks/b-input__output__storage_get_ir-en.png" width="140" height="48" alt="get infrared" loading="lazy"><img lang="th" src="../img/blocks/b-input__output__storage_get_ir-th.png" width="144" height="48" alt="ค่าอินฟราเรด" loading="lazy"></div>
+    <div class="txt"><b><span lang="en">get infrared</span><span lang="th">ค่าอินฟราเรด</span></b><span lang="en">The number of the button that was pressed.</span><span lang="th">ตัวเลขของปุ่มที่กด</span></div></a>
+</div>
+<p lang="en">"get infrared" goes back to 0 half a second after the signal, and reading it sets "new infrared?" back to false. So the program reads the number once, as soon as it arrives, and keeps it in a variable called <b>command</b>. All the checks after that use the same number.</p>
+<p lang="th">หลังได้รับสัญญาณไปครึ่งวินาที “ค่าอินฟราเรด” จะกลับเป็น 0 และพออ่านค่านี้แล้ว “มีอินฟราเรดใหม่?” ก็จะกลับเป็นเท็จ โปรแกรมของเราจึงอ่านตัวเลขแค่ครั้งเดียวทันทีที่สัญญาณเข้ามา แล้วเก็บไว้ในตัวแปรชื่อ <b>command</b> เงื่อนไขทุกข้อหลังจากนั้นก็จะตรวจจากตัวเลขเดียวกันนี้</p>
+
+<h2 id="build"><span lang="en">Step 3: build the program</span><span lang="th">ขั้นที่ 3: ต่อบล็อกกัน</span></h2>
+<ol>
+  <li><span lang="en">Create a variable called <b>command</b>, as in <a href="../start/variables.html">chapter 14</a>.</span><span lang="th">สร้างตัวแปรชื่อ <b>command</b> เหมือนใน<a href="../start/variables.html">บทที่ 14</a></span></li>
+  <li><span lang="en">Inside "to start", put "talk to output" with 1 ticked, then "forever".</span><span lang="th">ในบล็อก “กำหนด start” ให้ใส่บล็อก “สั่งงานเอาต์พุต” แล้วติ๊กช่อง 1 จากนั้นต่อบล็อก “วนซ้ำตลอด” ไว้ข้างใต้</span></li>
+  <li><span lang="en">In "forever", put an "if" with "new infrared?" as its condition.</span><span lang="th">ในบล็อก “วนซ้ำตลอด” ให้ใส่บล็อก “ถ้า” ที่มีเงื่อนไขเป็น “มีอินฟราเรดใหม่?”</span></li>
+  <li><span lang="en">Inside that "if", put "set command to" with "get infrared" in its slot.</span><span lang="th">ในบล็อก “ถ้า” นั้น ให้ใส่บล็อก “กำหนดค่า command เป็น” แล้วนำ “ค่าอินฟราเรด” มาใส่ในช่อง</span></li>
+  <li><span lang="en">Under it, add three more "if" blocks. Each asks "command = …". Type one of the numbers we wrote down in step 1 into its right-hand slot: the first one beeps, the second turns on, the third turns off.</span><span lang="th">ต่อบล็อก “ถ้า” อีกสามบล็อกไว้ข้างใต้ ทุกบล็อกถามว่า “command = …” แล้วพิมพ์ตัวเลขที่เราจดไว้ในขั้นที่ 1 ลงในช่องทางขวา บล็อกละหนึ่งตัว บล็อกแรกไว้สั่งส่งเสียงบี๊บ บล็อกที่สองไว้สั่งเปิด และบล็อกที่สามไว้สั่งปิด</span></li>
+</ol>
+<div class="ex">
+  <div class="pic"><img lang="en" src="../img/blocks/ex-start-remote-program-1-en.png" width="417" height="769" alt="to start: talk to output 1; forever: if new infrared? do: set command to get infrared; if command = (beep button's number) do beep; if command = (on button's number) do turn on; if command = (off button's number) do turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-start-remote-program-1-th.png" width="471" height="769" alt="กำหนด start: สั่งงานเอาต์พุต 1 วนซ้ำตลอด: ถ้า มีอินฟราเรดใหม่? ทำ: กำหนดค่า command เป็น ค่าอินฟราเรด ถ้า command = (ตัวเลขของปุ่มบี๊บ) ทำ ส่งเสียงบี๊บ ถ้า command = (ตัวเลขของปุ่มเปิด) ทำ ให้เปิด ถ้า command = (ตัวเลขของปุ่มปิด) ทำ ให้ปิด" loading="lazy"></div>
+  <div>
+    <h3><span lang="en">A remote for the motor</span><span lang="th">ใช้รีโมตสั่งมอเตอร์</span></h3>
+    <p lang="en"><b>The empty slots are for our own remote.</b> Every remote sends its own numbers, so type in the ones we found in step 1.</p>
+    <p lang="th"><b>ช่องว่างในตัวอย่างนี้เว้นไว้ให้ใส่ตัวเลขของรีโมตเราเอง</b> รีโมตแต่ละตัวส่งตัวเลขไม่เหมือนกัน เราจึงต้องพิมพ์ตัวเลขที่หาได้ในขั้นที่ 1 ลงไปเอง</p>
+    <p lang="en">Download and Run, then point the remote at the infrared receiver, below the screen on the left. The first button beeps, the second turns output 1 on, and the third turns it off.</p>
+    <p lang="th">ดาวน์โหลดแล้วกดรัน จากนั้นหันรีโมตไปทางตัวรับอินฟราเรดที่อยู่ใต้หน้าจอทางซ้าย พอกดปุ่มแรก บอร์ดจะส่งเสียงบี๊บ ปุ่มที่สองจะเปิดเอาต์พุต 1 และปุ่มที่สามจะปิด</p>
+  </div>
+</div>
+<p lang="en">Hold the beep button down and the board beeps again and again: a remote sends the number over and over while a button is held. For a single beep, press and let go.</p>
+<p lang="th">ถ้ากดปุ่มบี๊บค้างไว้ บอร์ดจะส่งเสียงบี๊บซ้ำไปเรื่อย ๆ เพราะระหว่างที่กดปุ่มค้าง รีโมตจะส่งตัวเลขเดิมออกมาซ้ำ ๆ ถ้าอยากให้ดังครั้งเดียว ก็กดแล้วปล่อยเลย</p>
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+set command 0
+  output1,
+  forever
+  [
+    _if newir?
+    [
+      set command (ir ) 
+      _if ( command =  )
+      [
+        beep
+      ]
+      _if ( command =  )
+      [
+        on
+      ]
+      _if ( command =  )
+      [
+        off
+      ]
+    ]
+   ]
+end</code></pre></details>
+<p lang="en">In the code, "new infrared?" is <code>newir?</code> and "get infrared" is <code>ir</code>.</p>
+<p lang="th">ในโค้ด “มีอินฟราเรดใหม่?” เขียนว่า <code>newir?</code> และ “ค่าอินฟราเรด” เขียนว่า <code>ir</code></p>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Nothing happens? Put "show number" with command inside the first "if", and check that the screen shows the numbers we used.</span><span lang="th">กดแล้วไม่มีอะไรเกิดขึ้นใช่ไหม ลองใส่บล็อก “แสดงตัวเลข” ไว้ในบล็อก “ถ้า” บล็อกแรก โดยใส่ command ลงในช่อง แล้วดูว่าตัวเลขที่ขึ้นบนหน้าจอตรงกับตัวเลขที่เราใส่ไว้ในโปรแกรมหรือเปล่า</span></li>
+  <li><span lang="en">Add a fourth button that reverses the motor, with "reverse direction" from <b>Output</b>.</span><span lang="th">ลองเพิ่มปุ่มที่สี่ไว้สั่งให้มอเตอร์หมุนกลับทิศ โดยใช้บล็อก “กลับทิศ” จากหมวด<b>เอาต์พุต</b></span></li>
+  <li><span lang="en">Turn the three "if" blocks into one, with "else if" parts added with the + button (<a href="../logic/if.html#else">how</a>).</span><span lang="th">ลองรวมบล็อก “ถ้า” ทั้งสามเป็นบล็อกเดียว โดยกดปุ่ม + เพื่อเพิ่มส่วน “นอกเหนือจากนี้ ถ้า” (<a href="../logic/if.html#else">ดูวิธี</a>)</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../ir/remote.html"><span lang="en">new infrared? and get infrared</span><span lang="th">มีอินฟราเรดใหม่? และ ค่าอินฟราเรด</span></a></li>
+  <li><a href="../ir.html"><span lang="en">All IR Control blocks, and where the receiver is</span><span lang="th">บล็อกรีโมตคอนโทรลทั้งหมด และตำแหน่งของตัวรับอินฟราเรด</span></a></li>
+  <li><a href="../logic/if.html"><span lang="en">if do, else and else if</span><span lang="th">ถ้า ทำ นอกเหนือจากนี้ และนอกเหนือจากนี้ ถ้า</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/firmware.html"><span lang="en">Next: 16. Updating the firmware ›</span><span lang="th">บทต่อไป: 16. อัปเดตเฟิร์มแวร์ ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

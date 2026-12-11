@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensors · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 3 of the GoGo Board 7 starter guide: plug a sensor into a sensor port, watch its reading live on the Input card and the board's Inputs screen, try the built-in sensors, and meet the sensors of the GoGo Sensor Set 7C.">
+<meta name="description" content="Chapter 3 of the GoGo Board 7 starter guide: plug a sensor into a sensor port, watch its reading live on the Input card and the board's Inputs screen, try the built-in sensors, and meet the sensors of the GoGo Sensor Set 7C.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html" aria-current="page"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Sensors</span><span lang="th">เซ็นเซอร์</span></span></nav><h1><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></h1>
+<p class="lead" lang="en">Sensors let the board sense the world around it: light, touch, a turn of a knob, how the board is tilted. In this chapter we plug a sensor in and watch its reading change as we play with it. We don't need a program for this: GoGo Code shows the readings live.</p>
+<p class="lead" lang="th">เซ็นเซอร์ช่วยให้บอร์ดรับรู้สิ่งที่เกิดขึ้นรอบตัวได้ อย่างแสง การแตะ การหมุนปุ่ม หรือบอร์ดเอียงไปทางไหน ในบทนี้เราจะเสียบเซ็นเซอร์ แล้วลองเล่นกับเซ็นเซอร์ไปพร้อมกับดูค่าที่อ่านได้เปลี่ยนไป บทนี้ยังไม่ต้องเขียนโปรแกรม เพราะ GoGo Code แสดงค่าให้ดูแบบสด ๆ อยู่แล้ว</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">The GoGo Board 7 and its USB-C cable, connected to GoGo Code as in <a href="../start/connect.html">chapter 2</a>.</span><span lang="th">บอร์ด GoGo Board 7 กับสาย USB-C โดยเสียบสายและเชื่อมต่อบอร์ดกับ GoGo Code ไว้แล้วตาม<a href="../start/connect.html">บทที่ 2</a></span></li>
+  <li><span lang="en">A sensor with a cable, for example a limit switch or the light sensor from the GoGo Sensor Set 7C. No sensor yet? We can still try the sensors built into the board.</span><span lang="th">เซ็นเซอร์หนึ่งตัวพร้อมสาย เช่น ลิมิตสวิทช์ หรือเซ็นเซอร์แสงจากชุด GoGo Sensor Set 7C ถ้ายังไม่มีเซ็นเซอร์ ก็ลองใช้เซ็นเซอร์ที่ติดมากับบอร์ดไปก่อนได้</span></li>
+</ul>
+<div class="parts">
+  <figure><div class="pic"><img src="../img/parts/limit-switch.webp" width="900" height="614" alt="The purple Limit Switch module with a Grove socket" loading="lazy"></div><figcaption><span lang="en">Limit switch</span><span lang="th">ลิมิตสวิทช์</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/light-sensor.webp" width="732" height="724" alt="The purple Luminosity light sensor module with a Grove socket" loading="lazy"></div><figcaption><span lang="en">Light sensor</span><span lang="th">เซ็นเซอร์แสง</span></figcaption></figure>
+  <figure><div class="pic"><img src="../img/parts/grove-cable.webp" width="793" height="713" alt="A four-wire Grove cable with a plug on each end" loading="lazy"></div><figcaption><span lang="en">Sensor cable (Grove)</span><span lang="th">สายต่อเซ็นเซอร์ (Grove)</span></figcaption></figure>
+</div>
+
+<h2 id="ports"><span lang="en">Where sensors plug in</span><span lang="th">เสียบเซ็นเซอร์ตรงไหน</span></h2>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="GoGo Board 7 with sensor port 1 and the built-in sensors numbered">
+    <a class="mk" href="#try" style="left:35.7%;top:94%" aria-label="1">1</a>
+    <a class="mk" href="#built-in" style="left:68%;top:75.2%" aria-label="2">2</a>
+    <a class="mk" href="#built-in" style="left:52%;top:75.7%" aria-label="3">3</a>
+    <a class="mk" href="#built-in" style="left:77.9%;top:91.4%" aria-label="4">4</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Sensor port 1</span><span lang="th">พอร์ตเซ็นเซอร์ 1</span></b><span lang="en">The first of the four white ports marked Inputs. Ports 2, 3 and 4 follow to the right.</span><span lang="th">เป็นพอร์ตแรกของพอร์ตสีขาว 4 พอร์ตที่เขียนว่า Inputs ถัดไปทางขวาเป็นพอร์ต 2, 3 และ 4</span></div></li>
+    <li><div><b><span lang="en">Light and proximity sensor</span><span lang="th">เซ็นเซอร์แสงและระยะใกล้</span></b><span lang="en">Built in, next to the hand and sun pictures.</span><span lang="th">ติดมากับบอร์ด อยู่ข้างรูปมือและรูปดวงอาทิตย์</span></div></li>
+    <li><div><b><span lang="en">Motion sensor</span><span lang="th">เซ็นเซอร์การเคลื่อนไหว</span></b><span lang="en">Built in, under the X, Y, Z arrows.</span><span lang="th">ติดมากับบอร์ด อยู่ใต้ลูกศร X, Y, Z</span></div></li>
+    <li><div><b><span lang="en">Temperature and humidity sensor</span><span lang="th">เซ็นเซอร์อุณหภูมิและความชื้น</span></b><span lang="en">Built in, in the bottom-right corner.</span><span lang="th">ติดมากับบอร์ด อยู่ที่มุมขวาล่าง</span></div></li>
+  </ol>
+</div>
+<p lang="en">The board has four sensor ports, numbered 1 to 4 from the left. Each one gives the sensor its power and reads the sensor's signal as a number from <b>0 to 1023</b>. An empty port reads 0.</p>
+<p lang="th">บอร์ดมีพอร์ตเซ็นเซอร์ 4 พอร์ต เรียงหมายเลข 1 ถึง 4 จากซ้ายไปขวา แต่ละพอร์ตจ่ายไฟให้เซ็นเซอร์ แล้วอ่านสัญญาณจากเซ็นเซอร์ออกมาเป็นตัวเลขตั้งแต่ <b>0 ถึง 1023</b> ถ้าพอร์ตไหนไม่ได้เสียบอะไรไว้ ก็จะอ่านได้ 0</p>
+<p lang="en">These numbers are not units like °C or lux. They only say "more" or "less", so the best way to know a sensor is to watch its numbers while we change what it senses.</p>
+<p lang="th">ตัวเลขเหล่านี้ไม่มีหน่วยอย่าง °C หรือลักซ์ บอกได้แค่ว่ามากหรือน้อย ถ้าอยากรู้จักเซ็นเซอร์ตัวไหน วิธีที่ดีที่สุดจึงเป็นการลองเปลี่ยนสิ่งที่เซ็นเซอร์วัด แล้วดูตัวเลขไปพร้อมกัน</p>
+
+<h2 id="try"><span lang="en">Watch a sensor live</span><span lang="th">ดูค่าเซ็นเซอร์แบบสด ๆ</span></h2>
+<ol>
+  <li><span lang="en">Plug the sensor into <b>sensor port 1</b> with its cable.</span><span lang="th">ต่อสายจากเซ็นเซอร์เข้าที่<b>พอร์ตเซ็นเซอร์ 1</b></span></li>
+  <li><span lang="en">In GoGo Code, find the <b>Input</b> card. Click its icon in the narrow strip at the far left if it is out of sight.</span><span lang="th">ใน GoGo Code ให้หา<b>การ์ดอินพุต</b> ถ้ามองไม่เห็น ให้คลิกไอคอนของการ์ดนี้ในแถบแคบ ๆ ทางซ้ายสุด</span></li>
+  <li><span lang="en">Look at bar 1. Now cover the light sensor with a hand, or press the switch, and let go again. The bar and its number move at once.</span><span lang="th">ดูที่แท่งกราฟหมายเลข 1 จากนั้นลองเอามือบังเซ็นเซอร์แสงหรือกดสวิทช์ แล้วปล่อยออก แท่งกราฟและตัวเลขจะขยับตามทันที</span></li>
+  <li><span lang="en">Write down the reading in both situations, for example covered and uncovered, or pressed and released. We will use these numbers when we write programs.</span><span lang="th">จดค่าที่อ่านได้ไว้ทั้งสองแบบ เช่น ตอนบังกับตอนไม่บัง หรือตอนกดกับตอนปล่อย เพราะเราจะได้ใช้ตัวเลขเหล่านี้ตอนเขียนโปรแกรม</span></li>
+</ol>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-input-en.png" width="331" alt="Input card with four bars: 612, 0, 1023 and 280"><img class="ui" lang="th" src="../img/editor/card-input-th.png" width="331" alt="การ์ดอินพุตที่มีแท่งกราฟ 4 แท่ง ค่า 612, 0, 1023 และ 280"></figure>
+  <div>
+    <p lang="en">The Input card has one bar for each sensor port. The colour of a bar tells us roughly where the reading is:</p>
+    <p lang="th">การ์ดอินพุตมีแท่งกราฟพอร์ตละหนึ่งแท่ง สีของแท่งบอกคร่าว ๆ ว่าค่าที่อ่านได้อยู่ช่วงไหน</p>
+    <ul>
+      <li><span lang="en"><b>green</b> below 300,</span><span lang="th"><b>สีเขียว</b> ต่ำกว่า 300</span></li>
+      <li><span lang="en"><b>yellow</b> from 300 to 700,</span><span lang="th"><b>สีเหลือง</b> ตั้งแต่ 300 ถึง 700</span></li>
+      <li><span lang="en"><b>red</b> above 700.</span><span lang="th"><b>สีแดง</b> มากกว่า 700</span></li>
+    </ul>
+    <p lang="en">The same three colours are in a Sensing block, "sensor 1 is Green ?", so what we see on the card is what that block will see.</p>
+    <p lang="th">บล็อก “เซ็นเซอร์ 1 เป็น สีเขียว ?” ในหมวดเซ็นเซอร์ก็ใช้สามสีนี้เหมือนกัน เห็นสีไหนบนการ์ด บล็อกนั้นก็จะได้สีเดียวกัน</p>
+  </div>
+</div>
+<p lang="en">The board can show the same readings by itself. Use the joystick to go to the board's <b>Inputs</b> screen: it shows ports 1 to 4 without the computer. <a href="../start/screen.html">Chapter 6</a> tours the board's screens.</p>
+<p lang="th">ตัวบอร์ดเองก็แสดงค่าเหล่านี้ได้ แค่ใช้จอยสติกเลื่อนไปที่หน้าจอ <b>Inputs</b> บนบอร์ด ก็จะเห็นค่าของพอร์ต 1 ถึง 4 โดยไม่ต้องต่อคอมพิวเตอร์ แล้วเราจะไปดูหน้าจอต่าง ๆ ของบอร์ดกันใน<a href="../start/screen.html">บทที่ 6</a></p>
+
+<h2 id="built-in"><span lang="en">The sensors built into the board</span><span lang="th">เซ็นเซอร์ที่ติดมากับบอร์ด</span></h2>
+<div class="uirow">
+  <figure><img class="ui" lang="en" src="../img/editor/card-builtin_sensor-en.png" width="331" alt="Built-in Sensor card with motion, temperature, humidity, proximity, illuminance, loudness, acceleration and IR code"><img class="ui" lang="th" src="../img/editor/card-builtin_sensor-th.png" width="331" alt="การ์ด Built-in Sensor ที่แสดงการเคลื่อนไหว อุณหภูมิ ความชื้น ระยะใกล้ แสง ความดังของเสียง ความเร่ง และรหัสอินฟราเรด"></figure>
+  <div>
+    <p lang="en">The GoGo Board 7 also has sensors of its own, so nothing needs plugging in. The <b>Built-in Sensor</b> card shows them all. Unlike the sensor ports, most of them give real units: degrees Celsius, percent humidity, lux.</p>
+    <p lang="th">GoGo Board 7 ยังมีเซ็นเซอร์ติดมากับบอร์ดด้วย ใช้ได้เลยโดยไม่ต้องเสียบอะไรเพิ่ม และดูค่าของเซ็นเซอร์ทั้งหมดนี้ได้ในการ์ด <b>Built-in Sensor</b> เซ็นเซอร์เหล่านี้ต่างจากพอร์ตเซ็นเซอร์ตรงที่ค่าส่วนใหญ่มีหน่วยจริง คือองศาเซลเซียส เปอร์เซ็นต์ความชื้น และลักซ์</p>
+    <p lang="en">Try these and watch the card:</p>
+    <p lang="th">ลองทำตามนี้ แล้วดูว่าค่าบนการ์ดเปลี่ยนไปอย่างไร</p>
+    <ul>
+      <li><span lang="en">Tilt the board, turn it face down, or give it a gentle shake: <b>Board Motion &amp; Orientation</b> changes.</span><span lang="th">เอียงบอร์ด คว่ำบอร์ด หรือเขย่าเบา ๆ แล้วค่า <b>Board Motion &amp; Orientation</b> จะเปลี่ยนไป</span></li>
+      <li><span lang="en">Cover the light sensor with a finger: <b>Illuminance</b> drops. Hold a hand close above it: <b>Proximity</b> rises.</span><span lang="th">พอเอานิ้วบังเซ็นเซอร์แสง ค่า <b>Illuminance</b> จะลดลง และถ้ายกมือมาไว้เหนือเซ็นเซอร์ใกล้ ๆ ค่า <b>Proximity</b> จะเพิ่มขึ้น</span></li>
+      <li><span lang="en">Breathe gently on the bottom-right corner: <b>Humidity</b> goes up.</span><span lang="th">เป่าลมหายใจเบา ๆ ใส่มุมขวาล่างของบอร์ด แล้วค่า <b>Humidity</b> จะสูงขึ้น</span></li>
+    </ul>
+  </div>
+</div>
+<p lang="en">The last box on the card, the IR code, is for a remote control. We meet it in <a href="../start/remote.html">chapter 7</a>.</p>
+<p lang="th">ส่วนช่องสุดท้ายบนการ์ดเป็นรหัสอินฟราเรดที่ใช้กับรีโมตคอนโทรล ซึ่งเราจะได้รู้จักกันใน<a href="../start/remote.html">บทที่ 7</a></p>
+
+<h2 id="sensor-set"><span lang="en">The GoGo Sensor Set 7C</span><span lang="th">ชุดเซ็นเซอร์ GoGo Sensor Set 7C</span></h2>
+<p lang="en">The Sensor Set is one panel of small modules that break apart by hand. Each sensor connects to a sensor port with a cable.</p>
+<p lang="th">ชุด Sensor Set เป็นแผงแผ่นเดียวที่มีโมดูลเล็ก ๆ อยู่หลายตัว ใช้มือหักแยกออกเป็นชิ้น ๆ ได้ แล้วใช้สายต่อเซ็นเซอร์แต่ละตัวเข้ากับพอร์ตเซ็นเซอร์</p>
+<figure style="margin:16px 0"><img src="../img/board/sensor-set-7c-diagram.webp" width="1999" height="1051" alt="GoGo Sensor Set 7C panel with each module labelled"></figure>
+<dl class="vals">
+  <dt><span lang="en">Limit switches</span><span lang="th">ลิมิตสวิทช์</span></dt>
+  <dd><span lang="en">A switch reads high, about 1023, while it is pressed, and near 0 when it is let go. Limit switches are good for noticing when a robot bumps into a wall or when a part reaches the end of its travel. A push button works the same way.</span><span lang="th">ตอนกดสวิทช์ค้างไว้ จะอ่านได้ค่าสูงประมาณ 1023 พอปล่อยก็จะได้ค่าใกล้ 0 ลิมิตสวิทช์เหมาะกับงานที่ต้องรู้ว่าหุ่นยนต์ชนกำแพงหรือยัง หรือชิ้นส่วนเลื่อนไปจนสุดทางแล้วหรือยัง ส่วนปุ่มกดก็ให้ค่าแบบเดียวกัน</span></dd>
+  <dt><span lang="en">Light sensor (Luminosity)</span><span lang="th">เซ็นเซอร์แสง (Luminosity)</span></dt>
+  <dd><span lang="en">Its reading changes with the amount of light it gets. Cover it, then shine a torch on it, and note which way the number goes.</span><span lang="th">ค่าที่อ่านได้จะเปลี่ยนตามปริมาณแสงที่เซ็นเซอร์ได้รับ ลองเอามือบังดูก่อน แล้วส่องไฟฉายใส่ จากนั้นจดไว้ว่าตัวเลขขึ้นหรือลง</span></dd>
+  <dt><span lang="en">IR proximity sensors</span><span lang="th">เซ็นเซอร์ IR ระยะใกล้</span></dt>
+  <dd><span lang="en">The sensor sends out infrared light and measures how much bounces back, so its reading changes as an object comes close. Colour matters too: a black surface reflects less than a white one at the same distance, so this sensor can also tell dark from light, for example to follow a black line.</span><span lang="th">เซ็นเซอร์นี้ปล่อยแสงอินฟราเรดออกไป แล้ววัดว่ามีแสงสะท้อนกลับมามากแค่ไหน ค่าที่อ่านได้จึงเปลี่ยนไปเมื่อมีวัตถุเข้ามาใกล้ สีของวัตถุก็มีผลด้วย เพราะที่ระยะเท่ากัน พื้นสีดำจะสะท้อนแสงกลับมาน้อยกว่าพื้นสีขาว เราจึงใช้เซ็นเซอร์นี้แยกสีเข้มกับสีอ่อนได้ เช่น ใช้ให้หุ่นยนต์เดินตามเส้นสีดำ</span></dd>
+  <dt><span lang="en">Knob (potentiometer)</span><span lang="th">ปุ่มหมุน (โพเทนชิโอมิเตอร์)</span></dt>
+  <dd><span lang="en">Turning the knob moves the reading up or down. Handy for setting a speed or a level by hand.</span><span lang="th">พอหมุนปุ่ม ค่าที่อ่านได้ก็จะเพิ่มขึ้นหรือลดลง เหมาะกับงานที่ต้องปรับความเร็วหรือระดับต่าง ๆ ด้วยมือ</span></dd>
+  <dt><span lang="en">Joystick</span><span lang="th">จอยสติก</span></dt>
+  <dd><span lang="en">A five-way joystick on one sensor port. Push it each way, and press it, while watching the Input card, and write down the reading for each direction. A game controller only needs those numbers.</span><span lang="th">เป็นจอยสติก 5 ทิศทางที่ใช้พอร์ตเซ็นเซอร์แค่พอร์ตเดียว ลองโยกไปทีละทิศและกดลง ไปพร้อมกับดูการ์ดอินพุต แล้วจดค่าของแต่ละทิศไว้ แค่มีตัวเลขเหล่านี้ เราก็ทำจอยเล่นเกมได้แล้ว</span></dd>
+  <dt><span lang="en">Rain sensor</span><span lang="th">เซ็นเซอร์น้ำฝน</span></dt>
+  <dd><span lang="en">Water on its metal tracks changes the reading. To catch rain, turn the tracks up towards the sky, and keep the connector dry.</span><span lang="th">เมื่อมีน้ำเกาะบนลายโลหะของเซ็นเซอร์ ค่าที่อ่านได้จะเปลี่ยนไป ถ้าจะใช้ตรวจฝน ให้หงายด้านที่มีลายโลหะขึ้นรับฝน และระวังอย่าให้ขั้วต่อเปียกน้ำ</span></dd>
+  <dt><span lang="en">Temperature and humidity module</span><span lang="th">โมดูลวัดอุณหภูมิและความชื้น</span></dt>
+  <dd><span lang="en">This one is a digital sensor, so it goes in the purple <b>Multi</b> port rather than a sensor port, and the Multi Port card shows its readings. See <a href="../advanced/multi-configurable.html">Multi &amp; Configurable</a>.</span><span lang="th">โมดูลนี้เป็นเซ็นเซอร์แบบดิจิทัล จึงต้องเสียบที่พอร์ต <b>Multi</b> สีม่วงแทนพอร์ตเซ็นเซอร์ และดูค่าได้จากการ์ดพอร์ตมัลติ อ่านเพิ่มได้ที่หน้า<a href="../advanced/multi-configurable.html">มัลติและพอร์ตที่ตั้งค่าได้</a></span></dd>
+  <dt><span lang="en">Adapters</span><span lang="th">ตัวแปลงสาย</span></dt>
+  <dd><span lang="en">Extensions make a cable longer. The Grove to Terminal Block adapter has screw terminals, for sensors that come with bare wires.</span><span lang="th">ตัวต่อขยาย (Extension) ใช้ต่อสายให้ยาวขึ้น ส่วนตัวแปลง Grove to Terminal Block มีขั้วต่อแบบขันสกรู ใช้กับเซ็นเซอร์ที่ปลายสายเป็นสายเปลือย</span></dd>
+</dl>
+<p lang="en">The sensor ports use Grove connectors, the same kind as on the Sensor Set. The LEDs and the servo adapter on the panel are for outputs: we use them in the next chapter.</p>
+<p lang="th">พอร์ตเซ็นเซอร์ใช้ขั้วต่อ Grove ชนิดเดียวกับที่อยู่ในชุด Sensor Set ส่วน LED และตัวแปลงสายเซอร์โวบนแผงเป็นของฝั่งเอาต์พุต ซึ่งเราจะได้ใช้กันในบทถัดไป</p>
+<div class="note">
+  <p lang="en"><b>Sunlight and infrared.</b> The IR proximity sensor sees infrared light from other sources too. Sunlight, some lamps and other infrared lights can upset its readings. If the numbers jump around, shade the sensor or move away from the window.</p>
+  <p lang="th"><b>แสงแดดกับอินฟราเรด</b> เซ็นเซอร์ IR ระยะใกล้รับแสงอินฟราเรดจากแหล่งอื่นได้ด้วย ค่าที่อ่านได้จึงอาจเพี้ยนไปเพราะแสงแดด หลอดไฟบางชนิด หรือแสงอินฟราเรดอื่น ๆ ถ้าตัวเลขกระโดดไปมา ให้ลองบังแดดให้เซ็นเซอร์ หรือย้ายให้ห่างจากหน้าต่าง</p>
+</div>
+
+<h2 id="block"><span lang="en">Coming up: the sensor block</span><span lang="th">บล็อกที่จะได้ใช้ต่อไป</span></h2>
+<p lang="en">In our programs, the <b>sensor</b> block gives the same number that we see on the Input card. We start using it in <a href="../start/decisions.html">chapter 12</a>.</p>
+<p lang="th">เวลาเขียนโปรแกรม บล็อก<b>เซ็นเซอร์</b>จะให้ตัวเลขเดียวกับที่เราเห็นบนการ์ดอินพุต และเราจะเริ่มใช้บล็อกนี้กันใน<a href="../start/decisions.html">บทที่ 12</a></p>
+<div class="pic"><img lang="en" src="../img/blocks/sensor-en.png" width="152" height="48" alt="sensor 1" loading="lazy"><img lang="th" src="../img/blocks/sensor-th.png" width="162" height="48" alt="เซ็นเซอร์ 1" loading="lazy"></div>
+
+<h2 id="try-this"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Find the reading of the light sensor in a dark spot and in bright light. Write both down, then the number halfway between them. That middle number is how a program will tell "dark" from "bright".</span><span lang="th">ลองอ่านค่าเซ็นเซอร์แสงทั้งตอนอยู่ในที่มืดและตอนอยู่ในที่สว่าง จดไว้ทั้งสองค่า แล้วหาตัวเลขที่อยู่กึ่งกลางระหว่างสองค่านั้น ตัวเลขนี้แหละที่โปรแกรมจะใช้แยกว่ามืดหรือสว่าง</span></li>
+  <li><span lang="en">Plug two sensors in at once, in ports 1 and 2, and check that each bar answers only to its own sensor.</span><span lang="th">ลองเสียบเซ็นเซอร์สองตัวพร้อมกันที่พอร์ต 1 และ 2 แล้วสังเกตดูว่าแท่งกราฟแต่ละแท่งขยับตามเซ็นเซอร์ของตัวเองเท่านั้นหรือเปล่า</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul class="see">
+  <li><a href="../sensing.html"><span lang="en">Sensing: all the sensor blocks and the built-in sensors</span><span lang="th">หมวดเซ็นเซอร์: บล็อกเซ็นเซอร์ทั้งหมดและเซ็นเซอร์บนบอร์ด</span></a></li>
+  <li><a href="../sensing/sensor.html"><span lang="en">The sensor block, and choosing a threshold</span><span lang="th">บล็อกเซ็นเซอร์ และการเลือกค่าเกณฑ์</span></a></li>
+  <li><a href="../hardware/ports.html#inputs"><span lang="en">Sensor inputs 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></a></li>
+  <li><a href="../editor/cards.html#input"><span lang="en">The Cards in GoGo Code</span><span lang="th">การ์ดใน GoGo Code</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/outputs.html"><span lang="en">Next: 4. Motors and output ports ›</span><span lang="th">บทต่อไป: 4. มอเตอร์และพอร์ตเอาต์พุต ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

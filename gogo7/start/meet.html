@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet the GoGo Board 7 · GoGo Board 7</title>
+<meta name="claude:search" content="Chapter 1 of the GoGo Board 7 starter guide: what the GoGo Board is for, a first look at its ports, screen and built-in sensors, and GoGo Code, the browser editor we use to test and program it.">
+<meta name="description" content="Chapter 1 of the GoGo Board 7 starter guide: what the GoGo Board is for, a first look at its ports, screen and built-in sensors, and GoGo Code, the browser editor we use to test and program it.">
+<script>{let l='en';try{l=localStorage.getItem('gogo7-docs-lang')||(/^th/i.test(navigator.language)?'th':'en')}catch(e){}document.documentElement.dataset.lang=l;document.documentElement.lang=l}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="../css/docs.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14l8 13-8 13H9L1 16z" fill="#ffd84a"/><path d="M11 8h10l5 8-5 8H11l-5-8z" fill="#7f0959"/><rect x="12" y="12" width="8" height="8" rx="1.5" fill="#fff"/></svg><span>GoGo Board 7 <small><span lang="en">Docs</span><span lang="th">คู่มือ</span></small></span></a>
+  <nav aria-label="Site">
+    <a href="../hardware.html"><span lang="en">The board</span><span lang="th">บอร์ด</span></a>
+    <a href="../editor.html">GoGo Code</a>
+    <a href="../index.html#categories"><span lang="en">Blocks</span><span lang="th">บล็อก</span></a>
+    <a class="code" href="https://code.gogoboard.org/"><span lang="en">Open GoGo Code</span><span lang="th">เปิด GoGo Code</span> <i class="fa fa-external-link" aria-hidden="true"></i></a>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  </nav>
+</header>
+<div class="doc" style="--cat:#7f0959"><nav class="side" aria-label="Contents">
+<p class="grp"><span lang="en">Start here</span><span lang="th">เริ่มต้น</span></p><ul><li><a href="../start.html" style="--c:#7f0959"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><ul><li><a href="../start/meet.html" aria-current="page"><span lang="en">1. Meet the board</span><span lang="th">1. รู้จักบอร์ด</span></a></li><li><a href="../start/connect.html"><span lang="en">2. Connect and test</span><span lang="th">2. เชื่อมต่อและทดสอบ</span></a></li><li><a href="../start/sensors.html"><span lang="en">3. Sensors</span><span lang="th">3. เซ็นเซอร์</span></a></li><li><a href="../start/outputs.html"><span lang="en">4. Motors and outputs</span><span lang="th">4. มอเตอร์และเอาต์พุต</span></a></li><li><a href="../start/power.html"><span lang="en">5. Power and limits</span><span lang="th">5. ไฟเลี้ยงและขีดจำกัด</span></a></li><li><a href="../start/screen.html"><span lang="en">6. The screen</span><span lang="th">6. หน้าจอบนบอร์ด</span></a></li><li><a href="../start/remote.html"><span lang="en">7. The remote control</span><span lang="th">7. รีโมตคอนโทรล</span></a></li><li><a href="../start/first-program.html"><span lang="en">8. Our first program</span><span lang="th">8. โปรแกรมแรก</span></a></li><li><a href="../start/procedures.html"><span lang="en">9. Procedures</span><span lang="th">9. โพรซีเยอร์</span></a></li><li><a href="../start/motor-program.html"><span lang="en">10. DC motor programs</span><span lang="th">10. โปรแกรมมอเตอร์ DC</span></a></li><li><a href="../start/servo-program.html"><span lang="en">11. Servo programs</span><span lang="th">11. โปรแกรมเซอร์โว</span></a></li><li><a href="../start/decisions.html"><span lang="en">12. Making decisions</span><span lang="th">12. ให้โปรแกรมตัดสินใจ</span></a></li><li><a href="../start/screen-program.html"><span lang="en">13. Programming the screen</span><span lang="th">13. เขียนโปรแกรมแสดงผลบนหน้าจอ</span></a></li><li><a href="../start/variables.html"><span lang="en">14. Variables</span><span lang="th">14. ตัวแปร</span></a></li><li><a href="../start/remote-program.html"><span lang="en">15. The remote in a program</span><span lang="th">15. ใช้รีโมตในโปรแกรม</span></a></li><li><a href="../start/firmware.html"><span lang="en">16. Update the firmware</span><span lang="th">16. อัปเดตเฟิร์มแวร์</span></a></li></ul></li><li><a href="../hardware.html" style="--c:#7f0959"><span lang="en">The board</span><span lang="th">บอร์ด</span></a></li><li><a href="../editor.html" style="--c:#418bd2">GoGo Code</a></li></ul>
+<p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../start.html"><span lang="en">Starter guide</span><span lang="th">คู่มือเริ่มต้น</span></a><span aria-hidden="true">›</span><span><span lang="en">Meet the GoGo Board 7</span><span lang="th">รู้จัก GoGo Board 7</span></span></nav><h1><span lang="en">1. Meet the GoGo Board 7</span><span lang="th">1. รู้จัก GoGo Board 7</span></h1>
+<p class="lead" lang="en">Before we plug anything in, let's get to know the board: what it is for, where things are on it, and the program we use to talk to it.</p>
+<p class="lead" lang="th">ก่อนจะเสียบอะไรเข้ากับบอร์ด เรามาทำความรู้จักบอร์ดกันก่อนดีกว่า ว่ามีไว้ทำอะไร แต่ละส่วนอยู่ตรงไหน และเราใช้โปรแกรมอะไรคุยกับบอร์ด</p>
+
+<h2 id="need"><span lang="en">What you need</span><span lang="th">สิ่งที่ต้องเตรียม</span></h2>
+<ul>
+  <li><span lang="en">A GoGo Board 7. Nothing needs to be plugged in yet.</span><span lang="th">บอร์ด GoGo Board 7 หนึ่งตัว บทนี้ยังไม่ต้องเสียบอะไรเลย</span></li>
+</ul>
+
+<h2 id="what"><span lang="en">What is the GoGo Board?</span><span lang="th">GoGo Board คืออะไร</span></h2>
+<p lang="en">The GoGo Board is a small computer that we program. It reads sensors, such as light, temperature or a button, and it controls motors, lights and other things that move or make a change. With it we can build our own inventions: a fan that turns on when the room gets warm, a robot that follows a line, a weather station.</p>
+<p lang="th">GoGo Board เป็นคอมพิวเตอร์ตัวเล็ก ๆ ที่เราเขียนโปรแกรมสั่งงานได้ บอร์ดอ่านค่าจากเซ็นเซอร์ เช่น แสง อุณหภูมิ หรือปุ่มกด แล้วสั่งให้มอเตอร์ ไฟ หรืออุปกรณ์อื่น ๆ ขยับหรือทำงานได้ เราจึงใช้บอร์ดนี้สร้างสิ่งประดิษฐ์ของเราเองได้ เช่น พัดลมที่เปิดเองเมื่อห้องเริ่มร้อน หุ่นยนต์เดินตามเส้น หรือสถานีตรวจอากาศ</p>
+<p lang="en">It is made for learners from about 10 to 18 years old, and for anyone new to electronics. The idea is to spend our time on the invention, not on the wiring. To light an LED, we plug an LED module into a port and start programming. There is no circuit to build on a breadboard first. Programming works the same way: we snap blocks together in GoGo Code.</p>
+<p lang="th">บอร์ดนี้ทำมาสำหรับผู้เรียนอายุประมาณ 10 ถึง 18 ปี และใครก็ตามที่เพิ่งเริ่มหัดอิเล็กทรอนิกส์ ตั้งใจให้เราได้ใช้เวลาไปกับตัวสิ่งประดิษฐ์ ไม่ใช่หมดเวลาไปกับการต่อวงจร เช่น ถ้าอยากให้ LED ติด เราก็แค่เสียบโมดูล LED เข้ากับพอร์ตแล้วเริ่มเขียนโปรแกรมได้เลย ไม่ต้องต่อวงจรบนเบรดบอร์ดก่อน การเขียนโปรแกรมก็เป็นแบบเดียวกัน คือเราแค่ต่อบล็อกเข้าด้วยกันใน GoGo Code</p>
+
+<h2 id="tour"><span lang="en">A first look at the board</span><span lang="th">มาดูบอร์ดกัน</span></h2>
+<p lang="en">Hold the board face up, so that we can read the words "GoGo Board". Find each numbered part on your own board. The chapters of this guide go through them one by one: click a number to jump to its chapter.</p>
+<p lang="th">ถือบอร์ดให้หงายขึ้น และหันให้อ่านคำว่า "GoGo Board" ได้ตรง ๆ แล้วลองหาส่วนที่มีหมายเลขกำกับในภาพให้เจอบนบอร์ดของเราดู บทต่อ ๆ ไปในคู่มือนี้จะพาไปรู้จักทีละส่วน คลิกที่หมายเลขไหนก็จะข้ามไปที่บทของส่วนนั้นได้เลย</p>
+<div class="board">
+  <figure>
+    <img src="../img/board/gogo7c-top.webp" width="1400" height="1338" alt="Top of the GoGo Board 7 with the parts covered in this guide numbered">
+    <a class="mk" href="../start/sensors.html" style="left:54%;top:94%">1</a>
+    <a class="mk" href="../start/outputs.html" style="left:51%;top:3.5%">2</a>
+    <a class="mk" href="../start/outputs.html" style="left:10.5%;top:25%">3</a>
+    <a class="mk" href="../start/power.html" style="left:83%;top:21%">4</a>
+    <a class="mk" href="../start/power.html" style="left:92.5%;top:32.5%">5</a>
+    <a class="mk" href="../start/screen.html" style="left:54.9%;top:50.4%">6</a>
+    <a class="mk" href="../start/screen.html" style="left:84%;top:49.4%">7</a>
+    <a class="mk" href="../start/screen.html" style="left:52.5%;top:20%">8</a>
+    <a class="mk" href="../start/sensors.html" style="left:60%;top:76%">9</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Sensor ports 1 to 4</span><span lang="th">พอร์ตเซ็นเซอร์ 1 ถึง 4</span></b><span lang="en">Along the bottom, under "Inputs". Port 1 is on the left.</span><span lang="th">เรียงอยู่ด้านล่างใต้คำว่า Inputs โดยพอร์ต 1 อยู่ซ้ายสุด</span></div></li>
+    <li><div><b><span lang="en">Output ports 1 to 4</span><span lang="th">พอร์ตเอาต์พุต 1 ถึง 4</span></b><span lang="en">Along the top, for DC motors and lights. Port 1 is on the right.</span><span lang="th">เรียงอยู่ด้านบน ใช้ต่อมอเตอร์ DC และไฟ โดยพอร์ต 1 อยู่ขวาสุด</span></div></li>
+    <li><div><b><span lang="en">Servo and relay ports 1 to 4</span><span lang="th">พอร์ตเซอร์โวและรีเลย์ 1 ถึง 4</span></b><span lang="en">The yellow connectors. Port 1 is at the top.</span><span lang="th">เป็นขั้วต่อสีเหลือง พอร์ต 1 อยู่บนสุด</span></div></li>
+    <li><div><b><span lang="en">On/off switch</span><span lang="th">สวิทช์เปิดปิด</span></b><span lang="en">On the upper-right edge.</span><span lang="th">อยู่ที่ขอบขวาด้านบน</span></div></li>
+    <li><div><b>USB-C</b><span lang="en">Power, and the connection to GoGo Code.</span><span lang="th">ใช้รับไฟและเชื่อมต่อกับ GoGo Code</span></div></li>
+    <li><div><b><span lang="en">Colour screen</span><span lang="th">หน้าจอสี</span></b><span lang="en">Shows the board's menus and what our programs display.</span><span lang="th">แสดงเมนูของบอร์ดและสิ่งที่โปรแกรมของเราสั่งให้แสดง</span></div></li>
+    <li><div><b><span lang="en">Joystick</span><span lang="th">จอยสติก</span></b><span lang="en">Moves through the board's menus.</span><span lang="th">ใช้เลื่อนและเลือกเมนูบนบอร์ด</span></div></li>
+    <li><div><b><span lang="en">Run lights A, B, C</span><span lang="th">ไฟ A, B, C</span></b><span lang="en">Light up in turn while a program runs.</span><span lang="th">ติดวนไปทีละดวงตลอดเวลาที่โปรแกรมทำงาน</span></div></li>
+    <li><div><b><span lang="en">Built-in sensors</span><span lang="th">เซ็นเซอร์บนบอร์ด</span></b><span lang="en">Light, proximity, motion, temperature, humidity and an IR receiver for a remote control.</span><span lang="th">แสง ระยะใกล้ การเคลื่อนไหว อุณหภูมิ ความชื้น และตัวรับอินฟราเรดสำหรับรีโมตคอนโทรล</span></div></li>
+  </ol>
+</div>
+<p lang="en">The board has more than this guide covers: a buzzer underneath that beeps, a small light beside every port, Wi-Fi, and extra ports for add-on modules and digital sensors (the green, purple, black and blue connectors). When we are ready for them, the <a href="../hardware.html">board tour</a> explains every part.</p>
+<p lang="th">นอกจากที่คู่มือนี้พูดถึงแล้ว บอร์ดยังมีส่วนอื่นอีก เช่น บัซเซอร์ใต้บอร์ดที่ส่งเสียงบี๊บได้ ไฟดวงเล็ก ๆ ข้างพอร์ตทุกพอร์ต Wi-Fi และพอร์ตเสริมสำหรับโมดูลเพิ่มเติมและเซ็นเซอร์แบบดิจิทัล (ขั้วต่อสีเขียว ม่วง ดำ และน้ำเงิน) พอพร้อมจะใช้ส่วนเหล่านี้แล้ว ก็อ่านรายละเอียดของทุกส่วนได้ที่หน้า<a href="../hardware.html">รู้จัก GoGo Board 7</a></p>
+
+<h2 id="gogo-code">GoGo Code</h2>
+<p lang="en">We talk to the board with <b>GoGo Code</b>. It runs in a web browser at <a href="https://code.gogoboard.org">code.gogoboard.org</a>, so there is nothing to install. GoGo Code does everything in one place:</p>
+<p lang="th">เราสั่งงานบอร์ดผ่าน <b>GoGo Code</b> ซึ่งเปิดใช้ในเว็บเบราว์เซอร์ได้ที่ <a href="https://code.gogoboard.org">code.gogoboard.org</a> จึงไม่ต้องติดตั้งโปรแกรมอะไรเพิ่ม งานทุกอย่างก็ทำได้ใน GoGo Code ที่เดียว ได้แก่</p>
+<ul>
+  <li><span lang="en">shows live sensor readings, in the <b>Cards</b> on the left;</span><span lang="th">แสดงค่าจากเซ็นเซอร์แบบสด ๆ ใน<b>การ์ด</b>ทางซ้าย</span></li>
+  <li><span lang="en">switches motors and servos and puts words on the board's screen, also from the Cards, with no program at all;</span><span lang="th">สั่งมอเตอร์และเซอร์โว และส่งข้อความไปขึ้นบนหน้าจอบอร์ด ซึ่งก็ทำจากการ์ดได้เหมือนกัน โดยไม่ต้องเขียนโปรแกรมเลย</span></li>
+  <li><span lang="en">builds programs from blocks, and sends them to the board;</span><span lang="th">ต่อบล็อกเป็นโปรแกรม แล้วส่งโปรแกรมลงบอร์ด</span></li>
+  <li><span lang="en">shows our program as GoGo Logo text, with the <b>Logo Code</b> button;</span><span lang="th">แสดงโปรแกรมของเราเป็นข้อความภาษา GoGo Logo เมื่อกดปุ่ม <b>Logo Code</b></span></li>
+  <li><span lang="en">updates the board's firmware (<a href="../start/firmware.html">chapter 16</a>).</span><span lang="th">อัปเดตเฟิร์มแวร์ของบอร์ด (<a href="../start/firmware.html">บทที่ 16</a>)</span></li>
+</ul>
+<div class="board shot">
+  <figure>
+    <img lang="en" src="../img/editor/editor-en.png" width="1440" height="900" alt="The GoGo Code screen with its main parts numbered">
+    <img lang="th" src="../img/editor/editor-th.png" width="1440" height="900" alt="หน้าจอ GoGo Code พร้อมหมายเลขกำกับส่วนต่าง ๆ">
+    <a class="mk" href="../editor/cards.html" style="left:16.3%;top:21.5%">1</a>
+    <a class="mk" href="../editor/blocks-area.html" style="left:47%;top:40%">2</a>
+    <a class="mk" href="../editor/blocks-area.html#workspace" style="left:72%;top:60%">3</a>
+    <a class="mk" href="../editor/connect-run.html" style="left:5.4%;top:92%">4</a>
+    <a class="mk" href="../editor/connect-run.html#run" style="left:88%;top:92%">5</a>
+  </figure>
+  <ol class="legend">
+    <li><div><b><span lang="en">Cards</span><span lang="th">การ์ด</span></b><span lang="en">See and control the board live</span><span lang="th">ดูค่าและสั่งงานบอร์ดได้ทันที</span></div></li>
+    <li><div><b><span lang="en">Block categories</span><span lang="th">หมวดบล็อก</span></b><span lang="en">Pick blocks from here</span><span lang="th">หยิบบล็อกจากตรงนี้</span></div></li>
+    <li><div><b><span lang="en">Workspace</span><span lang="th">พื้นที่ทำงาน</span></b><span lang="en">Snap blocks together into a program</span><span lang="th">ต่อบล็อกเป็นโปรแกรม</span></div></li>
+    <li><div><b><span lang="en">Board and connection</span><span lang="th">บอร์ดและการเชื่อมต่อ</span></b><span lang="en">Is the board connected?</span><span lang="th">บอร์ดเชื่อมต่ออยู่หรือเปล่า</span></div></li>
+    <li><div><b><span lang="en">Run, Stop, Download</span><span lang="th">รัน หยุด ดาวน์โหลด</span></b><span lang="en">Send the program to the board</span><span lang="th">ส่งโปรแกรมลงบอร์ด</span></div></li>
+  </ol>
+</div>
+<div class="note"><p lang="en">Older GoGo boards used two programs, the GoGo Widget and Tinker. GoGo Code does the work of both. If an old worksheet tells us to open the Widget, we use GoGo Code instead.</p><p lang="th">บอร์ด GoGo รุ่นก่อน ๆ ต้องใช้โปรแกรมสองตัว คือ GoGo Widget กับ Tinker แต่ตอนนี้ GoGo Code ทำหน้าที่แทนได้ทั้งสองตัว ถ้าใบงานเก่าบอกให้เปิด Widget ก็เปิด GoGo Code แทนได้เลย</p></div>
+
+<h2 id="try"><span lang="en">Try this</span><span lang="th">ลองทำดู</span></h2>
+<ul>
+  <li><span lang="en">Without looking at the picture, point to sensor port 1, output port 1 and servo port 1 on your board. They are in three different corners.</span><span lang="th">ลองชี้บอกโดยไม่ต้องดูภาพ ว่าพอร์ตเซ็นเซอร์ 1 พอร์ตเอาต์พุต 1 และพอร์ตเซอร์โว 1 อยู่ตรงไหนบนบอร์ดของเรา (ใบ้ให้ว่าทั้งสามพอร์ตอยู่คนละมุมกัน)</span></li>
+  <li><span lang="en">Find the revision printed on the board, such as "7C", and see what it means on <a href="../hardware/revisions.html">Revisions and firmware</a>.</span><span lang="th">หารหัสรุ่นที่พิมพ์ไว้บนบอร์ด เช่น "7C" แล้วไปดูที่หน้า<a href="../hardware/revisions.html">รุ่นของบอร์ดและเฟิร์มแวร์</a>ว่ารหัสนั้นหมายความว่าอะไร</span></li>
+</ul>
+
+<h2 id="more"><span lang="en">More in the reference</span><span lang="th">อ่านเพิ่มในคู่มืออ้างอิง</span></h2>
+<ul>
+  <li><a href="../hardware.html"><span lang="en">The GoGo Board 7: every part, both sides</span><span lang="th">รู้จัก GoGo Board 7: ทุกส่วนของบอร์ดทั้งสองด้าน</span></a></li>
+  <li><a href="../editor.html"><span lang="en">A tour of GoGo Code</span><span lang="th">ทัวร์ GoGo Code</span></a></li>
+  <li><a href="../hardware/ports.html"><span lang="en">Ports and wiring</span><span lang="th">พอร์ตและการต่อสาย</span></a></li>
+</ul>
+
+<p class="next"><a href="../start/connect.html"><span lang="en">Next: 2. Connect and test ›</span><span lang="th">บทต่อไป: 2. เชื่อมต่อและทดสอบบอร์ด ›</span></a></p>
+</main></div>
+<footer><div class="inner">
+  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+</div></footer>
+<script src="../js/docs.js"></script>
+</body>
+</html>

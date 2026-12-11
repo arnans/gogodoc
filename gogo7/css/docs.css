@@ -144,6 +144,9 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding
 footer .inner>*{margin:.3em 0}
 
 /* index of operations at the top of a long category page, and the menu tables it links to */
+p.next{margin:36px 0 8px;text-align:right}
+p.next a{display:inline-block;padding:10px 18px;border-radius:10px;background:var(--cat);color:#fff;font-weight:600;text-decoration:none}
+p.next a:hover{filter:brightness(1.12)}
 .opindex{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:12px 16px 14px;margin:18px 0 8px}
 .opindex .opindex-title{margin:0 0 8px;font-weight:600}
 .opindex dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:0;align-items:baseline}
@@ -187,3 +190,14 @@ tr:target td,.card:target{background:color-mix(in srgb,var(--cat) 14%,var(--bg))
   .hero img{animation:rise .7s ease-out both}
   @keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
 }
+/* part photos under "What you need" (starter guide), and single step photos */
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;margin:12px 0 22px}
+.parts figure{margin:0}
+.parts .pic{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;aspect-ratio:1}
+.parts img{display:block;width:100%;height:100%;object-fit:contain}
+.parts figcaption{font-size:14px;line-height:1.4;margin-top:6px}
+figure.photo{margin:16px 0;max-width:520px}
+figure.photo img{display:block;width:100%;border:1px solid var(--line);border-radius:10px}
+figure.photo figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:16px 0}
+.photos figure.photo{margin:0;max-width:none}
