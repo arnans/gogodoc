@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a><ul><li><a href="../advanced/cloud-services.html"><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></a></li><li><a href="../advanced/background.html"><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></a></li><li><a href="../advanced/multi-configurable.html"><span lang="en">Multi & Configurable</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้</span></a></li><li><a href="../advanced/remote-sensor.html"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></a></li><li><a href="../advanced/vernier.html">Vernier</a></li><li><a href="../advanced/filter.html" aria-current="page">Filter</a></li></ul></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../advanced.html">Advanced</a><span aria-hidden="true">›</span><span>Filter</span></nav><h1>Filter</h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-variable_filter_set-en.png" width="348" height="64" alt="set filter average to variable item1 block" loading="lazy"><img lang="th" src="../img/blocks/b-variable_filter_set-th.png" width="348" height="64" alt="บล็อก set filter average to variable item1" loading="lazy"></div>
 <p class="lead" lang="en">The Filter blocks work on a variable that keeps changing, such as a sensor reading that we save into it again and again. The filter smooths the value, or keeps the highest or lowest value so far, and "read filtered variable" gives us the result.</p>
-<p class="lead" lang="th">บล็อก Filter (ตัวกรอง) ใช้กับตัวแปรที่ค่าเปลี่ยนไปเรื่อย ๆ เช่น ตัวแปรที่เรานำค่าจากเซ็นเซอร์มาเก็บซ้ำทุกรอบ ตัวกรองจะช่วยให้ค่าเรียบขึ้น หรือจำค่าสูงสุดหรือต่ำสุดเท่าที่เคยได้ไว้ให้ จากนั้นเราก็อ่านผลได้ด้วยบล็อก "read filtered variable"</p>
+<p class="lead" lang="th">เวลาอ่านค่าเซ็นเซอร์ในลูป ตัวเลขที่เก็บในตัวแปรอาจขึ้นลงไปมา เราใช้บล็อก Filter (ตัวกรอง) ช่วยให้ค่าแกว่งน้อยลง หรือให้จำค่าสูงสุดหรือต่ำสุดที่อ่านมาได้ พอเลือกตัวกรองแล้ว ใช้ “read filtered variable” เพื่ออ่านผล</p>
 
 <h2><span lang="en">How to use a filter</span><span lang="th">วิธีใช้ตัวกรอง</span></h2>
 <ol>
@@ -41,7 +41,7 @@
 <h2 id="types"><span lang="en">The five filters</span><span lang="th">ตัวกรองทั้งห้าแบบ</span></h2>
 <dl class="vals">
   <dt>average</dt>
-  <dd><span lang="en">Smooths a jumpy value. "set average weight" (0 to 10) says how much the old value counts: a bigger weight gives a smoother value that also follows changes more slowly. With weight 0, the value is not smoothed at all.</span><span lang="th">ทำให้ค่าที่กระโดดไปมาเรียบขึ้น บล็อก "set average weight" (0 ถึง 10) บอกว่าค่าเดิมมีน้ำหนักมากแค่ไหน ยิ่งน้ำหนักมาก ค่าก็ยิ่งเรียบ แต่ก็จะตามการเปลี่ยนแปลงได้ช้าลง ถ้าน้ำหนักเป็น 0 ตัวกรองจะไม่ปรับค่าให้เรียบเลย</span></dd>
+  <dd><span lang="en">Smooths a jumpy value. "set average weight" (0 to 10) says how much the old value counts: a bigger weight gives a smoother value that also follows changes more slowly. With weight 0, the value is not smoothed at all.</span><span lang="th">ถ้าค่าเซ็นเซอร์แกว่งไปมา ลองตั้งน้ำหนักด้วย “set average weight” ตั้งแต่ 0 ถึง 10 ยิ่งให้น้ำหนักกับค่าเดิมมาก ตัวเลขก็ยิ่งแกว่งน้อยลง แต่จะเปลี่ยนตามค่าที่อ่านใหม่ช้าลง ถ้าใส่ 0 ตัวกรองจะไม่ปรับค่าให้เรียบ</span></dd>
   <dt>rate</dt>
   <dd><span lang="en">Counts how many times a minute the value rises to the rate threshold, like counting beats. Set the threshold (0 to 1023) with "set rate threshold".</span><span lang="th">นับว่าในหนึ่งนาที ค่าขึ้นไปถึงค่าเกณฑ์กี่ครั้ง คล้ายกับการนับจังหวะ ตั้งค่าเกณฑ์ (0 ถึง 1023) ได้ด้วยบล็อก "set rate threshold"</span></dd>
   <dt>max</dt>
@@ -52,7 +52,7 @@
   <dd><span lang="en">How far the value is from its own running average, so small changes stand out.</span><span lang="th">บอกว่าค่าปัจจุบันห่างจากค่าเฉลี่ยของตัวแปรเองมากแค่ไหน การเปลี่ยนแปลงเล็ก ๆ จึงเห็นได้ชัดขึ้น</span></dd>
 </dl>
 <p lang="en">A variable keeps the first filter it gets: setting a different filter on it is ignored until the program starts again. Filters are cleared when the program stops.</p>
-<p lang="th">ตัวแปรแต่ละตัวจะใช้ตัวกรองแบบแรกที่กำหนดให้ไปตลอด ถ้ากำหนดตัวกรองแบบอื่นให้อีก บอร์ดจะไม่สนใจจนกว่าจะเริ่มโปรแกรมใหม่ และเมื่อโปรแกรมหยุด ตัวกรองทั้งหมดก็จะหายไป</p>
+<p lang="th">ถ้าเคยกำหนดตัวกรองให้ตัวแปรแล้ว ตัวแปรจะใช้ตัวกรองแรกไปจนจบโปรแกรม ถึงจะสั่งเปลี่ยนระหว่างรัน บอร์ดก็ยังใช้แบบเดิม พอหยุดโปรแกรม ตัวกรองทั้งหมดจะหายไป</p>
 
 <h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
 <div class="ex">
@@ -60,20 +60,20 @@
   <div>
     <h3><span lang="en">Smooth a jumpy reading</span><span lang="th">ทำให้ค่าที่กระโดดไปมาเรียบขึ้น</span></h3>
     <p lang="en">The loop saves the reading of sensor 1 into "light" ten times a second, and the display shows the averaged value, which moves more calmly than the raw reading.</p>
-    <p lang="th">ลูปนำค่าจากเซ็นเซอร์ 1 มาเก็บในตัวแปร "light" วินาทีละ 10 ครั้ง ส่วนหน้าจอก็แสดงค่าเฉลี่ย ซึ่งค่อย ๆ เปลี่ยน ไม่กระโดดไปมาเหมือนค่าดิบ</p>
+    <p lang="th">ในแต่ละวินาที ลูปอ่านค่าเซ็นเซอร์ 1 มาเก็บในตัวแปร “light” สิบครั้ง ลองดูค่าเฉลี่ยบนหน้าจอ จะเห็นว่าค่อย ๆ เปลี่ยนและไม่กระโดดเหมือนค่าที่อ่านจากเซ็นเซอร์โดยตรง</p>
     <p lang="en">Try weight 0 and then 10, and compare how quickly the number follows a change.</p>
     <p lang="th">ลองเปลี่ยนน้ำหนักเป็น 0 แล้วเป็น 10 แล้วเทียบดูว่าตัวเลขเปลี่ยนตามได้เร็วแค่ไหน</p>
   </div>
 </div>
 <div class="ex" id="reset">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-filter-max-en.png" width="448" height="505" alt="to start: set filter max to variable light, forever: set light to sensor 1, show number (read filtered variable light), if switch 2 just pressed do one time: reset min/max of filtered variable light; wait 100 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-filter-max-th.png" width="434" height="505" alt="กำหนด start: set filter max to variable light, วนซ้ำตลอด: กำหนดค่า light เป็น เซ็นเซอร์ 1 แสดงตัวเลข read filtered variable light ถ้าสวิทช์ 2 พึ่งจะถูกกด ทำ ครั้งเดียว: reset min/max of filtered variable light รอ 100 มิลลิวินาที" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-advanced-filter-max-en.png" width="448" height="505" alt="to start: set filter max to variable light, forever: set light to sensor 1, show number (read filtered variable light), if switch 2 just pressed do one time: reset min/max of filtered variable light; wait 100 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-advanced-filter-max-th.png" width="434" height="505" alt="ใน “กำหนด start” ตั้งตัวกรอง max ให้ light ในลูป ให้อ่านเซ็นเซอร์ 1 มาเก็บใน light แล้วแสดงค่าที่ผ่านตัวกรอง ถ้าเริ่มกดสวิทช์ 2 ให้รีเซ็ตค่าสูงสุดและต่ำสุดหนึ่งครั้ง ท้ายลูปรอ 100 มิลลิวินาที" loading="lazy"></div>
   <div>
     <h3><span lang="en">The brightest moment, with a reset button</span><span lang="th">ค่าที่สว่างที่สุด พร้อมปุ่มเริ่มนับใหม่</span></h3>
     <p lang="en">The display shows the highest reading of sensor 1 so far. Shine a torch on the sensor, take it away, and the number stays at the peak. Press the button on sensor port 2 to start again from the present reading.</p>
     <p lang="th">หน้าจอแสดงค่าสูงสุดของเซ็นเซอร์ 1 เท่าที่เคยวัดได้ ลองส่องไฟฉายที่เซ็นเซอร์แล้วเอาออก ตัวเลขจะค้างอยู่ที่ค่าสูงสุด เมื่อกดปุ่มที่พอร์ตเซ็นเซอร์ 2 ตัวกรองจะเริ่มนับใหม่จากค่าปัจจุบัน</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
 set light 0
   setvariablefilter light 2
   forever
@@ -90,10 +90,10 @@ end</code></pre></details>
 <h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
 <h3><span lang="en">The min filter stays at 0</span><span lang="th">ตัวกรอง min ค้างอยู่ที่ 0</span></h3>
 <p lang="en">Max and min start from the variable's value at the moment the filter is set, and every variable starts at 0. A reading never goes below 0, so min stays there. Set the variable to a reading first and then set the filter, or use "reset min/max of filtered variable" after the first reading.</p>
-<p lang="th">ตัวกรอง max และ min เริ่มนับจากค่าของตัวแปรตอนที่กำหนดตัวกรอง ซึ่งตัวแปรทุกตัวเริ่มต้นที่ 0 แต่ค่าเซ็นเซอร์ไม่มีทางต่ำกว่า 0 ค่า min จึงค้างอยู่ที่ 0 ไปตลอด วิธีแก้คือนำค่าเซ็นเซอร์มาเก็บในตัวแปรก่อน แล้วจึงกำหนดตัวกรอง หรือใช้ "reset min/max of filtered variable" หลังอ่านค่าครั้งแรก</p>
+<p lang="th">ตอนตั้งตัวกรอง max หรือ min บล็อกจะใช้ค่าที่ตัวแปรเก็บอยู่เป็นจุดเริ่มต้น ถ้ายังไม่ได้ใส่ค่า ตัวแปรจะเริ่มที่ 0 และเซ็นเซอร์อ่านได้ไม่ต่ำกว่า 0 ค่า min จึงค้างอยู่ที่ 0 ให้เก็บค่าที่อ่านครั้งแรกในตัวแปรก่อนตั้งตัวกรอง หรือใช้ “reset min/max of filtered variable” หลังจากอ่านครั้งแรก</p>
 <h3><span lang="en">The average is no smoother than the reading</span><span lang="th">ค่าเฉลี่ยไม่เรียบขึ้นเลย</span></h3>
 <p lang="en">The average weight starts at 0, which means no smoothing. Add "set average weight" with a number from 1 to 10.</p>
-<p lang="th">น้ำหนักของค่าเฉลี่ยเริ่มต้นที่ 0 ซึ่งแปลว่าไม่ได้ปรับให้เรียบเลย ให้เพิ่มบล็อก "set average weight" แล้วใส่ตัวเลขตั้งแต่ 1 ถึง 10</p>
+<p lang="th">ค่าเริ่มต้นของน้ำหนักคือ 0 ตัวกรองจึงยังไม่ลดความแกว่งของค่า ถ้าจะปรับ ให้เพิ่มบล็อก “set average weight” แล้วใส่ตัวเลขตั้งแต่ 1 ถึง 10</p>
 <h3><span lang="en">Changing the filter does nothing</span><span lang="th">เปลี่ยนแบบตัวกรองแล้วไม่มีผล</span></h3>
 <p lang="en">A variable keeps its first filter until the program starts again. Use a second variable for a second filter.</p>
 <p lang="th">ตัวแปรจะใช้ตัวกรองแบบแรกไปจนกว่าโปรแกรมจะเริ่มใหม่ ถ้าต้องการตัวกรองอีกแบบ ให้ใช้ตัวแปรอีกตัวหนึ่ง</p>
@@ -106,9 +106,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

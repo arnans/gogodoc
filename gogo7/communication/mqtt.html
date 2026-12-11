@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a><ul><li><a href="../communication/broadcast.html">broadcast</a></li><li><a href="../communication/mqtt.html" aria-current="page"><span lang="en">MQTT topics</span><span lang="th">MQTT topic</span></a></li><li><a href="../communication/wifi.html">connect to wifi</a></li></ul></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../communication.html">Communication</a><span aria-hidden="true">›</span><span>publish to MQTT topic</span></nav><h1>publish to MQTT topic</h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-mqtt_publish-2-en.png" width="256" height="64" alt="publish 10 to MQTT topic block" loading="lazy"><img lang="th" src="../img/blocks/b-mqtt_publish-2-th.png" width="256" height="64" alt="บล็อก publish 10 to MQTT topic" loading="lazy"></div>
 <p class="lead" lang="en">Sends a number or a piece of text to a named topic. Every board that subscribes to the same topic receives it.</p>
-<p class="lead" lang="th">ส่งตัวเลขหรือข้อความไปยังหัวข้อ (topic) ที่ตั้งชื่อไว้ บอร์ดทุกตัวที่สมัครรับหัวข้อเดียวกันก็จะได้รับข้อความนั้น</p>
+<p class="lead" lang="th">เวลาใช้ MQTT ให้ตั้งชื่อหัวข้อ (topic) ที่จะใช้ส่งข้อมูลก่อน เมื่อเราส่งตัวเลขหรือข้อความไปยังหัวข้อนั้น บอร์ดที่สมัครรับชื่อเดียวกันจะได้รับข้อมูล</p>
 
 <h2><span lang="en">The inputs</span><span lang="th">สิ่งที่ใส่ในบล็อก</span></h2>
 <dl class="vals">
@@ -38,13 +38,13 @@
   <dt><span lang="en">Topic</span><span lang="th">หัวข้อ (topic)</span></dt>
   <dd><span lang="en">The name of the topic, typed in the block. If the box is empty, the block sends nothing, and there is no error.</span><span lang="th">ชื่อหัวข้อที่พิมพ์ไว้ในบล็อก ถ้าเว้นช่องนี้ว่างไว้ บล็อกจะไม่ส่งอะไรออกไปเลย โดยไม่มีข้อความเตือนให้เห็นด้วย</span></dd>
   <dt><span lang="en">Server</span><span lang="th">เซิร์ฟเวอร์</span></dt>
-  <dd><span lang="en">The toolbox heading names it: iot-broker.gogoboard.org. Every GoGo Board shares it, so the topic name is what keeps our messages apart.</span><span lang="th">ชื่อเซิร์ฟเวอร์เขียนไว้ที่หัวหมวดในกล่องบล็อก คือ iot-broker.gogoboard.org บอร์ด GoGo ทุกตัวใช้เซิร์ฟเวอร์เดียวกันนี้ ชื่อหัวข้อจึงเป็นตัวแยกข้อความของเราออกจากของคนอื่น</span></dd>
+  <dd><span lang="en">The toolbox heading names it: iot-broker.gogoboard.org. Every GoGo Board shares it, so the topic name is what keeps our messages apart.</span><span lang="th">บอร์ด GoGo ทุกตัวใช้เซิร์ฟเวอร์ iot-broker.gogoboard.org ตัวเดียวกัน ชื่อนี้อยู่ที่หัวหมวดในกล่องบล็อก เวลาใช้เซิร์ฟเวอร์ร่วมกัน เราแยกข้อความของเราออกจากคนอื่นด้วยชื่อหัวข้อ</span></dd>
 </dl>
 
 <h2 id="subscribe"><span lang="en">Receiving: subscribe to MQTT topic</span><span lang="th">การรับ: subscribe to MQTT topic</span></h2>
 <div class="pic"><img lang="en" src="../img/blocks/b-mqtt_subscribe-en.png" width="412" height="129" alt="subscribe to MQTT topic ( ) with MQTT message do block" loading="lazy"><img lang="th" src="../img/blocks/b-mqtt_subscribe-th.png" width="412" height="129" alt="บล็อก subscribe to MQTT topic ( ) with MQTT message do" loading="lazy"></div>
 <p lang="en">This block runs its blocks each time a message arrives on the topic. Drag the dashed "MQTT message" out of it to use what arrived. Like "when receive", it sits on its own, outside "to start", and still runs.</p>
-<p lang="th">ทุกครั้งที่มีข้อความเข้ามาในหัวข้อนั้น บล็อกนี้จะทำงานตามบล็อกข้างใน ถ้าอยากใช้ข้อความที่ได้รับ ให้ลาก "MQTT message" ที่มีขอบเส้นประออกมาใช้ บล็อกนี้วางเดี่ยว ๆ นอก "กำหนด start" ได้เหมือนบล็อก "when receive" และก็ยังทำงานตามปกติ</p>
+<p lang="th">เมื่อมีข้อความเข้าหัวข้อที่เลือก โปรแกรมจะทำตามบล็อกข้างใน ถ้าจะนำข้อความนั้นมาใช้ ให้ลาก “MQTT message” ที่มีขอบเส้นประออกมา เราวางบล็อกที่คอยรับข้อความไว้นอก “กำหนด start” ได้เหมือน “when receive”</p>
 
 <h2><span lang="en">Example: a thermometer in another room</span><span lang="th">ตัวอย่าง: ดูอุณหภูมิของอีกห้องหนึ่ง</span></h2>
 <div class="ex">
@@ -56,14 +56,14 @@
   </div>
 </div>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-communication-mqtt-subscribe-en.png" width="573" height="321" alt="Board B. to start: show text ready. On its own: subscribe to MQTT topic gogo-lab7/room1/temp with MQTT message do: show number MQTT message" loading="lazy"><img lang="th" src="../img/blocks/ex-communication-mqtt-subscribe-th.png" width="573" height="321" alt="บอร์ด B กำหนด start: แสดงตัวหนังสือ ready และวางแยกไว้: subscribe to MQTT topic gogo-lab7/room1/temp with MQTT message do: แสดงตัวเลข MQTT message" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-communication-mqtt-subscribe-en.png" width="573" height="321" alt="Board B. to start: show text ready. On its own: subscribe to MQTT topic gogo-lab7/room1/temp with MQTT message do: show number MQTT message" loading="lazy"><img lang="th" src="../img/blocks/ex-communication-mqtt-subscribe-th.png" width="573" height="321" alt="ใน “กำหนด start” ของบอร์ด B ให้แสดงข้อความ ready ส่วนบล็อกที่วางแยกไว้สมัครรับหัวข้อ gogo-lab7/room1/temp และแสดงค่าของข้อความ MQTT ที่เข้ามา" loading="lazy"></div>
   <div>
     <h3><span lang="en">Board B shows it</span><span lang="th">บอร์ด B เป็นฝ่ายแสดงผล</span></h3>
     <p lang="en">Board B shows "ready", then shows each temperature as it arrives. Change the topic in both programs to a name of our own before trying it.</p>
     <p lang="th">บอร์ด B แสดงคำว่า ready ก่อน แล้วแสดงค่าอุณหภูมิทุกครั้งที่ได้รับ ก่อนลองใช้ อย่าลืมเปลี่ยนชื่อหัวข้อในโปรแกรมทั้งสองให้เป็นชื่อของกลุ่มเราเองนะ</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
 mqttsubscribe &quot;gogo-lab7/room1/temp&quot;
 [
     show mqttmessage
@@ -73,7 +73,7 @@ end</code></pre></details>
 
 <h2><span lang="en">MQTT or broadcast?</span><span lang="th">จะใช้ MQTT หรือ broadcast ดี</span></h2>
 <p lang="en">A <a href="../communication/broadcast.html">broadcast</a> is a signal: a name that says "something happened", such as a button press. MQTT carries data: a number or text that the other board uses, such as a reading. A broadcast can carry a value too, but that needs firmware 4.0 or newer.</p>
-<p lang="th"><a href="../communication/broadcast.html">broadcast</a> เหมาะกับการส่งสัญญาณ คือส่งชื่อไปบอกว่า "มีบางอย่างเกิดขึ้นแล้ว" เช่น มีคนกดปุ่ม ส่วน MQTT เหมาะกับการส่งข้อมูล คือส่งตัวเลขหรือข้อความให้อีกบอร์ดนำไปใช้ต่อ เช่น ค่าที่อ่านจากเซ็นเซอร์ ถึง broadcast จะส่งค่าไปพร้อมชื่อได้เหมือนกัน แต่ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป</p>
+<p lang="th">ถ้าแค่อยากแจ้งว่าเกิดอะไรขึ้น เช่น มีคนกดปุ่ม ให้ใช้ <a href="../communication/broadcast.html">broadcast</a> ส่งชื่อสัญญาณ ถ้าอยากให้อีกบอร์ดเอาตัวเลขหรือข้อความไปใช้ต่อ เช่น นำค่าจากเซ็นเซอร์ไปแสดง ให้ใช้ MQTT ส่วนการส่งค่าพร้อมชื่อผ่าน broadcast ต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป</p>
 
 <h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
 <h3><span lang="en">Nothing arrives</span><span lang="th">ไม่มีข้อความมาถึงเลย</span></h3>
@@ -84,10 +84,10 @@ end</code></pre></details>
 <p lang="th">แสดงว่ามีกลุ่มอื่นใช้หัวข้อเดียวกับเรา บอร์ดทุกตัวใช้เซิร์ฟเวอร์ร่วมกัน เราจึงควรตั้งชื่อหัวข้อที่คนอื่นไม่น่าจะตั้งซ้ำ เช่น ใส่ชื่อโรงเรียนและชื่อกลุ่มลงไปด้วย</p>
 <h3><span lang="en">"MQTT message" is grey</span><span lang="th">บล็อก "MQTT message" เป็นสีเทา</span></h3>
 <p lang="en">It works only inside its own "subscribe to MQTT topic" block. Drag it back inside.</p>
-<p lang="th">บล็อกนี้ใช้ได้เฉพาะข้างในบล็อก "subscribe to MQTT topic" ของตัวเองเท่านั้น ให้ลากกลับเข้าไปไว้ข้างใน</p>
+<p lang="th">ถ้า “MQTT message” ใช้ไม่ได้ ให้ลากกลับเข้าไปใน “subscribe to MQTT topic” ตัวที่เราเอาบล็อกนี้ออกมา เพราะบล็อกอ่านข้อความใช้ได้เฉพาะกับชุดคำสั่งรับข้อความของตัวเอง</p>
 <h3><span lang="en">The board stops with three beeps</span><span lang="th">บอร์ดหยุดทำงานและส่งเสียงเตือนสามครั้ง</span></h3>
 <p lang="en">The program has Thai text in it. The board cannot use Thai text, so type topics and messages in English.</p>
-<p lang="th">แสดงว่าในโปรแกรมมีตัวอักษรภาษาไทยอยู่ ซึ่งบอร์ดใช้ไม่ได้ เราจึงต้องพิมพ์ชื่อหัวข้อและข้อความเป็นภาษาอังกฤษ</p>
+<p lang="th">ลองดูว่าชื่อหัวข้อหรือข้อความมีตัวอักษรภาษาไทยไหม ถ้ามี ให้เปลี่ยนเป็นภาษาอังกฤษ เพราะบอร์ดไม่รองรับตัวอักษรไทยในส่วนนี้</p>
 
 <h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
 <ul class="see">
@@ -97,9 +97,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

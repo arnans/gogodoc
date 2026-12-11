@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a><ul><li><a href="../servo/talk-to-servo-relay.html"><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></a></li><li><a href="../servo/servo-angle.html"><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></a></li><li><a href="../servo/relay.html" aria-current="page"><span lang="en">relay</span><span lang="th">รีเลย์</span></a></li></ul></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../servo.html"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a><span aria-hidden="true">›</span><span><span lang="en">turn on / turn off (relay)</span><span lang="th">ให้ เปิด / ให้ ปิด (รีเลย์)</span></span></nav><h1><span lang="en">turn on / turn off (relay)</span><span lang="th">ให้ เปิด / ให้ ปิด (รีเลย์)</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-servorelay_relay_turn-en.png" width="130" height="64" alt="Servo/Relay turn on block" loading="lazy"><img lang="th" src="../img/blocks/b-servorelay_relay_turn-th.png" width="128" height="64" alt="บล็อก ให้ เปิด ของหมวดเซอร์โว/รีเลย์" loading="lazy"></div>
 <p class="lead" lang="en">Switches a relay, or another on/off load, on the chosen servo/relay ports. With a relay module, the board can switch a lamp or another device on and off.</p>
-<p class="lead" lang="th">ใช้เปิดหรือปิดรีเลย์ หรืออุปกรณ์อื่นแบบเปิดปิด ที่ต่อไว้กับพอร์ตเซอร์โว/รีเลย์ที่เลือก ถ้าต่อโมดูลรีเลย์ไว้ บอร์ดก็เปิดปิดหลอดไฟหรืออุปกรณ์อื่น ๆ ได้</p>
+<p class="lead" lang="th">หลังจากเลือกว่าเสียบอุปกรณ์ไว้ที่พอร์ตเซอร์โว/รีเลย์ช่องไหน ให้ใช้บล็อกกลุ่มนี้สั่งเปิดหรือปิดได้เลย ถ้าต่อโมดูลรีเลย์ไว้ ก็ใช้เปิดปิดหลอดไฟผ่านรีเลย์ได้ บล็อกยังใช้กับอุปกรณ์เปิดปิดชนิดอื่นที่ต่อกับพอร์ตนี้ได้ด้วย</p>
 
 <h2><span lang="en">How it works</span><span lang="th">บล็อกนี้ทำงานอย่างไร</span></h2>
 <dl class="vals">
@@ -38,7 +38,7 @@
   <dt><span lang="en">turn off</span><span lang="th">ให้ ปิด</span></dt>
   <dd><span lang="en">Sets the relay power to 0. Click the word in the block to switch between on and off.</span><span lang="th">ตั้งค่าพลังงานของรีเลย์เป็น 0 ถ้าคลิกที่คำในบล็อกก็สลับระหว่างเปิดกับปิดได้</span></dd>
   <dt><span lang="en">Servo or relay</span><span lang="th">เซอร์โวหรือรีเลย์</span></dt>
-  <dd><span lang="en">A port is one or the other. A servo block switches it back to servo.</span><span lang="th">แต่ละพอร์ตเป็นได้แค่อย่างใดอย่างหนึ่ง ถ้าใช้บล็อกเซอร์โวกับพอร์ตไหน พอร์ตนั้นก็จะกลับไปเป็นพอร์ตเซอร์โว</span></dd>
+  <dd><span lang="en">A port is one or the other. A servo block switches it back to servo.</span><span lang="th">พอร์ตหนึ่งช่องใช้เป็นพอร์ตเซอร์โวหรือรีเลย์ได้ทีละแบบ เมื่อใช้บล็อกเซอร์โวกับพอร์ตที่เคยสั่งรีเลย์ พอร์ตจะเปลี่ยนกลับมาเป็นพอร์ตเซอร์โว</span></dd>
   <dt><span lang="en">When the program ends</span><span lang="th">เมื่อโปรแกรมทำงานจบ</span></dt>
   <dd><span lang="en">The relays turn off.</span><span lang="th">รีเลย์ทุกตัวจะปิด</span></dd>
 </dl>
@@ -55,7 +55,7 @@
 
 <h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-servo-relay-night-en.png" width="373" height="465" alt="to start: talk to servo/relay 1, forever: if illuminance &amp;lt; 10, turn on; else turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-servo-relay-night-th.png" width="415" height="465" alt="กำหนด start: สั่งงานพอร์ทเซอร์โว/รีเลย์ 1 วนซ้ำตลอด: ถ้า illuminance &amp;lt; 10 ให้เปิด นอกเหนือจากนี้ ให้ปิด" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-servo-relay-night-en.png" width="373" height="465" alt="to start: talk to servo/relay 1, forever: if illuminance &amp;lt; 10, turn on; else turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-servo-relay-night-th.png" width="415" height="465" alt="ใน “กำหนด start” เลือกพอร์ตเซอร์โว/รีเลย์ 1 แล้ววนตรวจค่าจาก illuminance ถ้าต่ำกว่า 10 ให้เปิดรีเลย์ ถ้าไม่ต่ำกว่า 10 ให้ปิด" loading="lazy"></div>
   <div>
     <h3><span lang="en">A night light</span><span lang="th">ไฟกลางคืน</span></h3>
     <p lang="en">When the light on the board's sensor drops below 10 lux, the relay on port 1 switches the lamp on. When it gets brighter, the lamp goes off.</p>
@@ -64,7 +64,7 @@
     <p lang="th">ค่า 10 เป็นแค่จุดเริ่มต้น ลองดูค่า illuminance ในห้องของเราก่อน แล้วจึงเลือกตัวเลขที่เหมาะ</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   relay1,
   forever
   [
@@ -96,7 +96,7 @@ end</code></pre></details>
 <p lang="th">เมื่อโปรแกรมทำงานจบ รีเลย์จะปิดเอง ถ้าอยากให้ไฟติดค้างไว้ ต้องให้โปรแกรมทำงานต่อไปเรื่อย ๆ เช่น ใช้ "วนซ้ำตลอด"</p>
 <h3><span lang="en">Nothing happens</span><span lang="th">ไม่มีอะไรเกิดขึ้น</span></h3>
 <p lang="en">Check that "talk to servo/relay" comes first, with the right box ticked. Then test the relay on the board's Relay Control screen, without a program.</p>
-<p lang="th">ให้ดูก่อนว่ามี "สั่งงานพอร์ทเซอร์โว/รีเลย์" อยู่ข้างหน้าหรือไม่ และติ๊กช่องตรงกับพอร์ตที่เสียบรีเลย์ไว้หรือเปล่า จากนั้นลองทดสอบรีเลย์ที่หน้าจอ Relay Control บนบอร์ด ซึ่งไม่ต้องใช้โปรแกรม</p>
+<p lang="th">ก่อนอื่นดูว่ามี “สั่งงานพอร์ทเซอร์โว/รีเลย์” อยู่ก่อนคำสั่งเปิดปิดและติ๊กตรงกับพอร์ตที่เสียบรีเลย์ไว้ไหม จากนั้นลองสั่งรีเลย์จากหน้า Relay Control บนบอร์ดโดยไม่ต้องรันโปรแกรม</p>
 
 <h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
 <ul class="see">
@@ -106,9 +106,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

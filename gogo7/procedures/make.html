@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><ul><li><a href="../procedures/start.html"><span lang="en">to start</span><span lang="th">กำหนด start</span></a></li><li><a href="../procedures/make.html" aria-current="page"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li><li><a href="../procedures/return.html"><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></a></li><li><a href="../procedures/define.html"><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></a></li></ul></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../procedures.html"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><span aria-hidden="true">›</span><span><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></span></nav><h1><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-procedures_defnoreturn-en.png" width="208" height="129" alt="to do something block" loading="lazy"><img lang="th" src="../img/blocks/b-procedures_defnoreturn-th.png" width="242" height="129" alt="บล็อก กำหนด do something" loading="lazy"></div>
 <p class="lead" lang="en">Makes a procedure of our own: a stack of blocks with a name. The blocks inside run each time the program uses that name.</p>
-<p class="lead" lang="th">ใช้สร้างโพรซีเยอร์ของเราเอง ซึ่งก็คือชุดบล็อกที่มีชื่อกำกับไว้ บล็อกข้างในจะทำงานทุกครั้งที่โปรแกรมเรียกใช้ชื่อนั้น</p>
+<p class="lead" lang="th">ถ้าเราต่อบล็อกชุดเดิมไว้หลายที่ ลองย้ายบล็อกชุดนั้นมารวมกันในโพรซีเยอร์แล้วตั้งชื่อ พอถึงจุดที่จะสั่งงานชุดนี้ ให้ใช้บล็อกชื่อเดียวกัน โปรแกรมจะทำตามบล็อกที่เราใส่ไว้ข้างในทุกครั้งที่เรียก</p>
 
 <h2><span lang="en">Making and using a procedure</span><span lang="th">การสร้างและเรียกใช้โพรซีเยอร์</span></h2>
 <ol>
@@ -41,7 +41,7 @@
 
 <h2 id="inputs"><span lang="en">Inputs</span><span lang="th">ค่านำเข้า</span></h2>
 <p lang="en">An input lets us hand the procedure a value each time we use it, such as how many times to beep. Click the gear on the block. In the small panel that opens, drag an <b>input name:</b> block into <b>inputs</b> and type its name.</p>
-<p lang="th">ค่านำเข้า (input) ช่วยให้เราส่งค่าให้โพรซีเยอร์ได้ทุกครั้งที่เรียกใช้ เช่น จำนวนครั้งที่จะให้ส่งเสียงบี๊บ วิธีเพิ่มคือคลิกปุ่มรูปเฟืองบนบล็อก จะมีหน้าต่างเล็ก ๆ เปิดขึ้นมา ให้ลากบล็อก <b>ชื่อนำเข้า:</b> ไปใส่ใน <b>นำเข้า</b> แล้วพิมพ์ชื่อของค่านำเข้า</p>
+<p lang="th">ถ้าอยากบอกโพรซีเยอร์ว่าจะให้บี๊บกี่ครั้งทุกครั้งที่เรียกใช้ ให้เพิ่มค่านำเข้า (input) โดยคลิกปุ่มรูปเฟืองบนบล็อก พอหน้าต่างเล็ก ๆ เปิดขึ้นมา ให้ลาก <b>ชื่อนำเข้า:</b> ไปใส่ใน <b>นำเข้า</b> แล้วพิมพ์ชื่อของค่านั้น</p>
 <ul>
   <li><span lang="en">The block that runs the procedure gets a slot for each input ("with: times").</span><span lang="th">บล็อกที่ใช้เรียกโพรซีเยอร์จะมีช่องเพิ่มขึ้นตามจำนวนค่านำเข้า (ด้วย: times)</span></li>
   <li><span lang="en">Inside the procedure, read the input with its round block from the Variables category.</span><span lang="th">ข้างในโพรซีเยอร์ เราอ่านค่านำเข้าได้ด้วยบล็อกทรงมนที่มีชื่อนั้นในหมวดตัวแปร</span></li>
@@ -54,12 +54,12 @@
   <div>
     <h3><span lang="en">Beep a number of times</span><span lang="th">ส่งเสียงบี๊บตามจำนวนครั้ง</span></h3>
     <p lang="en">The procedure <b>beeps</b> beeps as many times as its input <b>times</b> says. Each press of the button on sensor port 1 runs it with 3, so we hear three beeps.</p>
-    <p lang="th">โพรซีเยอร์ <b>beeps</b> ส่งเสียงบี๊บซ้ำตามจำนวนที่ค่านำเข้า <b>times</b> บอกไว้ ทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 1 โปรแกรมจะเรียก beeps ด้วยเลข 3 เราจึงได้ยินเสียงบี๊บ 3 ครั้ง</p>
+    <p lang="th">ค่านำเข้า <b>times</b> ใช้บอก <b>beeps</b> ว่าจะให้บี๊บกี่ครั้ง ในตัวอย่างนี้ เมื่อกดปุ่มที่พอร์ตเซ็นเซอร์ 1 โปรแกรมจะเรียก beeps ด้วยค่า 3 เราจึงได้ยินเสียงบี๊บสามครั้ง</p>
     <p lang="en">Try running beeps with 1 in one place and 5 in another: one procedure, two different results.</p>
     <p lang="th">ลองเรียก beeps ด้วยเลข 1 ในจุดหนึ่ง และเลข 5 ในอีกจุดหนึ่งดู โพรซีเยอร์เดียวกันก็ให้ผลต่างกันได้</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
 set times 0
   forever
   [
@@ -101,7 +101,7 @@ to beeps :times
 <p lang="th">สร้างโพรซีเยอร์ไว้เฉย ๆ โพรซีเยอร์ก็ยังไม่ทำงาน เราต้องเอาบล็อกที่มีชื่อโพรซีเยอร์นั้นจากหมวดกระบวนการไปวางไว้ใน "กำหนด start" ด้วย</p>
 <h3><span lang="en">Changing an input inside the procedure has no effect</span><span lang="th">เปลี่ยนค่านำเข้าในโพรซีเยอร์แล้วค่าไม่เปลี่ยน</span></h3>
 <p lang="en">A "set" or "decrease" on an input's name does not change the input. It changes a separate variable with the same name, for the whole program. Inside the procedure, the input keeps the value it was given. Use another variable for the working value. Firmware 4.0 adds variables that belong to one procedure.</p>
-<p lang="th">ถ้าใช้บล็อก "กำหนดค่า" หรือ "ลดค่า" กับชื่อของค่านำเข้า ค่านำเข้านั้นจะไม่เปลี่ยน แต่จะไปเปลี่ยนตัวแปรอีกตัวที่ชื่อเหมือนกันและใช้ร่วมกันทั้งโปรแกรมแทน ข้างในโพรซีเยอร์ ค่านำเข้าจึงยังเป็นค่าที่ส่งมาตอนเรียกใช้อยู่ดี ถ้าอยากได้ค่าที่เปลี่ยนไประหว่างทำงาน ให้ใช้ตัวแปรอีกตัวเก็บไว้แทน ส่วนเฟิร์มแวร์ 4.0 จะมีตัวแปรที่ใช้เฉพาะในโพรซีเยอร์เพิ่มเข้ามา</p>
+<p lang="th">ค่านำเข้าจะคงค่าที่ส่งมาตอนเรียกโพรซีเยอร์ ถ้าใช้ “กำหนดค่า” หรือ “ลดค่า” กับชื่อค่านำเข้า บล็อกจะไปเปลี่ยนตัวแปรที่ชื่อเหมือนกันและใช้ร่วมกันทั้งโปรแกรม ถ้าต้องเก็บค่าที่เปลี่ยนระหว่างทำงาน ให้ใช้ตัวแปรอีกตัว ส่วนเฟิร์มแวร์ 4.0 มีตัวแปรสำหรับใช้เฉพาะในโพรซีเยอร์ให้เลือกด้วย</p>
 
 <details class="code">
   <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
@@ -116,9 +116,9 @@ to beeps :times
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

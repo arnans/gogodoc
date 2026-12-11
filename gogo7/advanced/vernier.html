@@ -29,13 +29,13 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a><ul><li><a href="../advanced/cloud-services.html"><span lang="en">Cloud Services: IFTTT and LINE</span><span lang="th">Cloud Services: IFTTT และ LINE</span></a></li><li><a href="../advanced/background.html"><span lang="en">when, every, run in background</span><span lang="th">when, every และ run in background</span></a></li><li><a href="../advanced/multi-configurable.html"><span lang="en">Multi & Configurable</span><span lang="th">มัลติและพอร์ตที่ตั้งค่าได้</span></a></li><li><a href="../advanced/remote-sensor.html"><span lang="en">Remote Sensor</span><span lang="th">เซ็นเซอร์ระยะไกล</span></a></li><li><a href="../advanced/vernier.html" aria-current="page">Vernier</a></li><li><a href="../advanced/filter.html">Filter</a></li></ul></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../advanced.html">Advanced</a><span aria-hidden="true">›</span><span>Vernier</span></nav><h1>Vernier</h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-gogo_vernier_value_dropdown-en.png" width="250" height="48" alt="Vernier Temperature (°C) block" loading="lazy"><img lang="th" src="../img/blocks/b-gogo_vernier_value_dropdown-th.png" width="262" height="48" alt="บล็อก ค่าจาก Vernier อุณหภูมิ (°C)" loading="lazy"></div>
 <p class="lead" lang="en">The Vernier blocks read Vernier Go Direct sensors that are paired with the board. Each block gives what the sensor measures now, in the sensor's own units, such as °C or pH.</p>
-<p class="lead" lang="th">บล็อก Vernier ใช้อ่านค่าจากเซ็นเซอร์ Vernier Go Direct ที่จับคู่ไว้กับบอร์ด แต่ละบล็อกจะให้ค่าที่เซ็นเซอร์วัดได้ตอนนั้น ในหน่วยของเซ็นเซอร์ตัวนั้นเอง เช่น °C หรือ pH</p>
+<p class="lead" lang="th">เริ่มจากจับคู่เซ็นเซอร์ Vernier Go Direct กับบอร์ด แล้วใช้บล็อก Vernier อ่านค่าที่เซ็นเซอร์วัดได้ขณะนั้น ค่าที่ได้ใช้หน่วยของเซ็นเซอร์ตัวนั้น เช่น °C หรือ pH</p>
 
 <h2 id="first"><span lang="en">What we need first</span><span lang="th">สิ่งที่ต้องเตรียมก่อน</span></h2>
 <ol>
   <li><span lang="en"><b>Firmware 4.0 or newer on the board.</b> GoGo Code shows the Vernier blocks for a board with firmware 4.0 or newer.</span><span lang="th"><b>บอร์ดต้องใช้เฟิร์มแวร์ 4.0 ขึ้นไป</b> GoGo Code จะแสดงบล็อก Vernier ให้ใช้กับบอร์ดที่ใช้เฟิร์มแวร์ 4.0 ขึ้นไป</span></li>
-  <li><span lang="en"><b>The Vernier firmware on the co-MCU.</b> Vernier sensors connect through the board's second chip, the co-MCU, which must run the Vernier firmware. While the co-MCU runs Vernier, the Multi and Configurable ports do not work.</span><span lang="th"><b>Co-MCU ต้องมีเฟิร์มแวร์ Vernier</b> เซ็นเซอร์ Vernier เชื่อมต่อผ่านชิปตัวที่สองของบอร์ดที่เรียกว่า Co-MCU ซึ่งต้องลงเฟิร์มแวร์ Vernier ไว้ ส่วนระหว่างที่ Co-MCU ใช้งาน Vernier อยู่ พอร์ตมัลติและพอร์ตที่ตั้งค่าได้จะใช้งานไม่ได้</span></li>
-  <li><span lang="en"><b>A paired sensor.</b> Pair the sensor on the board's Vernier screen. Each paired sensor gets a slot number, 1, 2 or 3, shown on the board and on the Vernier card in GoGo Code.</span><span lang="th"><b>จับคู่เซ็นเซอร์</b> ให้จับคู่เซ็นเซอร์ที่หน้าจอ Vernier ของบอร์ด เซ็นเซอร์แต่ละตัวที่จับคู่แล้วจะได้หมายเลขช่อง 1, 2 หรือ 3 ซึ่งดูได้ทั้งบนบอร์ดและในการ์ด Vernier ของ GoGo Code</span></li>
+  <li><span lang="en"><b>The Vernier firmware on the co-MCU.</b> Vernier sensors connect through the board's second chip, the co-MCU, which must run the Vernier firmware. While the co-MCU runs Vernier, the Multi and Configurable ports do not work.</span><span lang="th"><b>Co-MCU ต้องมีเฟิร์มแวร์ Vernier</b> บอร์ดใช้ชิปตัวที่สองหรือ Co-MCU เชื่อมต่อกับเซ็นเซอร์ Vernier เราจึงต้องลงเฟิร์มแวร์ Vernier ไว้บนชิปนี้ ระหว่างใช้ Vernier พอร์ตมัลติกับพอร์ตที่ตั้งค่าได้จะใช้งานไม่ได้</span></li>
+  <li><span lang="en"><b>A paired sensor.</b> Pair the sensor on the board's Vernier screen. Each paired sensor gets a slot number, 1, 2 or 3, shown on the board and on the Vernier card in GoGo Code.</span><span lang="th"><b>จับคู่เซ็นเซอร์</b> เปิดหน้า Vernier บนบอร์ดแล้วจับคู่เซ็นเซอร์ พอจับคู่เสร็จ เซ็นเซอร์จะได้หมายเลขช่อง 1, 2 หรือ 3 เราดูหมายเลขได้จากหน้าบอร์ดหรือการ์ด Vernier ใน GoGo Code</span></li>
 </ol>
 
 <h2><span lang="en">The value</span><span lang="th">ค่าที่ได้</span></h2>
@@ -67,7 +67,7 @@
     <p lang="th">เมื่อจับคู่เซ็นเซอร์อุณหภูมิไว้สองตัว บอร์ดจะบี๊บวินาทีละครั้งตลอดเวลาที่เซ็นเซอร์ในช่อง 1 ร้อนกว่าเซ็นเซอร์ในช่อง 2 ลองจุ่มเซ็นเซอร์ตัวหนึ่งในน้ำอุ่นและอีกตัวในน้ำเย็นดู</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   forever
   [
     _if ( vernier_slot 1 &quot;temperature&quot; &gt; vernier_slot 2 &quot;temperature&quot; )
@@ -87,7 +87,7 @@ end</code></pre></details>
 <p lang="th">บล็อก Vernier ใช้ได้กับเฟิร์มแวร์ 4.0 ขึ้นไปเท่านั้น GoGo Code จึงแสดงหมวดย่อย Vernier เมื่อบอร์ดที่ต่ออยู่ใช้เฟิร์มแวร์ 4.0 ขึ้นไป หรือเมื่อยังไม่ได้ต่อบอร์ด</p>
 <h3><span lang="en">The Multi port stopped working</span><span lang="th">พอร์ตมัลติใช้งานไม่ได้</span></h3>
 <p lang="en">The co-MCU runs either Tasmota or the Vernier firmware, not both. While it runs Vernier, the Multi &amp; Configurable blocks do not work.</p>
-<p lang="th">Co-MCU ใช้ได้ทีละอย่าง คือ Tasmota หรือเฟิร์มแวร์ Vernier อย่างใดอย่างหนึ่ง ระหว่างที่ใช้ Vernier อยู่ บล็อกมัลติและพอร์ตที่ตั้งค่าได้จึงทำงานไม่ได้</p>
+<p lang="th">Co-MCU ลงเฟิร์มแวร์ได้ทีละแบบ ถ้าลง Vernier ไว้ บล็อกมัลติและพอร์ตที่ตั้งค่าได้จะใช้ไม่ได้ เพราะบล็อกเหล่านั้นต้องใช้ Tasmota</p>
 
 <h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
 <ul class="see">
@@ -97,9 +97,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

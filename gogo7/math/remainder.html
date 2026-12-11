@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a><ul><li><a href="../math/arithmetic.html">+ − * /</a></li><li><a href="../math/random.html"><span lang="en">pick random</span><span lang="th">สุ่มตัวเลขจาก</span></a></li><li><a href="../math/remainder.html" aria-current="page"><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></a></li><li><a href="../math/map-constrain.html"><span lang="en">map and constrain</span><span lang="th">map และ constrain</span></a></li></ul></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../math.html"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a><span aria-hidden="true">›</span><span><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></span></nav><h1><span lang="en">remainder of</span><span lang="th">เศษของการหาร</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-math_modulo-en.png" width="223" height="48" alt="remainder of 10 / 3 block" loading="lazy"><img lang="th" src="../img/blocks/b-math_modulo-th.png" width="237" height="48" alt="บล็อก เศษของการหาร 10 / 3" loading="lazy"></div>
 <p class="lead" lang="en">Divides the first number by the second and gives back what is left over. 10 / 3 is 3 with 1 left over, so "remainder of 10 / 3" gives 1.</p>
-<p class="lead" lang="th">บล็อกนี้นำตัวเลขแรกไปหารด้วยตัวเลขที่สอง แล้วให้ผลเป็นเศษที่เหลือ เช่น 10 หารด้วย 3 ได้ 3 เหลือเศษ 1 บล็อก “เศษของการหาร 10 / 3” จึงได้ 1</p>
+<p class="lead" lang="th">ลองหาร 10 ด้วย 3 จะได้ 3 และเหลือเศษ 1 บล็อก “เศษของการหาร 10 / 3” ให้ค่า 1 เพราะเรากำลังถามว่าเหลือเศษเท่าไร</p>
 
 <h2><span lang="en">What it is good for</span><span lang="th">ใช้ทำอะไรได้บ้าง</span></h2>
 <ul>
@@ -40,16 +40,16 @@
 
 <h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-math-toggle-en.png" width="582" height="649" alt="to start, forever: if switch 1 just pressed do one time: increase presses by 1; if remainder of presses / 2 = 1, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-math-toggle-th.png" width="600" height="649" alt="กำหนด start วนซ้ำตลอด: ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ เพิ่มค่า presses ทีละ 1 ถ้า เศษของการหาร presses / 2 = 1 สั่งงานเอาต์พุต 1 ให้เปิด นอกเหนือจากนี้ สั่งงานเอาต์พุต 1 ให้ปิด ครั้งเดียว" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-math-toggle-en.png" width="582" height="649" alt="to start, forever: if switch 1 just pressed do one time: increase presses by 1; if remainder of presses / 2 = 1, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-math-toggle-th.png" width="600" height="649" alt="ใน “กำหนด start” ให้วนตรวจสวิทช์ 1 เมื่อเริ่มกด ให้นับเพิ่มใน presses หนึ่งครั้ง ถ้าหาร presses ด้วย 2 แล้วเหลือเศษ 1 ให้เปิดเอาต์พุต 1 ถ้าได้เศษอื่นให้ปิด" loading="lazy"></div>
   <div>
     <h3><span lang="en">One button, on and off</span><span lang="th">ปุ่มเดียว ทั้งเปิดและปิด</span></h3>
     <p lang="en">The variable <b>presses</b> counts the presses of the button on port 1. After an odd number of presses the remainder is 1 and output 1 turns on. After an even number it is 0 and output 1 turns off. So each press switches the light the other way.</p>
-    <p lang="th">ตัวแปร <b>presses</b> ใช้นับว่าเรากดปุ่มที่พอร์ต 1 ไปกี่ครั้งแล้ว ถ้ากดไปเป็นจำนวนคี่ครั้ง เศษจะเป็น 1 เอาต์พุต 1 ก็จะเปิด แต่ถ้ากดเป็นจำนวนคู่ครั้ง เศษจะเป็น 0 เอาต์พุต 1 ก็จะปิด กดแต่ละครั้งไฟจึงสลับจากเปิดเป็นปิด หรือจากปิดเป็นเปิด</p>
+    <p lang="th">เราใช้ <b>presses</b> นับจำนวนครั้งที่กดปุ่มที่พอร์ต 1 ถ้ากดมาเป็นจำนวนคี่ หารด้วย 2 จะเหลือเศษ 1 โปรแกรมจึงเปิดเอาต์พุต 1 ถ้ากดมาเป็นจำนวนคู่ จะเหลือเศษ 0 และโปรแกรมจะปิดเอาต์พุต กดแต่ละครั้ง ไฟจึงสลับระหว่างติดกับดับ</p>
     <p lang="en">Try changing 2 to 3. Now the light is on after one press out of every three.</p>
     <p lang="th">ลองเปลี่ยน 2 เป็น 3 ดู คราวนี้ในทุก ๆ สามครั้งที่กด ไฟจะติดหลังการกดแค่ครั้งเดียว</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
 set presses 0
   forever
   [
@@ -75,7 +75,7 @@ end</code></pre></details>
 <p lang="th">สาเหตุคือตัวเลขที่สองเป็น 0 การหาเศษจากการหารด้วย 0 ไม่มีคำตอบ บล็อกจึงให้ผลเป็น 0 ถ้าใส่ตัวแปรไว้ในช่องที่สอง ก็ต้องระวังเป็นพิเศษ เพราะตัวแปรทุกตัวเริ่มต้นที่ 0 จนกว่าเราจะกำหนดค่าให้</p>
 <h3><span lang="en">The light changes many times for one press</span><span lang="th">กดครั้งเดียว แต่ไฟสลับไปหลายครั้ง</span></h3>
 <p lang="en">If the counter goes up inside a plain "if", it counts many times while the button is held. Count with "if switch just pressed" or "if becomes true", as in the example.</p>
-<p lang="th">ถ้าเราใส่บล็อกเพิ่มค่าตัวนับไว้ในบล็อก “ถ้า” ธรรมดา ตัวนับจะเพิ่มขึ้นหลายครั้งตลอดเวลาที่กดปุ่มค้างไว้ จึงควรนับด้วยบล็อก “ถ้าสวิทช์พึ่งจะถูกกด” หรือ “ถ้า กลายเป็นจริง” แบบในตัวอย่าง</p>
+<p lang="th">ถ้าใส่บล็อกเพิ่มตัวนับไว้ใน “ถ้า” ธรรมดา โปรแกรมจะนับเพิ่มหลายรอบระหว่างที่กดปุ่มค้าง ถ้าอยากนับแค่ครั้งเดียว ให้ใช้ “ถ้าสวิทช์พึ่งจะถูกกด” หรือ “ถ้า กลายเป็นจริง” แบบในตัวอย่าง</p>
 
 <details class="code">
   <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
@@ -90,9 +90,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

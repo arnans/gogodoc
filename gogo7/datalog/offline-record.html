@@ -29,14 +29,14 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a><ul><li><a href="../datalog/cloud-record.html">cloud record</a></li><li><a href="../datalog/offline-record.html" aria-current="page">offline record</a></li></ul></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../datalog.html">Data Logging</a><span aria-hidden="true">›</span><span>offline record</span></nav><h1>offline record</h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-datalog_offline_record-en.png" width="213" height="64" alt="offline record 10 as ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-datalog_offline_record-th.png" width="213" height="64" alt="บล็อก offline record 10 as ( )" loading="lazy"></div>
 <p class="lead" lang="en">Keeps a reading in the board's own memory. It needs no Wi-Fi, so the board can record outdoors or anywhere, and we bring the records into Data Lab afterwards.</p>
-<p class="lead" lang="th">เก็บค่าที่อ่านได้ไว้ในหน่วยความจำของบอร์ดเอง โดยไม่ต้องใช้ Wi-Fi เราจึงนำบอร์ดไปบันทึกข้อมูลนอกห้องหรือที่ไหนก็ได้ แล้วค่อยนำข้อมูลเข้า Data Lab ทีหลัง</p>
+<p class="lead" lang="th">ถ้าต้องเอาบอร์ดไปวัดค่าในที่ที่ไม่มี Wi-Fi ให้ใช้บล็อกนี้บันทึกข้อมูลไว้ในหน่วยความจำของบอร์ดก่อน พอกลับมาแล้วค่อยนำข้อมูลเข้า Data Lab เพื่อเปิดดู</p>
 
 <h2><span lang="en">The inputs</span><span lang="th">สิ่งที่ใส่ในบล็อก</span></h2>
 <dl class="vals">
   <dt><span lang="en">The value</span><span lang="th">ค่าที่จะบันทึก</span></dt>
   <dd><span lang="en">A number or a true-or-false answer, usually a sensor block.</span><span lang="th">ตัวเลข หรือค่าจริงเท็จ ส่วนใหญ่เรามักใส่บล็อกเซ็นเซอร์ลงไป</span></dd>
   <dt>as</dt>
-  <dd><span lang="en">The field name. English letters, digits and <code>_</code>, not starting with a digit. If it is empty, nothing is recorded.</span><span lang="th">ชื่อฟิลด์ ซึ่งต้องใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> เท่านั้น และห้ามขึ้นต้นด้วยตัวเลข ถ้าเว้นว่างไว้ บล็อกจะไม่บันทึกอะไรเลย</span></dd>
+  <dd><span lang="en">The field name. English letters, digits and <code>_</code>, not starting with a digit. If it is empty, nothing is recorded.</span><span lang="th">ตั้งชื่อฟิลด์ที่จะเก็บค่า ชื่อใช้ได้เฉพาะตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> และห้ามขึ้นต้นด้วยตัวเลข ถ้าเว้นว่างไว้ บล็อกจะไม่บันทึกค่า</span></dd>
   <dt><span lang="en">How much fits</span><span lang="th">เก็บได้มากแค่ไหน</span></dt>
   <dd><span lang="en">About 300,000 records.</span><span lang="th">ประมาณ 300,000 รายการ</span></dd>
 </dl>
@@ -47,10 +47,10 @@
   <div>
     <h3><span lang="en">Light through the day</span><span lang="th">แสงตลอดทั้งวัน</span></h3>
     <p lang="en">Every 10 seconds, the board records how bright it is as <code>light</code>. Leave it by a window for a day, then upload the records and see when the sun was brightest. At one record every 10 seconds, 300,000 records last more than a month.</p>
-    <p lang="th">บอร์ดจะบันทึกความสว่างในชื่อ <code>light</code> ทุก ๆ 10 วินาที ลองวางบอร์ดไว้ริมหน้าต่างสักหนึ่งวัน แล้วอัปโหลดข้อมูลมาดูว่าช่วงไหนแดดจัดที่สุด ถ้าบันทึกทุก 10 วินาทีแบบนี้ 300,000 รายการจะเก็บได้นานกว่าหนึ่งเดือน</p>
+    <p lang="th">ทุก ๆ 10 วินาที บอร์ดจะบันทึกค่าความสว่างหนึ่งค่าในฟิลด์ <code>light</code> ลองวางบอร์ดริมหน้าต่างไว้หนึ่งวัน แล้วอัปโหลดข้อมูลมาดูว่าช่วงไหนแดดจัดที่สุด ถ้าบันทึกทุก 10 วินาที พื้นที่สำหรับ 300,000 รายการจะเก็บข้อมูลได้นานกว่าหนึ่งเดือน</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   forever
   [
     offlinerecord ((readboardsensor 1)) &quot;light&quot;
@@ -81,9 +81,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

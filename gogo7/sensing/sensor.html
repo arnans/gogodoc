@@ -29,14 +29,14 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><ul><li><a href="../sensing/sensor.html" aria-current="page"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../sensing/switch-pressed.html"><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></a></li><li><a href="../sensing/switch-just-pressed.html"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li><li><a href="../sensing/illuminance.html">illuminance</a></li></ul></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sensing.html"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><span aria-hidden="true">›</span><span><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></span></nav><h1><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/sensor-en.png" width="152" height="48" alt="sensor 1 block" loading="lazy"><img lang="th" src="../img/blocks/sensor-th.png" width="162" height="48" alt="บล็อก เซ็นเซอร์ 1" loading="lazy"></div>
 <p class="lead" lang="en">Reports the reading of the sensor plugged into sensor port 1, 2, 3 or 4.</p>
-<p class="lead" lang="th">บอกค่าที่อ่านได้จากเซ็นเซอร์ที่เสียบไว้ที่พอร์ตเซ็นเซอร์ 1, 2, 3 หรือ 4</p>
+<p class="lead" lang="th">บอร์ดมีพอร์ตเซ็นเซอร์หมายเลข 1 ถึง 4 เราเสียบเซ็นเซอร์ไว้ที่ช่องไหน ก็เลือกหมายเลขเดียวกันในบล็อกนี้ แล้วบล็อกจะบอกค่าที่อ่านได้จากช่องนั้น</p>
 
 <h2><span lang="en">The value</span><span lang="th">ค่าที่ได้</span></h2>
 <dl class="vals">
   <dt><span lang="en">Range</span><span lang="th">ช่วงค่า</span></dt>
   <dd><span lang="en">0 to 1023</span><span lang="th">0 ถึง 1023</span></dd>
   <dt><span lang="en">Meaning</span><span lang="th">ความหมาย</span></dt>
-  <dd><span lang="en">A relative number, not a unit like °C. A signal of 0 V reads 0 and 5 V reads 1023, about 200 for each volt.</span><span lang="th">เป็นตัวเลขเปรียบเทียบ ไม่ได้มีหน่วยวัดอย่าง °C ถ้าสัญญาณเป็น 0 V จะอ่านได้ 0 ถ้าเป็น 5 V จะอ่านได้ 1023 หรือประมาณโวลต์ละ 200</span></dd>
+  <dd><span lang="en">A relative number, not a unit like °C. A signal of 0 V reads 0 and 5 V reads 1023, about 200 for each volt.</span><span lang="th">ค่าที่บล็อกอ่านได้ไม่มีหน่วยอย่าง °C ถ้าสัญญาณเข้าเป็น 0 V จะอ่านได้ 0 ถ้าเป็น 5 V จะอ่านได้ 1023 ตัวเลขจึงเพิ่มขึ้นประมาณ 200 เมื่อแรงดันเพิ่มขึ้น 1 V</span></dd>
   <dt><span lang="en">Updates</span><span lang="th">การอัปเดต</span></dt>
   <dd><span lang="en">Every 25 ms. Readings are raw, not smoothed.</span><span lang="th">อัปเดตทุก 25 มิลลิวินาที และเป็นค่าดิบที่ยังไม่ได้ปรับให้เรียบ</span></dd>
   <dt><span lang="en">Empty port</span><span lang="th">พอร์ตว่าง</span></dt>
@@ -60,7 +60,7 @@
   </div>
 </div>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-sensor-output-en.png" width="417" height="513" alt="to start, forever: if sensor 1 &gt; 500, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-sensor-output-th.png" width="429" height="513" alt="กำหนด start วนซ้ำตลอด: ถ้า เซ็นเซอร์ 1 &gt; 500 สั่งงานเอาต์พุต 1 ให้เปิด นอกเหนือจากนี้ สั่งงานเอาต์พุต 1 ให้ปิด" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-sensor-output-en.png" width="417" height="513" alt="to start, forever: if sensor 1 &gt; 500, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-sensor-output-th.png" width="429" height="513" alt="ใน “กำหนด start” ให้วนตรวจค่าจากเซ็นเซอร์ 1 ถ้าสูงกว่า 500 ให้เปิดเอาต์พุต 1 ถ้าไม่เกิน 500 ให้ปิด" loading="lazy"></div>
   <div>
     <h3><span lang="en">Switch an output with a sensor</span><span lang="th">ใช้เซ็นเซอร์เปิดปิดเอาต์พุต</span></h3>
     <p lang="en">Output 1 is on while the reading is above 500 and off the rest of the time. A motor or a light on output 1 shows the result.</p>
@@ -101,9 +101,9 @@
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

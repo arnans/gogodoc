@@ -29,14 +29,14 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a><ul><li><a href="../datalog/cloud-record.html" aria-current="page">cloud record</a></li><li><a href="../datalog/offline-record.html">offline record</a></li></ul></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../datalog.html">Data Logging</a><span aria-hidden="true">›</span><span>cloud record</span></nav><h1>cloud record</h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-datalog_public_cloud_record-en.png" width="373" height="64" alt="public cloud record 10 as ( ) into channel ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-datalog_public_cloud_record-th.png" width="373" height="64" alt="บล็อก public cloud record 10 as ( ) into channel ( )" loading="lazy"></div>
 <p class="lead" lang="en">Sends a reading to the GoGo cloud, where Data Lab in GoGo Code draws it as a chart. "public cloud record" puts it in a channel that anyone can open by name. "cloud record" keeps it in our own account.</p>
-<p class="lead" lang="th">ส่งค่าที่อ่านได้ขึ้นไปเก็บบนคลาวด์ของ GoGo แล้ว Data Lab ใน GoGo Code ก็จะวาดค่าเหล่านั้นเป็นกราฟให้ บล็อก "public cloud record" เก็บข้อมูลไว้ในช่องสาธารณะที่ใครรู้ชื่อก็เปิดดูได้ ส่วนบล็อก "cloud record" เก็บไว้ในบัญชีของเราเอง</p>
+<p class="lead" lang="th">เมื่อส่งค่าจากบอร์ดไปเก็บบนคลาวด์ของ GoGo เราจะเปิดดูเป็นกราฟใน Data Lab ได้ ถ้าใช้ “public cloud record” คนที่รู้ชื่อช่องก็เปิดดูข้อมูลได้ ส่วน “cloud record” ใช้เก็บข้อมูลในบัญชีของเราเอง</p>
 
 <h2><span lang="en">The inputs</span><span lang="th">สิ่งที่ใส่ในบล็อก</span></h2>
 <dl class="vals">
   <dt><span lang="en">The value</span><span lang="th">ค่าที่จะบันทึก</span></dt>
   <dd><span lang="en">A number or a true-or-false answer, usually a sensor block such as "temperature (°C)".</span><span lang="th">ตัวเลข หรือค่าจริงเท็จ ส่วนใหญ่เรามักใส่บล็อกเซ็นเซอร์ลงไป เช่น "temperature (°C)"</span></dd>
   <dt>as</dt>
-  <dd><span lang="en">The field name: one line on the chart. English letters, digits and <code>_</code>, not starting with a digit. If it is empty, nothing is recorded.</span><span lang="th">ชื่อฟิลด์ ซึ่งแต่ละชื่อจะเป็นเส้นหนึ่งเส้นบนกราฟ ชื่อต้องใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> เท่านั้น และห้ามขึ้นต้นด้วยตัวเลข ถ้าเว้นว่างไว้ บล็อกจะไม่บันทึกอะไรเลย</span></dd>
+  <dd><span lang="en">The field name: one line on the chart. English letters, digits and <code>_</code>, not starting with a digit. If it is empty, nothing is recorded.</span><span lang="th">ตั้งชื่อฟิลด์ให้ค่าที่จะเก็บ แต่ละฟิลด์จะแสดงเป็นเส้นหนึ่งเส้นบนกราฟ ใช้ได้เฉพาะตัวอักษรภาษาอังกฤษ ตัวเลข และ <code>_</code> แต่ห้ามขึ้นต้นด้วยตัวเลข ถ้าเว้นชื่อไว้ บล็อกจะไม่บันทึกค่า</span></dd>
   <dt>into channel</dt>
   <dd><span lang="en">Only in "public cloud record": the channel's name, with the same rules. Everyone who types this name in Data Lab sees the data, so choose one that other groups won't.</span><span lang="th">ช่องนี้มีเฉพาะในบล็อก "public cloud record" ใช้ใส่ชื่อช่อง โดยตั้งชื่อตามกติกาเดียวกับชื่อฟิลด์ ใครที่พิมพ์ชื่อนี้ใน Data Lab ก็จะเห็นข้อมูลของเรา เราจึงควรตั้งชื่อที่กลุ่มอื่นไม่น่าจะใช้ซ้ำ</span></dd>
 </dl>
@@ -47,7 +47,7 @@
   <div>
     <h3><span lang="en">Record the temperature</span><span lang="th">บันทึกอุณหภูมิ</span></h3>
     <p lang="en">Once a second, the board records its temperature as <code>temp</code> in the channel <code>gogo_lab7</code>. Change the channel to a name of our own, download, and then open the chart as shown below.</p>
-    <p lang="th">บอร์ดจะบันทึกอุณหภูมิในชื่อ <code>temp</code> ลงช่อง <code>gogo_lab7</code> วินาทีละครั้ง ให้เปลี่ยนชื่อช่องเป็นชื่อของกลุ่มเราเอง แล้วดาวน์โหลดโปรแกรม จากนั้นเปิดดูกราฟตามขั้นตอนด้านล่าง</p>
+    <p lang="th">ในแต่ละวินาที บอร์ดจะเก็บค่าอุณหภูมิหนึ่งค่าในฟิลด์ <code>temp</code> ของช่อง <code>gogo_lab7</code> ตอนลองทำ ให้เปลี่ยนชื่อช่องเป็นชื่อของกลุ่มเรา ดาวน์โหลดโปรแกรมลงบอร์ด แล้วดูกราฟตามขั้นตอนด้านล่าง</p>
   </div>
 </div>
 <div class="ex">
@@ -58,7 +58,7 @@
     <p lang="th">ถ้าใช้บล็อกบันทึกสองตัวที่ตั้งชื่อต่างกันในช่องเดียวกัน ก็จะได้ฟิลด์สองฟิลด์ ลองเป่าลมหายใจเบา ๆ ใส่บอร์ด แล้วดูเส้นทั้งสองขยับตาม</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   forever
   [
     publiccloudrecord ((readboardsensor 2)) &quot;temp&quot; &quot;gogo_lab7&quot;
@@ -81,7 +81,7 @@ end</code></pre></details>
 <h2 id="private"><span lang="en">Our own account: cloud record</span><span lang="th">เก็บในบัญชีของเรา: cloud record</span></h2>
 <div class="pic"><img lang="en" src="../img/blocks/b-datalog_cloud_record-en.png" width="209" height="64" alt="cloud record 10 as ( ) block" loading="lazy"><img lang="th" src="../img/blocks/b-datalog_cloud_record-th.png" width="209" height="64" alt="บล็อก cloud record 10 as ( )" loading="lazy"></div>
 <p lang="en">"cloud record" has no channel: the data goes into the account we are signed in with. <b>Sign in to GoGo Code before downloading.</b> If we aren't signed in, the editor warns that it can't store the data. In Data Lab, switch <b>Public Log</b> to <b>Private Log</b> to see it. The switch works only while we are signed in.</p>
-<p lang="th">บล็อก "cloud record" ไม่มีช่องให้ใส่ชื่อช่อง เพราะข้อมูลจะไปเก็บในบัญชีที่เราเข้าสู่ระบบไว้ <b>เราจึงต้องเข้าสู่ระบบ GoGo Code ก่อนดาวน์โหลดโปรแกรม</b> ถ้ายังไม่ได้เข้าสู่ระบบ GoGo Code จะขึ้นข้อความเตือนว่าเก็บข้อมูลไม่ได้ เวลาดูข้อมูลใน Data Lab ให้เปลี่ยนปุ่มสลับจาก <b>สาธารณะ</b> เป็น <b>ส่วนตัว</b> ปุ่มสลับนี้จะใช้ได้ก็ต่อเมื่อเราเข้าสู่ระบบอยู่</p>
+<p lang="th">เมื่อใช้ “cloud record” บอร์ดจะเก็บข้อมูลในบัญชีที่เราใช้ลงชื่อเข้า GoGo Code จึงไม่มีช่องให้ตั้งชื่อช่องเก็บข้อมูล <b>เราจึงต้องเข้าสู่ระบบ GoGo Code ก่อนดาวน์โหลดโปรแกรม</b> ถ้าข้ามขั้นนี้ GoGo Code จะเตือนว่าเก็บข้อมูลไม่ได้ พอเปิด Data Lab ให้สลับจาก <b>สาธารณะ</b> เป็น <b>ส่วนตัว</b> ขณะที่ยังเข้าสู่ระบบอยู่</p>
 <div class="ex">
   <div class="pic"><img lang="en" src="../img/blocks/ex-datalog-private-en.png" width="398" height="281" alt="to start, forever: cloud record temperature as temp, wait 1000 ms" loading="lazy"><img lang="th" src="../img/blocks/ex-datalog-private-th.png" width="400" height="281" alt="กำหนด start วนซ้ำตลอด: cloud record temperature as temp รอ 1000 มิลลิวินาที" loading="lazy"></div>
   <div>
@@ -103,7 +103,7 @@ end</code></pre></details>
 <p lang="th">แสดงว่ามีกลุ่มอื่นใช้ช่องสาธารณะชื่อเดียวกับเรา ให้แต่ละกลุ่มตั้งชื่อช่องของตัวเอง</p>
 <h3><span lang="en">Recording with no wait</span><span lang="th">บันทึกโดยไม่ใส่บล็อกรอ</span></h3>
 <p lang="en">Without a "wait" in the loop, the board sends readings as fast as it can, far more than a chart needs. Wait 1000 ms or more between readings.</p>
-<p lang="th">ถ้าในลูปไม่มีบล็อก "รอ" บอร์ดจะส่งข้อมูลถี่ที่สุดเท่าที่ทำได้ ซึ่งมากเกินกว่าที่กราฟต้องใช้ไปมาก เราจึงควรรออย่างน้อย 1000 มิลลิวินาทีก่อนบันทึกครั้งถัดไป</p>
+<p lang="th">ถ้าลูปไม่มีบล็อก “รอ” บอร์ดจะส่งข้อมูลทุกครั้งที่วน กราฟจึงได้ข้อมูลถี่เกินจำเป็น ลองคั่นให้รออย่างน้อย 1000 มิลลิวินาทีก่อนบันทึกครั้งถัดไป</p>
 
 <h2><span lang="en">See also</span><span lang="th">ดูเพิ่มเติม</span></h2>
 <ul class="see">
@@ -113,9 +113,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

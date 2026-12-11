@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><ul><li><a href="../loops/forever.html"><span lang="en">forever</span><span lang="th">วนซ้ำตลอด</span></a></li><li><a href="../loops/repeat.html" aria-current="page"><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></a></li><li><a href="../loops/wait-until.html"><span lang="en">wait until</span><span lang="th">รอจนกว่า</span></a></li><li><a href="../loops/while.html"><span lang="en">while, repeat until, break</span><span lang="th">ทำซ้ำขณะที่ ทำซ้ำจนกระทั่ง ออกจากการวนซ้ำ</span></a></li></ul></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../loops.html"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a><span aria-hidden="true">›</span><span><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></span></nav><h1><span lang="en">repeat</span><span lang="th">ทำซ้ำ ครั้ง</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-control_repeat-en.png" width="175" height="120" alt="repeat 10 time(s) do block" loading="lazy"><img lang="th" src="../img/blocks/b-control_repeat-th.png" width="168" height="120" alt="บล็อก ทำซ้ำ 10 ครั้ง ทำ" loading="lazy"></div>
 <p class="lead" lang="en">Runs the blocks inside it the chosen number of times, then the program goes on to the block below.</p>
-<p class="lead" lang="th">ทำงานตามบล็อกข้างในจนครบจำนวนครั้งที่เลือก แล้วโปรแกรมจึงไปทำบล็อกที่อยู่ข้างใต้</p>
+<p class="lead" lang="th">ถ้าอยากให้บอร์ดทำงานจำนวนครั้งที่แน่นอน เช่น บี๊บสามครั้ง ให้ใส่คำสั่งไว้ในบล็อกทำซ้ำแล้วกำหนดจำนวนรอบ พอทำครบ โปรแกรมจึงไปต่อที่บล็อกใต้ลูป</p>
 
 <h2><span lang="en">The count</span><span lang="th">จำนวนครั้ง</span></h2>
 <dl class="vals">
@@ -47,12 +47,12 @@
   <div>
     <h3><span lang="en">Blink five times</span><span lang="th">กะพริบห้าครั้ง</span></h3>
     <p lang="en">A light on output 1 blinks five times: half a second on, half a second off. Then the loop is done, the program reaches the end, and the board turns all outputs off.</p>
-    <p lang="th">ไฟที่ต่อกับเอาต์พุต 1 จะกะพริบห้าครั้ง ติดครึ่งวินาที ดับครึ่งวินาที พอครบห้ารอบ ลูปก็จบ โปรแกรมทำงานมาถึงตอนท้าย แล้วบอร์ดก็ปิดเอาต์พุตทั้งหมดเอง</p>
+    <p lang="th">ไฟที่เอาต์พุต 1 จะกะพริบห้ารอบ รอบหนึ่งติดครึ่งวินาทีแล้วดับครึ่งวินาที พอครบห้ารอบ โปรแกรมจะออกจากลูป เมื่อทำงานจนจบ บอร์ดจะปิดเอาต์พุตทุกช่องเอง</p>
     <p lang="en">"talk to output 1" sits above the loop, because it needs to run only once.</p>
     <p lang="th">เราวางบล็อก “สั่งงานเอาต์พุต 1” ไว้เหนือลูป เพราะสั่งแค่ครั้งเดียวก็พอ</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   output1,
   repeat 5
   [
@@ -72,7 +72,7 @@ end</code></pre></details>
 <p lang="th">ถ้าจำนวนครั้งมาจากการคำนวณ บอร์ดจะตัดทศนิยมทิ้ง เช่น 27 / 10 ได้ 2.7 ก็จะทำซ้ำแค่ 2 ครั้ง ถ้าอยากได้ 3 ครั้ง ให้ใช้บล็อก<a href="../math/arithmetic.html#round">ปัดเศษ</a>ก่อน</p>
 <h3><span lang="en">The download fails with "the expression seems incomplete"</span><span lang="th">ดาวน์โหลดไม่ผ่าน และขึ้นข้อความ “the expression seems incomplete”</span></h3>
 <p lang="en">A "repeat" with nothing inside does not compile. Put at least one block inside.</p>
-<p lang="th">บล็อก “ทำซ้ำ” ที่ไม่มีบล็อกอยู่ข้างในจะคอมไพล์ไม่ผ่าน ให้ใส่บล็อกไว้ข้างในอย่างน้อยหนึ่งบล็อก</p>
+<p lang="th">ถ้า GoGo Code แจ้งว่าคอมไพล์ไม่ผ่าน ให้ดูว่าบล็อก “ทำซ้ำ” ว่างอยู่ไหม โปรแกรมต้องมีคำสั่งให้ทำอย่างน้อยหนึ่งบล็อกในแต่ละรอบ</p>
 
 <details class="code">
   <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
@@ -87,9 +87,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

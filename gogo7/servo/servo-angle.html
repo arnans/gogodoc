@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a><ul><li><a href="../servo/talk-to-servo-relay.html"><span lang="en">talk to servo/relay</span><span lang="th">สั่งงานพอร์ทเซอร์โว/รีเลย์</span></a></li><li><a href="../servo/servo-angle.html" aria-current="page"><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></a></li><li><a href="../servo/relay.html"><span lang="en">relay</span><span lang="th">รีเลย์</span></a></li></ul></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../servo.html"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a><span aria-hidden="true">›</span><span><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></span></nav><h1><span lang="en">set servo angle</span><span lang="th">ตั้งมุมเซอร์โว</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-servorelay_servo_set_angle-en.png" width="268" height="64" alt="set servo angle 90 degrees block" loading="lazy"><img lang="th" src="../img/blocks/b-servorelay_servo_set_angle-th.png" width="223" height="64" alt="บล็อก ตั้งมุมเซอร์โว 90 องศา" loading="lazy"></div>
 <p class="lead" lang="en">Turns the servo on the chosen servo/relay ports to an angle from 0 to 180 degrees. The servo holds that angle while the program runs.</p>
-<p class="lead" lang="th">ใช้หมุนเซอร์โวบนพอร์ตเซอร์โว/รีเลย์ที่เลือกไว้ไปที่มุมใดก็ได้ตั้งแต่ 0 ถึง 180 องศา แล้วเซอร์โวจะค้างอยู่ที่มุมนั้นตลอดเวลาที่โปรแกรมยังทำงานอยู่</p>
+<p class="lead" lang="th">เลือกพอร์ตเซอร์โว/รีเลย์ที่ต่ออุปกรณ์ไว้ แล้วใส่มุมตั้งแต่ 0 ถึง 180 องศา แขนจะหมุนไปที่มุมที่เราใส่แล้วค้างอยู่อย่างนั้นระหว่างที่โปรแกรมยังทำงาน</p>
 
 <h2><span lang="en">The angle</span><span lang="th">มุม</span></h2>
 <dl class="vals">
@@ -54,7 +54,7 @@
 <h2 id="read"><span lang="en">Reading the angle</span><span lang="th">อ่านค่ามุม</span></h2>
 <div class="pic"><img lang="en" src="../img/blocks/b-servorelay_servo_get_angle-en.png" width="190" height="48" alt="servo angle 1 block" loading="lazy"><img lang="th" src="../img/blocks/b-servorelay_servo_get_angle-th.png" width="175" height="48" alt="บล็อก มุมเซอร์โว 1" loading="lazy"></div>
 <p lang="en">"servo angle" reports the last angle set on a port, chosen from the list. "servo angle ( )" does the same with the port number in a slot. Both report the angle the program asked for; the board does not measure the arm.</p>
-<p lang="th">"มุมเซอร์โว" บอกมุมล่าสุดที่ตั้งไว้ให้พอร์ตซึ่งเราเลือกจากรายการ ส่วน "มุมเซอร์โว ( )" ก็ทำแบบเดียวกัน แต่ใส่หมายเลขพอร์ตลงในช่อง ทั้งสองบล็อกบอกแค่มุมที่โปรแกรมสั่งไว้ บอร์ดไม่ได้วัดตำแหน่งจริงของแขนเซอร์โว</p>
+<p lang="th">ถ้าใช้ “มุมเซอร์โว” ให้เลือกพอร์ตจากเมนู ถ้าใช้ “มุมเซอร์โว ( )” ให้ใส่หมายเลขพอร์ตลงในช่อง ทั้งสองบล็อกบอกมุมล่าสุดที่โปรแกรมสั่งไว้ ส่วนตำแหน่งจริงของแขนเซอร์โว บอร์ดไม่ได้วัดให้</p>
 
 <h2><span lang="en">Examples</span><span lang="th">ตัวอย่าง</span></h2>
 <div class="ex">
@@ -62,7 +62,7 @@
   <div>
     <h3><span lang="en">Wave from end to end</span><span lang="th">โบกไปมาสุดทาง</span></h3>
     <p lang="en">The servo on port 1 swings to 0 degrees, waits a second, swings to 180 degrees, and waits again, over and over. The wait gives the arm time to get there.</p>
-    <p lang="th">เซอร์โวที่พอร์ต 1 หมุนไปที่ 0 องศา รอ 1 วินาที แล้วหมุนไปที่ 180 องศา รออีก 1 วินาที สลับกันไปเรื่อย ๆ ที่ต้องรอก็เพื่อให้แขนเซอร์โวมีเวลาหมุนไปถึงมุมที่สั่ง</p>
+    <p lang="th">ลองมองแขนเซอร์โวที่พอร์ต 1 จะเห็นว่าเริ่มที่ 0 องศา รอหนึ่งวินาที แล้วหมุนไป 180 องศา พอรออีกหนึ่งวินาทีก็หมุนกลับ บล็อกรอให้เวลาแขนหมุนไปถึงมุมที่สั่งในแต่ละครั้ง</p>
     <p lang="en">Try 45 and 135 for a smaller wave.</p>
     <p lang="th">ลองเปลี่ยนเป็น 45 กับ 135 แขนเซอร์โวจะโบกแคบลง</p>
   </div>
@@ -72,7 +72,7 @@
   <div>
     <h3><span lang="en">Two buttons steer the arm</span><span lang="th">ใช้ปุ่มสองปุ่มบังคับแขนเซอร์โว</span></h3>
     <p lang="en">The servo starts in the middle, at 90 degrees. Each press of the button on sensor port 1 adds 30 degrees, and each press of the button on sensor port 2 takes 30 away. The display shows the new angle each time.</p>
-    <p lang="th">เซอร์โวเริ่มที่ตรงกลาง คือ 90 องศา ทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 1 มุมจะเพิ่มขึ้น 30 องศา และทุกครั้งที่กดปุ่มที่พอร์ตเซ็นเซอร์ 2 มุมจะลดลง 30 องศา หน้าจอก็แสดงมุมใหม่ให้ดูทุกครั้ง</p>
+    <p lang="th">แขนเซอร์โวเริ่มที่ 90 องศาตรงกลาง ลองกดปุ่มที่พอร์ตเซ็นเซอร์ 1 มุมจะเพิ่มครั้งละ 30 องศา ถ้ากดปุ่มที่พอร์ต 2 มุมจะลดครั้งละ 30 องศา พอกดปุ่มแต่ละครั้ง หน้าจอก็จะแสดงมุมใหม่</p>
     <p lang="en">Press one button many times: the angle stops at 180 or at 0.</p>
     <p lang="th">ลองกดปุ่มเดียวกันซ้ำหลาย ๆ ครั้ง จะเห็นว่ามุมไปหยุดอยู่ที่ 180 หรือ 0</p>
   </div>
@@ -81,7 +81,7 @@
 <h2><span lang="en">Common mistakes</span><span lang="th">จุดที่มักพลาด</span></h2>
 <h3><span lang="en">The servo doesn't move</span><span lang="th">เซอร์โวไม่ขยับ</span></h3>
 <p lang="en">Check that "talk to servo/relay" comes first, with the box of the right port ticked. Then test the servo on the board's Servo Motors screen, without a program.</p>
-<p lang="th">ให้ดูก่อนว่ามี "สั่งงานพอร์ทเซอร์โว/รีเลย์" อยู่ข้างหน้าหรือไม่ และติ๊กช่องของพอร์ตที่เสียบเซอร์โวไว้หรือเปล่า จากนั้นลองทดสอบเซอร์โวที่หน้าจอ Servo Motors บนบอร์ด ซึ่งไม่ต้องใช้โปรแกรม</p>
+<p lang="th">ลองดูว่ามี “สั่งงานพอร์ทเซอร์โว/รีเลย์” อยู่ก่อนคำสั่งที่ใช้ตั้งมุม และเลือกพอร์ตตรงกับที่เสียบเซอร์โวไว้ไหม จากนั้นลองสั่งเซอร์โวจากหน้า Servo Motors บนบอร์ดโดยไม่ต้องรันโปรแกรม</p>
 <h3><span lang="en">The servo goes limp</span><span lang="th">เซอร์โวไม่มีแรง</span></h3>
 <p lang="en">The program has ended, and the servo signal stops when it does. If the arm must hold its place, keep the program running, for example with "forever".</p>
 <p lang="th">เป็นเพราะโปรแกรมทำงานจบแล้ว และสัญญาณเซอร์โวก็หยุดไปพร้อมกัน ถ้าอยากให้แขนเซอร์โวค้างตำแหน่งไว้ ต้องให้โปรแกรมทำงานต่อไปเรื่อย ๆ เช่น ใช้ "วนซ้ำตลอด"</p>
@@ -94,9 +94,9 @@
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

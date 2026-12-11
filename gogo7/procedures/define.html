@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><ul><li><a href="../procedures/start.html"><span lang="en">to start</span><span lang="th">กำหนด start</span></a></li><li><a href="../procedures/make.html"><span lang="en">to do something</span><span lang="th">กำหนด ทำอะไรบางอย่าง</span></a></li><li><a href="../procedures/return.html"><span lang="en">to … return</span><span lang="th">กำหนด … คืนค่า</span></a></li><li><a href="../procedures/define.html" aria-current="page"><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></a></li></ul></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../procedures.html"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a><span aria-hidden="true">›</span><span><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></span></nav><h1><span lang="en">define … as</span><span lang="th">นิยามเงื่อนไข … เป็น</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-action_define_operation_name-en.png" width="214" height="64" alt="define as name block" loading="lazy"><img lang="th" src="../img/blocks/b-action_define_operation_name-th.png" width="266" height="64" alt="บล็อก นิยามเงื่อนไข เป็น name" loading="lazy"></div>
 <p class="lead" lang="en">Gives a condition a name, such as "dark" for "sensor 1 &lt; 300". Then a small "dark ?" block can stand in for the whole condition, which makes "if" blocks easier to read.</p>
-<p class="lead" lang="th">ใช้ตั้งชื่อให้เงื่อนไข เช่น ตั้งชื่อ "dark" ให้เงื่อนไข "เซ็นเซอร์ 1 &lt; 300" จากนั้นเราก็ใช้บล็อกเล็ก ๆ "dark ?" แทนเงื่อนไขทั้งชุดได้ บล็อก "ถ้า" จึงอ่านเข้าใจง่ายขึ้น</p>
+<p class="lead" lang="th">ลองอ่าน “ถ้า dark” ดู จะเข้าใจทันทีว่ากำลังตรวจว่ามืดไหม เราใช้บล็อกนี้ตั้งชื่อ “dark” ให้เงื่อนไข “เซ็นเซอร์ 1 &lt; 300” แล้วนำบล็อก “dark ?” ไปใส่ในช่องของ “ถ้า” ได้</p>
 
 <h2><span lang="en">How to use it</span><span lang="th">วิธีใช้</span></h2>
 <ol>
@@ -41,7 +41,7 @@
 
 <h2><span lang="en">Example</span><span lang="th">ตัวอย่าง</span></h2>
 <div class="ex">
-  <div class="pic"><img lang="en" src="../img/blocks/ex-procedures-define-en.png" width="460" height="593" alt="define sensor 1 &amp;lt; 300 as dark. to start, forever: if dark ?, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-procedures-define-th.png" width="522" height="593" alt="นิยามเงื่อนไข เซ็นเซอร์ 1 &amp;lt; 300 เป็น dark กำหนด start วนซ้ำตลอด: ถ้า dark ? สั่งงานเอาต์พุต 1 ให้เปิด นอกเหนือจากนี้ สั่งงานเอาต์พุต 1 ให้ปิด" loading="lazy"></div>
+  <div class="pic"><img lang="en" src="../img/blocks/ex-procedures-define-en.png" width="460" height="593" alt="define sensor 1 &amp;lt; 300 as dark. to start, forever: if dark ?, talk to output 1, turn on; else talk to output 1, turn off" loading="lazy"><img lang="th" src="../img/blocks/ex-procedures-define-th.png" width="522" height="593" alt="นิยาม dark ว่าเซ็นเซอร์ 1 อ่านค่าได้ต่ำกว่า 300 ใน “กำหนด start” ให้วนตรวจว่า dark เป็นจริงไหม ถ้าเป็นจริงให้เปิดเอาต์พุต 1 นอกนั้นให้ปิด" loading="lazy"></div>
   <div>
     <h3><span lang="en">A light that comes on in the dark</span><span lang="th">ไฟที่เปิดเองเมื่อมืด</span></h3>
     <p lang="en">"dark" means sensor 1 reads below 300. While it is dark, output 1 is on; the rest of the time it is off. The "if" reads almost like a sentence: if dark, turn on.</p>
@@ -50,7 +50,7 @@
     <p lang="th">ถ้าวันหลังอยากเปลี่ยนเกณฑ์ ก็แก้ตัวเลขแค่ตัวเดียวในบล็อกนิยามเงื่อนไข แล้วบล็อก "dark ?" ทุกตัวก็จะเปลี่ยนตามไปเอง</p>
   </div>
 </div>
-<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary><pre><code>to start
+<details class="code"><summary><span lang="en">In the Code view</span><span lang="th">ดูโค้ดของตัวอย่าง</span></summary><pre><code>to start
   forever
   [
     _if dark
@@ -85,9 +85,9 @@ end</code></pre></details>
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

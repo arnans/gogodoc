@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a><ul><li><a href="../sound/beep.html" aria-current="page"><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></a></li><li><a href="../sound/play-note.html">play note</a></li></ul></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sound.html"><span lang="en">Sound</span><span lang="th">เสียง</span></a><span aria-hidden="true">›</span><span><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></span></nav><h1><span lang="en">beep</span><span lang="th">ส่งเสียงบี๊บ</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/b-action_beep-en.png" width="82" height="64" alt="beep block" loading="lazy"><img lang="th" src="../img/blocks/b-action_beep-th.png" width="116" height="64" alt="บล็อก ส่งเสียงบี๊บ" loading="lazy"></div>
 <p class="lead" lang="en">Makes the board's buzzer give one short beep. The program does not wait for it and goes straight on to the next block.</p>
-<p class="lead" lang="th">สั่งให้บัซเซอร์บนบอร์ดส่งเสียงบี๊บสั้น ๆ หนึ่งครั้ง โปรแกรมไม่รอให้เสียงจบ แต่จะทำบล็อกถัดไปต่อทันที</p>
+<p class="lead" lang="th">พอโปรแกรมมาถึงบล็อกนี้ บัซเซอร์จะบี๊บสั้น ๆ หนึ่งครั้ง โปรแกรมจะไปทำบล็อกถัดไปทันทีโดยไม่รอให้เสียงจบ</p>
 
 <h2><span lang="en">The sound</span><span lang="th">ลักษณะเสียง</span></h2>
 <dl class="vals">
@@ -47,7 +47,7 @@
   <div>
     <h3><span lang="en">Countdown, then go</span><span lang="th">นับถอยหลังแล้วออกตัว</span></h3>
     <p lang="en">The board beeps three times, one second apart, and then the motor on output port 1 runs for two seconds. The beeps warn everyone that the robot is about to move.</p>
-    <p lang="th">บอร์ดส่งเสียงบี๊บ 3 ครั้ง ห่างกันครั้งละ 1 วินาที แล้วมอเตอร์ที่พอร์ตเอาต์พุต 1 จึงหมุน 2 วินาที เสียงบี๊บเป็นสัญญาณเตือนทุกคนว่าหุ่นยนต์กำลังจะออกตัวแล้ว</p>
+    <p lang="th">คอยฟังเสียงก่อนเริ่มนะ บอร์ดจะบี๊บสามครั้ง เว้นช่วงครั้งละหนึ่งวินาที หลังจากนั้นมอเตอร์ที่เอาต์พุต 1 จะหมุนสองวินาที เราใช้เสียงบี๊บบอกคนที่อยู่ใกล้ ๆ ว่าหุ่นยนต์กำลังจะออกตัว</p>
     <p lang="en">Try 300 in place of 1000 for a quicker countdown.</p>
     <p lang="th">ลองเปลี่ยน 1000 เป็น 300 ดู จะนับถอยหลังเร็วขึ้น</p>
   </div>
@@ -76,9 +76,9 @@
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>

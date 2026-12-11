@@ -29,7 +29,7 @@
 <p class="grp"><span lang="en">Blocks</span><span lang="th">บล็อก</span></p><ul><li><a href="../logic.html" style="--c:#418bd2"><span lang="en">Logic</span><span lang="th">ตรรกะ</span></a></li><li><a href="../loops.html" style="--c:#3aa56f"><span lang="en">Loops</span><span lang="th">การวนซ้ำ</span></a></li><li><a href="../math.html" style="--c:#3aa5a5"><span lang="en">Math</span><span lang="th">คณิตศาสตร์</span></a></li><li><a href="../text.html" style="--c:#3a93a5">Text</a></li><li><a href="../sensing.html" style="--c:#db3f8d"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><ul><li><a href="../sensing/sensor.html"><span lang="en">sensor</span><span lang="th">เซ็นเซอร์</span></a></li><li><a href="../sensing/switch-pressed.html"><span lang="en">switch is pressed?</span><span lang="th">สวิทช์ถูกกด?</span></a></li><li><a href="../sensing/switch-just-pressed.html" aria-current="page"><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></a></li><li><a href="../sensing/illuminance.html">illuminance</a></li></ul></li><li><a href="../output.html" style="--c:#f3a73c"><span lang="en">Output</span><span lang="th">เอาต์พุต</span></a></li><li><a href="../servo.html" style="--c:#c38328"><span lang="en">Servo/Relay</span><span lang="th">เซอร์โว/รีเลย์</span></a></li><li><a href="../sound.html" style="--c:#607d8d"><span lang="en">Sound</span><span lang="th">เสียง</span></a></li><li><a href="../time.html" style="--c:#a55d3a"><span lang="en">Time</span><span lang="th">เวลา</span></a></li><li><a href="../ir.html" style="--c:#f4511e"><span lang="en">IR Control</span><span lang="th">รีโมตคอนโทรล</span></a></li><li><a href="../display.html" style="--c:#5cb1d6"><span lang="en">Built-in Display</span><span lang="th">หน้าจอ</span></a></li><li><a href="../communication.html" style="--c:#813aa5">Communication</a></li><li><a href="../keyboard.html" style="--c:#813aa5">Keyboard</a></li><li><a href="../datalog.html" style="--c:#813aa5">Data Logging</a></li><li><a href="../variables.html" style="--c:#a53a6f"><span lang="en">Variables</span><span lang="th">ตัวแปร</span></a></li><li><a href="../lists.html" style="--c:#3a4ba5"><span lang="en">List</span><span lang="th">ลิสต์</span></a></li><li><a href="../procedures.html" style="--c:#933aa5"><span lang="en">Procedures</span><span lang="th">กระบวนการ</span></a></li><li><a href="../advanced.html" style="--c:#813aa5">Advanced</a></li></ul></nav><main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html"><span lang="en">Home</span><span lang="th">หน้าแรก</span></a><span aria-hidden="true">›</span><a href="../sensing.html"><span lang="en">Sensing</span><span lang="th">เซ็นเซอร์</span></a><span aria-hidden="true">›</span><span><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></span></nav><h1><span lang="en">if switch just pressed</span><span lang="th">ถ้าสวิทช์พึ่งจะถูกกด</span></h1>
 <div class="pic big"><img lang="en" src="../img/blocks/switch-just-pressed-en.png" width="246" height="120" alt="if switch 1 just pressed do one time block" loading="lazy"><img lang="th" src="../img/blocks/switch-just-pressed-th.png" width="234" height="120" alt="บล็อก ถ้าสวิทช์ 1 พึ่งจะถูกกด ทำ ครั้งเดียว" loading="lazy"></div>
 <p class="lead" lang="en">Runs the blocks inside it once, at the moment the button on the chosen sensor port goes down.</p>
-<p class="lead" lang="th">เมื่อเรากดปุ่มที่ต่อกับพอร์ตเซ็นเซอร์ที่เลือก บล็อกนี้จะทำงานตามบล็อกข้างในหนึ่งครั้ง ตรงจังหวะที่กดปุ่มลงไป</p>
+<p class="lead" lang="th">ถ้าอยากให้บอร์ดทำงานหนึ่งครั้งตอนเริ่มกดปุ่ม ให้เลือกพอร์ตที่เสียบปุ่มไว้แล้วใส่คำสั่งในบล็อกนี้ แม้จะกดค้างไว้ คำสั่งก็ทำงานเพียงครั้งเดียว</p>
 
 <h2 id="released"><span lang="en">Its partner: just released</span><span lang="th">บล็อกคู่กัน: พึ่งจะถูกปล่อย</span></h2>
 <div class="pic"><img lang="en" src="../img/blocks/switch-just-released-en.png" width="251" height="120" alt="if switch 1 just released do one time block" loading="lazy"><img lang="th" src="../img/blocks/switch-just-released-th.png" width="253" height="120" alt="บล็อก ถ้าสวิทช์ 1 พึ่งจะถูกปล่อย ทำ ครั้งเดียว" loading="lazy"></div>
@@ -38,7 +38,7 @@
 
 <h2><span lang="en">Keep it inside a loop</span><span lang="th">ต้องวางไว้ในลูป</span></h2>
 <p lang="en">The block checks the button only when the program reaches it. Put it inside a <b>forever</b> loop so that it checks again and again. It does not watch the button in the background.</p>
-<p lang="th">บล็อกนี้ตรวจปุ่มเฉพาะตอนที่โปรแกรมทำงานมาถึงบล็อกนี้เท่านั้น ไม่ได้คอยเฝ้าดูปุ่มอยู่เบื้องหลัง เราจึงต้องวางไว้ในลูป<b>วนซ้ำตลอด</b> เพื่อให้บล็อกได้ตรวจซ้ำไปเรื่อย ๆ</p>
+<p lang="th">โปรแกรมจะเช็กปุ่มเฉพาะเมื่อทำงานมาถึงบล็อกนี้ ถ้าอยากให้ตรวจปุ่มอยู่เรื่อย ๆ ให้วางบล็อกไว้ในลูป<b>วนซ้ำตลอด</b> เพื่อให้โปรแกรมกลับมาตรวจทุกครั้งที่วน</p>
 <div class="note">
   <p lang="en"><b>How it knows.</b> Each of these blocks remembers whether the button was down the last time it checked. It runs its blocks only when that changes. If the button is already held when the program starts, it runs once at the first check.</p>
   <p lang="th"><b>บล็อกรู้ได้อย่างไร</b> บล็อกแต่ละตัวจะจำไว้ว่าตอนตรวจครั้งที่แล้ว ปุ่มกดอยู่หรือไม่ แล้วทำงานตามบล็อกข้างในเฉพาะตอนที่ผลเปลี่ยนไปจากครั้งก่อน ถ้าเรากดปุ่มค้างไว้ตั้งแต่ตอนโปรแกรมเริ่ม บล็อกก็จะทำงานหนึ่งครั้งตอนตรวจครั้งแรก</p>
@@ -50,7 +50,7 @@
   <div>
     <h3><span lang="en">One beep for each press</span><span lang="th">กดหนึ่งครั้ง ดังหนึ่งครั้ง</span></h3>
     <p lang="en">Hold the button down as long as we like: the board beeps once each time the button goes down. Compare it with <a href="../sensing/switch-pressed.html">switch is pressed?</a>, which beeps for as long as it is held.</p>
-    <p lang="th">จะกดปุ่มค้างไว้นานแค่ไหนก็ได้ บอร์ดจะส่งเสียงบี๊บแค่ครั้งเดียวทุกครั้งที่เรากดปุ่มลงไป ลองเทียบกับบล็อก <a href="../sensing/switch-pressed.html">สวิทช์ถูกกด?</a> ซึ่งส่งเสียงไปตลอดเวลาที่กดค้างไว้</p>
+    <p lang="th">ลองกดปุ่มค้างไว้ดู บอร์ดจะบี๊บครั้งเดียวในจังหวะที่เริ่มกด ถ้าใช้บล็อก <a href="../sensing/switch-pressed.html">สวิทช์ถูกกด?</a> ในลูปแบบเดียวกัน บอร์ดจะบี๊บซ้ำตลอดเวลาที่เรากดค้าง</p>
   </div>
 </div>
 <div class="ex">
@@ -68,7 +68,7 @@
 <p lang="th">ถ้าบล็อกไม่ได้อยู่ในลูป ก็จะตรวจแค่ครั้งเดียวตอนโปรแกรมเริ่ม แล้วไม่ตรวจอีกเลย ให้ย้ายบล็อกเข้าไปไว้ใน<b>วนซ้ำตลอด</b> แล้วลองตรวจหมายเลขพอร์ตกับสายดูด้วย</p>
 <h3><span lang="en">The blocks sit loose on the workspace</span><span lang="th">บล็อกวางแยกอยู่ลอย ๆ ในพื้นที่ทำงาน</span></h3>
 <p lang="en">Only blocks attached to “to start” (or to a procedure) run. A stack that sits on its own is left out of the program.</p>
-<p lang="th">บล็อกที่จะทำงานได้ต้องต่ออยู่กับ “กำหนด start” หรือต่ออยู่กับโพรซีเยอร์เท่านั้น ส่วนชุดบล็อกที่วางแยกไว้ลอย ๆ จะไม่ได้รวมอยู่ในโปรแกรม</p>
+<p lang="th">ให้นำชุดบล็อกตรวจปุ่มไปต่อไว้ใน “กำหนด start” หรือในโพรซีเยอร์ที่โปรแกรมเรียกใช้ ถ้าวางไว้ลอย ๆ โปรแกรมจะไม่ตรวจปุ่มจากบล็อกชุดนั้น</p>
 
 <details class="code">
   <summary><span lang="en">In the Code view</span><span lang="th">ในมุมมองโค้ด</span></summary>
@@ -83,9 +83,9 @@
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.2, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.2 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
-  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">สำหรับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจากโปรแกรม GoGo Code</span></p>
-  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
+  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="../whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
+  <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
 <script src="../js/docs.js"></script>
 </body>
