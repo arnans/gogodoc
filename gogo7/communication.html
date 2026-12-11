@@ -52,6 +52,8 @@
 <h2 id="mqtt"><span lang="en">MQTT messages</span><span lang="th">ส่งข้อความผ่าน MQTT</span></h2>
 <p lang="en">MQTT sends a number or a piece of text to a named topic. Any board that subscribes to the topic gets it.</p>
 <p lang="th">MQTT ใช้ส่งตัวเลขหรือข้อความไปยังหัวข้อ (topic) ที่ตั้งชื่อไว้ บอร์ดไหนที่สมัครรับหัวข้อนั้นไว้ ก็จะได้รับข้อความนั้น</p>
+<p lang="en"><b>The server is always iot-broker.gogoboard.org.</b> There is no MQTT server to choose or set up, and the blocks have no box for one. The toolbox names it in the heading "MQTT (iot-broker.gogoboard.org)". Every GoGo Board shares this server, so we give our topics names that nobody else is likely to use, such as gogo-lab7/room1/temp. That keeps our messages apart from everyone else's.</p>
+<p lang="th"><b>บล็อก MQTT ส่งและรับข้อความผ่านเซิร์ฟเวอร์ iot-broker.gogoboard.org เสมอ</b> เราไม่ต้องเลือกหรือตั้งค่าเซิร์ฟเวอร์ MQTT เอง ในบล็อกก็ไม่มีช่องให้ใส่ชื่อเซิร์ฟเวอร์ด้วย ชื่อนี้เขียนไว้ที่หัวกลุ่ม "MQTT (iot-broker.gogoboard.org)" ในกล่องบล็อก บอร์ด GoGo ทุกตัวใช้เซิร์ฟเวอร์นี้ร่วมกัน เวลาตั้งชื่อหัวข้อ ให้ใช้ชื่อที่ไม่น่าจะซ้ำกับใคร เช่น gogo-lab7/room1/temp ข้อความของเราจะได้ไม่ปนกับของคนอื่น</p>
 <div class="cards">
   <a class="card" href="communication/mqtt.html"><div class="pic"><img lang="en" src="img/blocks/b-mqtt_publish-en.png" width="256" height="64" alt="publish ( text ) to MQTT topic ( )" loading="lazy"><img lang="th" src="img/blocks/b-mqtt_publish-th.png" width="256" height="64" alt="publish ( text ) to MQTT topic ( )" loading="lazy"></div>
     <div class="txt"><b>publish to MQTT topic</b><span lang="en">Sends a piece of text to a topic.</span><span lang="th">ส่งข้อความไปยังหัวข้อที่ตั้งไว้</span></div></a>
@@ -71,7 +73,7 @@
 </ul>
 </main></div>
 <footer><div class="inner">
-  <p><span lang="en">Version 2026.12.11.3, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.3 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
+  <p><span lang="en">Version 2026.12.11.4, updated 11 December 2026.</span><span lang="th">เวอร์ชัน 2026.12.11.4 ปรับปรุงล่าสุดเมื่อ 11 ธันวาคม 2569</span> <a href="whats-new.html"><span lang="en">What's new</span><span lang="th">มีอะไรใหม่</span></a></p>
   <p><span lang="en">For GoGo Board 7. Block pictures come from the GoGo Code editor.</span><span lang="th">คู่มือนี้ใช้กับ GoGo Board 7 ภาพบล็อกทั้งหมดมาจาก GoGo Code</span></p>
   <p><span lang="en">Board pictures: GoGo Board 7 hardware files, CC BY-NC.</span><span lang="th">ภาพบอร์ดมาจากไฟล์ฮาร์ดแวร์ของ GoGo Board 7 ภายใต้สัญญาอนุญาต CC BY-NC</span> <a href="https://arnans.github.io/gogodoc/gogo7-reference/"><span lang="en">Text reference (for AI assistants)</span><span lang="th">เอกสารอ้างอิงแบบข้อความ (สำหรับผู้ช่วย AI)</span></a></p>
 </div></footer>
